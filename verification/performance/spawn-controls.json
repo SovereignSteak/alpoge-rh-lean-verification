@@ -1,0 +1,201 @@
+{
+  "checked_at": "2026-11-21T07:39:42.738600+00:00",
+  "candidate_sha256": "0a5ef86d18ed3bc074f12e56e6260203da2c14ab874a0a6623df76f0d5041380",
+  "passed": true,
+  "results": [
+    {
+      "name": "process-semantics",
+      "command": [
+        "/usr/local/bin/python3.12",
+        "-c",
+        "import os,json,sys; closed=False\ntry:os.fstat(4096)\nexcept OSError:closed=True\nprint(json.dumps({'cwd':os.getcwd(),'env':os.environ.get('GRH_LAUNCH_CONTROL'),'fd_closed':closed}));print('stderr-marker',file=sys.stderr)"
+      ],
+      "rc": 0,
+      "seconds": 0.054179261438548565,
+      "initially_running": true,
+      "output": "stderr-marker\n{\"cwd\": \"/tmp/grh-verify/lean\", \"env\": \"preserved\", \"fd_closed\": true}\n",
+      "log_sha256": "6153f8f004c4d4c6adf34745c9106a05fe1fbbae227fae75f7491c8cb65e3f74"
+    },
+    {
+      "name": "nonzero-exit",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "exit 7"
+      ],
+      "rc": 7,
+      "seconds": 0.05428216699510813,
+      "initially_running": true,
+      "output": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "signal-exit",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "kill -TERM $$"
+      ],
+      "rc": -15,
+      "seconds": 0.05135625787079334,
+      "initially_running": true,
+      "output": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-executable",
+      "error": "FileNotFoundError"
+    },
+    {
+      "name": "aslr-inheritance",
+      "output": "force disabled, not active\n",
+      "rc": 0
+    },
+    {
+      "name": "memory-query",
+      "new_gib": 142.7706756591797,
+      "command_gib": 142.7160530090332
+    },
+    {
+      "name": "migration-missing-previous",
+      "rejected": true
+    },
+    {
+      "name": "migration-changed-source",
+      "rejected": true
+    },
+    {
+      "name": "migration-changed-checker",
+      "rejected": true
+    },
+    {
+      "name": "migration-runner-only",
+      "accepted": true
+    },
+    {
+      "name": "lean-Valid",
+      "command": [
+        "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+        "lean",
+        "Valid"
+      ],
+      "rc": 0,
+      "seconds": 0.9693628884851933,
+      "initially_running": true,
+      "output": "{\"accepted\":true,\"declarations\":1,\"engine\":\"lean\",\"module\":\"Valid\"}\n",
+      "log_sha256": "06c6194b66c3dedc6f77dff6cff39f30380a07da3e5eebeacbccc04ab046da36"
+    },
+    {
+      "name": "lean-Invalid",
+      "command": [
+        "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+        "lean",
+        "Invalid"
+      ],
+      "rc": 1,
+      "seconds": 2.7470900621265173,
+      "initially_running": true,
+      "output": "uncaught exception: while replaying declaration 'controlInvalid':\n(kernel) declaration type mismatch, 'controlInvalid' has type\n  True\nbut it is expected to have type\n  False\n",
+      "log_sha256": "9e46064a2398eb16e5fdb4e6a5d75dad563bc7e11544058a8d3a321540597b23"
+    },
+    {
+      "name": "lean4lean-Valid",
+      "command": [
+        "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+        "lean4lean",
+        "Valid"
+      ],
+      "rc": 0,
+      "seconds": 0.869275470264256,
+      "initially_running": true,
+      "output": "{\"accepted\":true,\"declarations\":1,\"engine\":\"lean4lean\",\"module\":\"Valid\"}\n",
+      "log_sha256": "2058290d0df73d98e062c277fae8d74ac68a9d22b12a913acb29fb5223a892ee"
+    },
+    {
+      "name": "lean4lean-Invalid",
+      "command": [
+        "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+        "lean4lean",
+        "Invalid"
+      ],
+      "rc": -6,
+      "seconds": 2.0688648261129856,
+      "initially_running": true,
+      "output": "PANIC at _private.Lean.Environment.0.Lean.EnvExtension.getStateImpl Lean.Environment:1375:4: invalid environment extension has been accessed\n",
+      "log_sha256": "64bd4cf2c66e5a13ffd4e43739bc28af26b6a3474a0641a5269c6cc169568ca5"
+    },
+    {
+      "name": "build-0",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "--setup",
+        "/tmp/grh-verify/spawn-controls/build-0.json",
+        "-o",
+        "/tmp/grh-verify/spawn-controls/build-0.olean",
+        "/tmp/grh-verify/lean/src/GroundTheory/LocalFields/FilteredSurj.lean"
+      ],
+      "rc": 0,
+      "seconds": 16.20065615605563,
+      "initially_running": true,
+      "output": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "GroundTheory.LocalFields.FilteredSurj",
+      "artifact_sha256": "bce0312caa53ad718bcaa500de0e746640c4ac5f52eadaa7ae2038237836001c",
+      "baseline_sha256": "bce0312caa53ad718bcaa500de0e746640c4ac5f52eadaa7ae2038237836001c",
+      "byte_identical": true
+    },
+    {
+      "name": "build-1",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "--setup",
+        "/tmp/grh-verify/spawn-controls/build-1.json",
+        "-o",
+        "/tmp/grh-verify/spawn-controls/build-1.olean",
+        "/tmp/grh-verify/lean/src/Formalism/SatakeDualWeyl/StatementG.lean"
+      ],
+      "rc": 0,
+      "seconds": 17.16650653257966,
+      "initially_running": true,
+      "output": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "Formalism.SatakeDualWeyl.StatementG",
+      "artifact_sha256": "bc112c5c6bef3e98b1cc70927f525b86c244b09dacd53776e0147e18caf82237",
+      "baseline_sha256": "bc112c5c6bef3e98b1cc70927f525b86c244b09dacd53776e0147e18caf82237",
+      "byte_identical": true
+    },
+    {
+      "name": "build-2",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "--setup",
+        "/tmp/grh-verify/spawn-controls/build-2.json",
+        "-o",
+        "/tmp/grh-verify/spawn-controls/build-2.olean",
+        "/tmp/grh-verify/lean/src/GroundTheory/HeightsAndTheta/Heights/Intersections/StatementsFibreLocal.lean"
+      ],
+      "rc": 0,
+      "seconds": 33.401763908565044,
+      "initially_running": true,
+      "output": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "GroundTheory.HeightsAndTheta.Heights.Intersections.StatementsFibreLocal",
+      "artifact_sha256": "6c5ea5c402bc3a609cc9550d7a3329aa605b737d37d24d1dc6b4e1710eaf99b3",
+      "baseline_sha256": "6c5ea5c402bc3a609cc9550d7a3329aa605b737d37d24d1dc6b4e1710eaf99b3",
+      "byte_identical": true
+    }
+  ],
+  "final_candidate_sha256": "49dd523c760c35f9467995f635b96fb34c369c2dcd2bbe7a6355f893e99f3238",
+  "post_control_change": "Added the pre-upgrade receipt byte length to the migration record; retested migration metadata separately.",
+  "migration_boundary_retest": {
+    "passed": true,
+    "candidate_sha256": "49dd523c760c35f9467995f635b96fb34c369c2dcd2bbe7a6355f893e99f3238",
+    "boundary": 35
+  }
+}

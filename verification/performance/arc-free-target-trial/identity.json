@@ -1,0 +1,31 @@
+{
+  "started": "2026-11-23T01:24:42.440323+00:00",
+  "scope": "Resource scheduling only; no proof verdict.",
+  "script_sha256": "c286de149fef2cbb628c95e5190298c5173dea3741d25655b22941a723b8361f",
+  "policy_sha256": "ed6d7243b3d51277c67b72b8fd3f7bc34ef2ab277c4df30b3e3670a2a2b20caf",
+  "helper_pins": {
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/audit_comparator_result.py": "d74c9373e08c80a755524915c5665e417726f156744778b5be4a12b6a7b0f1b7",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory.py": "911378e3f32e5179969c1cd985d8d8ba7b1d543f17fb84ee0899ac18e2d5db2c",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v5.py": "7471dbcec179ed752758e814240d0dc067bdcafd34e57857367053b8aa1e8f75"
+  },
+  "expected_processes": {
+    "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+    "20061": "Sat Nov 21 00:52:08 2026 leanchecker",
+    "12259": "Sat Nov 21 17:39:59 2026 leanchecker-paranoi",
+    "65893": "Sun Nov 22 17:49:13 2026 python3.12",
+    "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+    "9304": "Fri Nov 20 17:25:15 2026 xmrig"
+  },
+  "key": "vfs.zfs.arc.free_target",
+  "old": 2446584,
+  "trial_target": 29360128,
+  "trial_target_gib": 112,
+  "maximum_seconds": 300,
+  "restoration_command": [
+    "/usr/local/bin/doas",
+    "-n",
+    "/sbin/sysctl",
+    "vfs.zfs.arc.free_target=2446584"
+  ],
+  "qualification": "Cache reclamation may affect other filesystem workloads. No persistent configuration is edited. SIGKILL or host loss cannot be handled by Python finally; the recorded restoration command is required if automatic restoration does not finish."
+}

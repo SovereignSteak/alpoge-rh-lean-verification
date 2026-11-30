@@ -1,0 +1,30 @@
+{
+  "time": "2026-11-21T06:51:36.941880+00:00",
+  "manual": "https://man.freebsd.org/cgi/man.cgi?query=mmap&sektion=2&format=html",
+  "results": [
+    {
+      "mode": "default",
+      "command": [
+        "/tmp/grh-verify/mmap-probe",
+        "/tmp/grh-verify/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      ],
+      "rc": 0,
+      "output": "file=/tmp/grh-verify/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean bytes=768392 requested=0xf4902a10000 hint_result=0xf4903522000 errno=0\nexclusive_result=0xf4902a10000 errno=0\ncollision_result=0xffffffffffffffff errno=12 preserved=1\n"
+    },
+    {
+      "mode": "process-aslr-disabled",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-verify/mmap-probe",
+        "/tmp/grh-verify/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
+      ],
+      "rc": 0,
+      "output": "file=/tmp/grh-verify/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean bytes=768392 requested=0xf4902a10000 hint_result=0xf4902a10000 errno=0\nexclusive_result=0xf4902a10000 errno=0\ncollision_result=0xffffffffffffffff errno=12 preserved=1\n"
+    }
+  ],
+  "scope": "mapping behavior only, not a proof check; MAP_FIXED|MAP_EXCL control refuses collisions"
+}

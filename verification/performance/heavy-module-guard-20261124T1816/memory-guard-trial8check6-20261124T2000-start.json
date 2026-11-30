@@ -1,0 +1,24 @@
+{
+  "changed_at": "2026-11-24T20:00:33.446225+00:00",
+  "reason": "At eight total workers, pending checks reached 346 while the build-to-independent pass gap grew; trial six check slots within the same eight-worker admission cap.",
+  "previous_policy": "runs/parallel/memory-guard-policy-pretrial8check6-20261124T2000.json",
+  "previous_sha256": "c79fcaefbc785e4799d702af292edf7a0d922a752864d83d41fbd43b907d432d",
+  "new_policy": "runs/parallel/memory-guard-policy.json",
+  "new_sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c",
+  "new_values": {
+    "jobs": 8,
+    "check_jobs": 6,
+    "launch_batch": 1,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 120,
+    "resume_free_gib": 160,
+    "hold": false,
+    "recovery_jobs": 3,
+    "recovery_free_gib": 136,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 124,
+    "middle_recovery_jobs": 3,
+    "middle_recovery_free_gib": 128
+  },
+  "scope": "Scheduling guard only; unchanged checker inputs, source, and already-running proof processes."
+}

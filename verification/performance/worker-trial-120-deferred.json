@@ -1,0 +1,40 @@
+{
+  "decision": "deferred",
+  "reason": "initial available memory below 190 GiB",
+  "start": {
+    "started": "2026-11-21T22:32:41.846945+00:00",
+    "before": {
+      "jobs": 112,
+      "check_jobs": 64,
+      "memory_reserve_gib": 160,
+      "launch_batch": 8
+    },
+    "after": {
+      "jobs": 120,
+      "check_jobs": 64,
+      "memory_reserve_gib": 160,
+      "launch_batch": 8
+    },
+    "before_counts": {
+      "lean_pass": 44098,
+      "lean4lean_pass": 44051,
+      "build_pass": 54278,
+      "lean4lean_fail": 47
+    },
+    "available_gib": 186.7950439453125,
+    "runner_pid": 17368,
+    "process_identity": "Sat Nov 21 11:42:50 2026 /usr/local/bin/python3.12 -u /home/jake/codex/grh/alpoge-rh-lean-verification/tools/verify_parallel.py --source /tmp/grh-verify/lean --toolchain /tmp/grh-lean-source/lean4-4.33.1/build/release/stage1 --checker /tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact --run-dir /home/jake/codex/grh/runs/parallel/full --jobs 80 --check-jobs 32 --memory-reserve-gib 140 --launcher posix_spawn --previous-runner /home/jake/codex/grh/alpoge-rh-lean-verification/verification/performance/verify_parallel-v2.py",
+    "run_identity": {
+      "compiler": "Lean (version 4.33.1, x86_64-unknown-freebsd15.1, Release)",
+      "source_manifest": "b38f4cfbb133b3d610f90e526b8377e31dd4e2249cfa32f9c1ed8f9c927ee502",
+      "dependency_manifest": "27cd1e0daada38c609668da7daa7d019e8cf94ce79d5dfe0e53a31a5785a2fd8",
+      "checker": "1f05375981d6c0aa991c2587048d894f84f54b43a0296e0f4f8e61d10b209783",
+      "runner": "46d6b96e77c2dc0ff7a37dbe108e44a5266cae65559ef3bc1e661b3b735986e1",
+      "source_modules": 175187,
+      "dependency_modules": 11185
+    },
+    "driver_sha256": "19bb21ddb90e271dca3b965b4cbf653edbdade9706033e8dfe8c20cff2d81e8f",
+    "reason": "Use observed CPU headroom for eight additional build slots, retaining 64 replay slots and the 160 GiB launch reserve."
+  },
+  "control_changed": false
+}

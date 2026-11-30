@@ -1,0 +1,1638 @@
+{
+  "monitor_version": 5,
+  "worker_sampler": "runs/parallel/sample-source-workers-v3.py",
+  "scope": "Read-only observations of original source scheduler, guard, headline watcher, and suspended xmrig identities after paranoid checker exit; not proof verdicts. Status snapshots may lag. Periodic samples do not bound intervening memory use.",
+  "pinned_identities": {
+    "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+    "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+    "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+    "65893": "Sun Nov 22 17:49:13 2026 python3.12"
+  },
+  "summary": {
+    "started": "2026-11-25T21:32:09.803948+00:00",
+    "finished": "2026-11-25T21:37:35.763318+00:00",
+    "elapsed_seconds": 325.96,
+    "samples": 7,
+    "count_deltas": {
+      "lean_pass": 53,
+      "lean4lean_pass": 54,
+      "build_pass": 52,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 177.75116348266602,
+    "pinned_process_identities_matched": true,
+    "state_changed": true,
+    "resource_review_requested": true,
+    "source_worker_rss_samples_with_observations": 6,
+    "maximum_sampled_source_worker_rss_gib": 53.991546630859375,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+  },
+  "samples": [
+    {
+      "time": "2026-11-25T21:32:09.803948+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-25T21:32:04.206421+00:00",
+      "counts": {
+        "lean_pass": 186262,
+        "lean4lean_pass": 186214,
+        "build_pass": 175079,
+        "lean4lean_fail": 48,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 8,
+      "running_workers": [
+        {
+          "pid": 45560,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOf",
+          "seconds": 12.7
+        },
+        {
+          "pid": 45569,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.TraceFormula.GaloisFromTraceFormula.DescWeak",
+          "seconds": 8
+        },
+        {
+          "pid": 45572,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.TraceFormula.GaloisFromTraceFormula.DescWeak",
+          "seconds": 6.5
+        },
+        {
+          "pid": 45575,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.Foundations.BaseChangeIdentities.FillPre",
+          "seconds": 6
+        },
+        {
+          "pid": 45577,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicArithmetic.Foundations.BaseChangeIdentities.FillPre",
+          "seconds": 5.5
+        },
+        {
+          "pid": 45583,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.Foundations.BaseChangeIdentities.DefiniteNHolds",
+          "seconds": 5
+        },
+        {
+          "pid": 45584,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.NoDataOf",
+          "seconds": 4.5
+        },
+        {
+          "pid": 45594,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.TraceFormula.GaloisFromTraceFormula.OfLitN",
+          "seconds": 0
+        }
+      ],
+      "control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "full",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 4,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 185.65309524536133,
+        "inactive_gib": 94.36395263671875,
+        "laundry_gib": 0.5826263427734375
+      },
+      "original_identities_match": false,
+      "identities": {
+        "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+        "12259": null,
+        "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+        "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+        "65893": "Sun Nov 22 17:49:13 2026 python3.12"
+      },
+      "comparator": {
+        "state": "finished",
+        "accepted": true,
+        "updated": "2026-11-24T05:54:10.863397+00:00"
+      },
+      "paranoid": {
+        "state": "finished",
+        "updated": "2026-11-25T12:36:11.276608+00:00",
+        "accepted": true
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n17368 Ss    1.5    107:20.76 python3.12\n20601 Ss    0.0      0:31.16 python3.12\n65893 Ss    0.0      8:48.86 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n",
+      "arc": {
+        "vfs.zfs.arc.free_target": 2446584,
+        "kstat.zfs.misc.arcstats.size": 75036610000,
+        "kstat.zfs.misc.arcstats.c": 76880872832,
+        "hw.pagesize": 4096
+      }
+    },
+    {
+      "time": "2026-11-25T21:33:03.040955+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-25T21:32:55.412522+00:00",
+      "counts": {
+        "lean_pass": 186270,
+        "lean4lean_pass": 186222,
+        "build_pass": 175088,
+        "lean4lean_fail": 48,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 8,
+      "running_workers": [
+        {
+          "pid": 45695,
+          "stage": "build",
+          "module": "Development.AutomorphicSpectrum.Proofs.DivisibilityProofs.GoodTowerVolumeTheoremStatement",
+          "seconds": 8.1
+        },
+        {
+          "pid": 45696,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.TraceFormula.SplitRigidity.HasOfSplit",
+          "seconds": 7.5
+        },
+        {
+          "pid": 45699,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.TraceFormula.SplitRigidity.HasOfSplit",
+          "seconds": 7
+        },
+        {
+          "pid": 45701,
+          "stage": "lean",
+          "module": "Development.AutomorphicSpectrum.Proofs.DivisibilityProofs.GoodTowerVolumeTheorem",
+          "seconds": 6.5
+        },
+        {
+          "pid": 45704,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicSpectrum.Proofs.DivisibilityProofs.GoodTowerVolumeTheorem",
+          "seconds": 6
+        },
+        {
+          "pid": 45706,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.StableBlockSA",
+          "seconds": 5.5
+        },
+        {
+          "pid": 45711,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOfAlt",
+          "seconds": 2
+        },
+        {
+          "pid": 45713,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOfAlt",
+          "seconds": 1.5
+        }
+      ],
+      "control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "full",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 2,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 201.17036819458008,
+        "inactive_gib": 104.57646942138672,
+        "laundry_gib": 0.5826263427734375
+      },
+      "original_identities_match": false,
+      "identities": {
+        "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+        "12259": null,
+        "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+        "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+        "65893": "Sun Nov 22 17:49:13 2026 python3.12"
+      },
+      "comparator": {
+        "state": "finished",
+        "accepted": true,
+        "updated": "2026-11-24T05:54:10.863397+00:00"
+      },
+      "paranoid": {
+        "state": "finished",
+        "updated": "2026-11-25T12:36:11.276608+00:00",
+        "accepted": true
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n17368 Ss    1.1    107:21.85 python3.12\n20601 Ss    0.0      0:31.16 python3.12\n65893 Ss    0.0      8:48.97 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n",
+      "arc": {
+        "vfs.zfs.arc.free_target": 2446584,
+        "kstat.zfs.misc.arcstats.size": 75021335864,
+        "kstat.zfs.misc.arcstats.c": 76880872832,
+        "hw.pagesize": 4096
+      },
+      "source_worker_memory": {
+        "started": "2026-11-25T21:33:04.301804+00:00",
+        "parent_pid": 17368,
+        "parent_identity": {
+          "started": "2026-11-25T21:33:04.301804+00:00",
+          "finished": "2026-11-25T21:33:04.304270+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "17368",
+            "-o",
+            "lstart=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "Sat Nov 21 11:42:50 2026 python3.12\n",
+          "stderr": ""
+        },
+        "parent_identity_matched": true,
+        "scope": "Current direct children observed with pgrep then ps. Children may start or exit between reads; this is not a simultaneous census. RSS may include shared pages. No signals are sent.",
+        "children_query": {
+          "started": "2026-11-25T21:33:04.304295+00:00",
+          "finished": "2026-11-25T21:33:04.310699+00:00",
+          "argv": [
+            "pgrep",
+            "-P",
+            "17368"
+          ],
+          "rc": 0,
+          "stdout": "45696\n45706\n45711\n45713\n45723\n45725\n45735\n45751\n",
+          "stderr": ""
+        },
+        "process_query": {
+          "started": "2026-11-25T21:33:04.310755+00:00",
+          "finished": "2026-11-25T21:33:04.316756+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "45696,45706,45711,45713,45723,45725,45735,45751",
+            "-o",
+            "pid=",
+            "-o",
+            "ppid=",
+            "-o",
+            "rss=",
+            "-o",
+            "stat=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "45696 17368  1044556 RE check-exact\n45706 17368 27398272  S lean.real\n45711 17368 22137196  S check-exact\n45713 17368 22136312  S check-exact\n45723 17368 10911208  S lean.real\n45725 17368 10932484  S lean.real\n45735 17368  8732176  S check-exact\n45751 17368   481352  S check-exact\n",
+          "stderr": ""
+        },
+        "workers": [
+          {
+            "pid": 45696,
+            "ppid": 17368,
+            "rss_kib": 1044556,
+            "stat": "RE",
+            "comm": "check-exact",
+            "stage": "lean",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.TraceFormula.SplitRigidity.HasOfSplit",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45706,
+            "ppid": 17368,
+            "rss_kib": 27398272,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.StableBlockSA",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45711,
+            "ppid": 17368,
+            "rss_kib": 22137196,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOfAlt",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45713,
+            "ppid": 17368,
+            "rss_kib": 22136312,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean4lean",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOfAlt",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45723,
+            "ppid": 17368,
+            "rss_kib": 10911208,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45725,
+            "ppid": 17368,
+            "rss_kib": 10932484,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45735,
+            "ppid": 17368,
+            "rss_kib": 8732176,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45751,
+            "ppid": 17368,
+            "rss_kib": 481352,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          }
+        ],
+        "errors": [],
+        "observed_worker_count": 8,
+        "maximum_observed_worker_rss_gib": 26.1290283203125,
+        "finished": "2026-11-25T21:33:04.316833+00:00"
+      },
+      "pinned_process_identities_matched": true,
+      "resource_review_requested": false,
+      "resource_review_thresholds": {
+        "maximum_sampled_worker_rss_gib": 48,
+        "minimum_sampled_free_gib": 80,
+        "action": "Stop this monitor for agent review only; do not signal proof processes."
+      }
+    },
+    {
+      "time": "2026-11-25T21:33:57.559377+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-25T21:33:56.849246+00:00",
+      "counts": {
+        "lean_pass": 186282,
+        "lean4lean_pass": 186234,
+        "build_pass": 175098,
+        "lean4lean_fail": 48,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 6,
+      "running_workers": [
+        {
+          "pid": 45840,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.BaseChangeDescent.BcBackOffT",
+          "seconds": 15.7
+        },
+        {
+          "pid": 45848,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.PublishedTheorems.NadelVanishingPairs.NadelVanishingLemmas.MultiplierVanishingNefTwistAmple",
+          "seconds": 9
+        },
+        {
+          "pid": 45852,
+          "stage": "lean",
+          "module": "Development.AutomorphicSpectrum.Proofs.GeometryProofs.GoodTowerVolumeTheoremAlt",
+          "seconds": 6
+        },
+        {
+          "pid": 45854,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicSpectrum.Proofs.GeometryProofs.GoodTowerVolumeTheoremAlt",
+          "seconds": 5.5
+        },
+        {
+          "pid": 45857,
+          "stage": "build",
+          "module": "Development.AutomorphicSpectrum.Proofs.DivisibilityProofs.DeepStROfHyp",
+          "seconds": 5
+        },
+        {
+          "pid": 45858,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.GoodTowerVolumeTheoremBis",
+          "seconds": 4.5
+        }
+      ],
+      "control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "full",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 0,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 216.3503875732422,
+        "inactive_gib": 94.50577545166016,
+        "laundry_gib": 0.5826263427734375
+      },
+      "original_identities_match": false,
+      "identities": {
+        "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+        "12259": null,
+        "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+        "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+        "65893": "Sun Nov 22 17:49:13 2026 python3.12"
+      },
+      "comparator": {
+        "state": "finished",
+        "accepted": true,
+        "updated": "2026-11-24T05:54:10.863397+00:00"
+      },
+      "paranoid": {
+        "state": "finished",
+        "updated": "2026-11-25T12:36:11.276608+00:00",
+        "accepted": true
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n17368 Ss    2.5    107:23.13 python3.12\n20601 Ss    0.0      0:31.17 python3.12\n65893 Ss    0.0      8:49.08 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n",
+      "arc": {
+        "vfs.zfs.arc.free_target": 2446584,
+        "kstat.zfs.misc.arcstats.size": 75176052448,
+        "kstat.zfs.misc.arcstats.c": 76880872832,
+        "hw.pagesize": 4096
+      },
+      "source_worker_memory": {
+        "started": "2026-11-25T21:33:58.814451+00:00",
+        "parent_pid": 17368,
+        "parent_identity": {
+          "started": "2026-11-25T21:33:58.814451+00:00",
+          "finished": "2026-11-25T21:33:58.816852+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "17368",
+            "-o",
+            "lstart=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "Sat Nov 21 11:42:50 2026 python3.12\n",
+          "stderr": ""
+        },
+        "parent_identity_matched": true,
+        "scope": "Current direct children observed with pgrep then ps. Children may start or exit between reads; this is not a simultaneous census. RSS may include shared pages. No signals are sent.",
+        "children_query": {
+          "started": "2026-11-25T21:33:58.816878+00:00",
+          "finished": "2026-11-25T21:33:58.823570+00:00",
+          "argv": [
+            "pgrep",
+            "-P",
+            "17368"
+          ],
+          "rc": 0,
+          "stdout": "45840\n45848\n45852\n45854\n45857\n45858\n",
+          "stderr": ""
+        },
+        "process_query": {
+          "started": "2026-11-25T21:33:58.823630+00:00",
+          "finished": "2026-11-25T21:33:58.830714+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "45840,45848,45852,45854,45857,45858",
+            "-o",
+            "pid=",
+            "-o",
+            "ppid=",
+            "-o",
+            "rss=",
+            "-o",
+            "stat=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "45840 17368 28006632 S lean.real\n45848 17368 13348500 S lean.real\n45852 17368 17371976 S check-exact\n45854 17368 16769936 S check-exact\n45857 17368 17062528 S lean.real\n45858 17368 17366872 S lean.real\n",
+          "stderr": ""
+        },
+        "workers": [
+          {
+            "pid": 45840,
+            "ppid": 17368,
+            "rss_kib": 28006632,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.BaseChangeDescent.BcBackOffT",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45848,
+            "ppid": 17368,
+            "rss_kib": 13348500,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.WeilBound.CoreStatements.PublishedTheorems.NadelVanishingPairs.NadelVanishingLemmas.MultiplierVanishingNefTwistAmple",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45852,
+            "ppid": 17368,
+            "rss_kib": 17371976,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean",
+            "module": "Development.AutomorphicSpectrum.Proofs.GeometryProofs.GoodTowerVolumeTheoremAlt",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45854,
+            "ppid": 17368,
+            "rss_kib": 16769936,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean4lean",
+            "module": "Development.AutomorphicSpectrum.Proofs.GeometryProofs.GoodTowerVolumeTheoremAlt",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45857,
+            "ppid": 17368,
+            "rss_kib": 17062528,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicSpectrum.Proofs.DivisibilityProofs.DeepStROfHyp",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45858,
+            "ppid": 17368,
+            "rss_kib": 17366872,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.GoodTowerVolumeTheoremBis",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          }
+        ],
+        "errors": [],
+        "observed_worker_count": 6,
+        "maximum_observed_worker_rss_gib": 26.709205627441406,
+        "finished": "2026-11-25T21:33:58.830789+00:00"
+      },
+      "pinned_process_identities_matched": true,
+      "resource_review_requested": false,
+      "resource_review_thresholds": {
+        "maximum_sampled_worker_rss_gib": 48,
+        "minimum_sampled_free_gib": 80,
+        "action": "Stop this monitor for agent review only; do not signal proof processes."
+      }
+    },
+    {
+      "time": "2026-11-25T21:34:52.040521+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-25T21:34:48.106871+00:00",
+      "counts": {
+        "lean_pass": 186291,
+        "lean4lean_pass": 186243,
+        "build_pass": 175110,
+        "lean4lean_fail": 48,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 8,
+      "running_workers": [
+        {
+          "pid": 45976,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.ModNOf",
+          "seconds": 6.5
+        },
+        {
+          "pid": 45978,
+          "stage": "build",
+          "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLogResolutionLocalVanishingStatement",
+          "seconds": 6
+        },
+        {
+          "pid": 45980,
+          "stage": "lean",
+          "module": "Development.WeilBound.CoreStatements.PublishedTheorems.NadelVanishingPairs.NadelVanishingLemmas.MultiplierIdealBoundaryMonotone",
+          "seconds": 4.5
+        },
+        {
+          "pid": 45983,
+          "stage": "lean4lean",
+          "module": "Development.WeilBound.CoreStatements.PublishedTheorems.NadelVanishingPairs.NadelVanishingLemmas.MultiplierIdealBoundaryMonotone",
+          "seconds": 4
+        },
+        {
+          "pid": 45985,
+          "stage": "lean",
+          "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.DeepStROfUse",
+          "seconds": 3.5
+        },
+        {
+          "pid": 45988,
+          "stage": "lean4lean",
+          "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.DeepStROfUse",
+          "seconds": 3
+        },
+        {
+          "pid": 45990,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOfFree",
+          "seconds": 2.5
+        },
+        {
+          "pid": 45994,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOfFree",
+          "seconds": 1
+        }
+      ],
+      "control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "full",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 5,
+      "pending_checks": 2,
+      "memory": {
+        "free_gib": 221.21484756469727,
+        "inactive_gib": 94.32860565185547,
+        "laundry_gib": 0.5826263427734375
+      },
+      "original_identities_match": false,
+      "identities": {
+        "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+        "12259": null,
+        "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+        "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+        "65893": "Sun Nov 22 17:49:13 2026 python3.12"
+      },
+      "comparator": {
+        "state": "finished",
+        "accepted": true,
+        "updated": "2026-11-24T05:54:10.863397+00:00"
+      },
+      "paranoid": {
+        "state": "finished",
+        "updated": "2026-11-25T12:36:11.276608+00:00",
+        "accepted": true
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n17368 Ss    1.8    107:24.24 python3.12\n20601 Is    0.0      0:31.17 python3.12\n65893 Ss    0.0      8:49.19 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n",
+      "arc": {
+        "vfs.zfs.arc.free_target": 2446584,
+        "kstat.zfs.misc.arcstats.size": 75030736400,
+        "kstat.zfs.misc.arcstats.c": 76880872832,
+        "hw.pagesize": 4096
+      },
+      "source_worker_memory": {
+        "started": "2026-11-25T21:34:53.336726+00:00",
+        "parent_pid": 17368,
+        "parent_identity": {
+          "started": "2026-11-25T21:34:53.336726+00:00",
+          "finished": "2026-11-25T21:34:53.339407+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "17368",
+            "-o",
+            "lstart=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "Sat Nov 21 11:42:50 2026 python3.12\n",
+          "stderr": ""
+        },
+        "parent_identity_matched": true,
+        "scope": "Current direct children observed with pgrep then ps. Children may start or exit between reads; this is not a simultaneous census. RSS may include shared pages. No signals are sent.",
+        "children_query": {
+          "started": "2026-11-25T21:34:53.339431+00:00",
+          "finished": "2026-11-25T21:34:53.345226+00:00",
+          "argv": [
+            "pgrep",
+            "-P",
+            "17368"
+          ],
+          "rc": 0,
+          "stdout": "45976\n45985\n45988\n45990\n45994\n46000\n46003\n46015\n",
+          "stderr": ""
+        },
+        "process_query": {
+          "started": "2026-11-25T21:34:53.345316+00:00",
+          "finished": "2026-11-25T21:34:53.352762+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "45976,45985,45988,45990,45994,46000,46003,46015",
+            "-o",
+            "pid=",
+            "-o",
+            "ppid=",
+            "-o",
+            "rss=",
+            "-o",
+            "stat=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "45976 17368 22563320 S lean.real\n45985 17368 18606708 S check-exact\n45988 17368 18197940 S check-exact\n45990 17368 14777596 S check-exact\n45994 17368 12341496 S check-exact\n46000 17368  5547764 S check-exact\n46003 17368  5142788 S check-exact\n46015 17368  3500064 S lean.real\n",
+          "stderr": ""
+        },
+        "workers": [
+          {
+            "pid": 45976,
+            "ppid": 17368,
+            "rss_kib": 22563320,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.ModNOf",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45985,
+            "ppid": 17368,
+            "rss_kib": 18606708,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean",
+            "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.DeepStROfUse",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45988,
+            "ppid": 17368,
+            "rss_kib": 18197940,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean4lean",
+            "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.DeepStROfUse",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45990,
+            "ppid": 17368,
+            "rss_kib": 14777596,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOfFree",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 45994,
+            "ppid": 17368,
+            "rss_kib": 12341496,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean4lean",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.MultiplicityOne.CompOfFree",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46000,
+            "ppid": 17368,
+            "rss_kib": 5547764,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46003,
+            "ppid": 17368,
+            "rss_kib": 5142788,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46015,
+            "ppid": 17368,
+            "rss_kib": 3500064,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          }
+        ],
+        "errors": [],
+        "observed_worker_count": 8,
+        "maximum_observed_worker_rss_gib": 21.51805877685547,
+        "finished": "2026-11-25T21:34:53.352844+00:00"
+      },
+      "pinned_process_identities_matched": true,
+      "resource_review_requested": false,
+      "resource_review_thresholds": {
+        "maximum_sampled_worker_rss_gib": 48,
+        "minimum_sampled_free_gib": 80,
+        "action": "Stop this monitor for agent review only; do not signal proof processes."
+      }
+    },
+    {
+      "time": "2026-11-25T21:35:46.597649+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-25T21:35:39.486313+00:00",
+      "counts": {
+        "lean_pass": 186299,
+        "lean4lean_pass": 186251,
+        "build_pass": 175120,
+        "lean4lean_fail": 48,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 8,
+      "running_workers": [
+        {
+          "pid": 46094,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.IntFinal",
+          "seconds": 12.3
+        },
+        {
+          "pid": 46097,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.IntFinal",
+          "seconds": 10.8
+        },
+        {
+          "pid": 46100,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GaloisRepresentationsOfThetaLift",
+          "seconds": 9.6
+        },
+        {
+          "pid": 46103,
+          "stage": "lean4lean",
+          "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GaloisRepresentationsOfThetaLift",
+          "seconds": 9.1
+        },
+        {
+          "pid": 46105,
+          "stage": "lean",
+          "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.AhSlimU",
+          "seconds": 8.6
+        },
+        {
+          "pid": 46112,
+          "stage": "lean4lean",
+          "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.AhSlimU",
+          "seconds": 4.1
+        },
+        {
+          "pid": 46116,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.FrobeniusTraceCountBoundOfCmEigensystemCount",
+          "seconds": 2
+        },
+        {
+          "pid": 46119,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc",
+          "seconds": 0
+        }
+      ],
+      "control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "full",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 4,
+      "pending_checks": 6,
+      "memory": {
+        "free_gib": 198.8118896484375,
+        "inactive_gib": 102.59093475341797,
+        "laundry_gib": 0.5826263427734375
+      },
+      "original_identities_match": false,
+      "identities": {
+        "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+        "12259": null,
+        "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+        "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+        "65893": "Sun Nov 22 17:49:13 2026 python3.12"
+      },
+      "comparator": {
+        "state": "finished",
+        "accepted": true,
+        "updated": "2026-11-24T05:54:10.863397+00:00"
+      },
+      "paranoid": {
+        "state": "finished",
+        "updated": "2026-11-25T12:36:11.276608+00:00",
+        "accepted": true
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n17368 Ss    1.2    107:25.35 python3.12\n20601 Is    0.0      0:31.18 python3.12\n65893 Ss    0.0      8:49.29 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n",
+      "arc": {
+        "vfs.zfs.arc.free_target": 2446584,
+        "kstat.zfs.misc.arcstats.size": 75004301240,
+        "kstat.zfs.misc.arcstats.c": 76880872832,
+        "hw.pagesize": 4096
+      },
+      "source_worker_memory": {
+        "started": "2026-11-25T21:35:47.942492+00:00",
+        "parent_pid": 17368,
+        "parent_identity": {
+          "started": "2026-11-25T21:35:47.942492+00:00",
+          "finished": "2026-11-25T21:35:47.945013+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "17368",
+            "-o",
+            "lstart=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "Sat Nov 21 11:42:50 2026 python3.12\n",
+          "stderr": ""
+        },
+        "parent_identity_matched": true,
+        "scope": "Current direct children observed with pgrep then ps. Children may start or exit between reads; this is not a simultaneous census. RSS may include shared pages. No signals are sent.",
+        "children_query": {
+          "started": "2026-11-25T21:35:47.945038+00:00",
+          "finished": "2026-11-25T21:35:47.955043+00:00",
+          "argv": [
+            "pgrep",
+            "-P",
+            "17368"
+          ],
+          "rc": 0,
+          "stdout": "46100\n46103\n46112\n46116\n46119\n46126\n46130\n46143\n",
+          "stderr": ""
+        },
+        "process_query": {
+          "started": "2026-11-25T21:35:47.955099+00:00",
+          "finished": "2026-11-25T21:35:47.961656+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "46100,46103,46112,46116,46119,46126,46130,46143",
+            "-o",
+            "pid=",
+            "-o",
+            "ppid=",
+            "-o",
+            "rss=",
+            "-o",
+            "stat=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "46100 17368 35287108 S check-exact\n46103 17368 19936512 S check-exact\n46112 17368 16368388 S check-exact\n46116 17368 20045712 S lean.real\n46119 17368 17285048 S lean.real\n46126 17368  5958536 S check-exact\n46130 17368  4047936 S check-exact\n46143 17368   685236 S check-exact\n",
+          "stderr": ""
+        },
+        "workers": [
+          {
+            "pid": 46100,
+            "ppid": 17368,
+            "rss_kib": 35287108,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean",
+            "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GaloisRepresentationsOfThetaLift",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46103,
+            "ppid": 17368,
+            "rss_kib": 19936512,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean4lean",
+            "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GaloisRepresentationsOfThetaLift",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46112,
+            "ppid": 17368,
+            "rss_kib": 16368388,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean4lean",
+            "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.AhSlimU",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46116,
+            "ppid": 17368,
+            "rss_kib": 20045712,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.FrobeniusTraceCountBoundOfCmEigensystemCount",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46119,
+            "ppid": 17368,
+            "rss_kib": 17285048,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46126,
+            "ppid": 17368,
+            "rss_kib": 5958536,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46130,
+            "ppid": 17368,
+            "rss_kib": 4047936,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46143,
+            "ppid": 17368,
+            "rss_kib": 685236,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          }
+        ],
+        "errors": [],
+        "observed_worker_count": 8,
+        "maximum_observed_worker_rss_gib": 33.652408599853516,
+        "finished": "2026-11-25T21:35:47.961735+00:00"
+      },
+      "pinned_process_identities_matched": true,
+      "resource_review_requested": false,
+      "resource_review_thresholds": {
+        "maximum_sampled_worker_rss_gib": 48,
+        "minimum_sampled_free_gib": 80,
+        "action": "Stop this monitor for agent review only; do not signal proof processes."
+      }
+    },
+    {
+      "time": "2026-11-25T21:36:41.165087+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-25T21:36:40.910534+00:00",
+      "counts": {
+        "lean_pass": 186308,
+        "lean4lean_pass": 186260,
+        "build_pass": 175125,
+        "lean4lean_fail": 48,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 8,
+      "running_workers": [
+        {
+          "pid": 46207,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.KeepNumU",
+          "seconds": 30
+        },
+        {
+          "pid": 46227,
+          "stage": "lean",
+          "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.TopCovolSlim2Use",
+          "seconds": 15.7
+        },
+        {
+          "pid": 46234,
+          "stage": "lean4lean",
+          "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.TopCovolSlim2Use",
+          "seconds": 12.7
+        },
+        {
+          "pid": 46237,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.HodgeBundleWeights.TopCovolSlim2Use",
+          "seconds": 12.2
+        },
+        {
+          "pid": 46238,
+          "stage": "build",
+          "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.KltOfAdjunctionKltLocalModel",
+          "seconds": 11.7
+        },
+        {
+          "pid": 46240,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VWinNumN",
+          "seconds": 11.2
+        },
+        {
+          "pid": 46241,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.FockModels.ArakSwapCovol",
+          "seconds": 10.7
+        },
+        {
+          "pid": 46245,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.DnEndsTop",
+          "seconds": 8.5
+        }
+      ],
+      "control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "full",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 1,
+      "pending_checks": 1,
+      "memory": {
+        "free_gib": 177.75116348266602,
+        "inactive_gib": 94.45222854614258,
+        "laundry_gib": 0.5826263427734375
+      },
+      "original_identities_match": false,
+      "identities": {
+        "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+        "12259": null,
+        "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+        "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+        "65893": "Sun Nov 22 17:49:13 2026 python3.12"
+      },
+      "comparator": {
+        "state": "finished",
+        "accepted": true,
+        "updated": "2026-11-24T05:54:10.863397+00:00"
+      },
+      "paranoid": {
+        "state": "finished",
+        "updated": "2026-11-25T12:36:11.276608+00:00",
+        "accepted": true
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n17368 Ss    2.6    107:26.65 python3.12\n20601 Ss    0.0      0:31.18 python3.12\n65893 Ss    0.0      8:49.41 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n",
+      "arc": {
+        "vfs.zfs.arc.free_target": 2446584,
+        "kstat.zfs.misc.arcstats.size": 75174549280,
+        "kstat.zfs.misc.arcstats.c": 76880872832,
+        "hw.pagesize": 4096
+      },
+      "source_worker_memory": {
+        "started": "2026-11-25T21:36:42.414058+00:00",
+        "parent_pid": 17368,
+        "parent_identity": {
+          "started": "2026-11-25T21:36:42.414058+00:00",
+          "finished": "2026-11-25T21:36:42.416393+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "17368",
+            "-o",
+            "lstart=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "Sat Nov 21 11:42:50 2026 python3.12\n",
+          "stderr": ""
+        },
+        "parent_identity_matched": true,
+        "scope": "Current direct children observed with pgrep then ps. Children may start or exit between reads; this is not a simultaneous census. RSS may include shared pages. No signals are sent.",
+        "children_query": {
+          "started": "2026-11-25T21:36:42.416418+00:00",
+          "finished": "2026-11-25T21:36:42.423162+00:00",
+          "argv": [
+            "pgrep",
+            "-P",
+            "17368"
+          ],
+          "rc": 0,
+          "stdout": "46207\n46227\n46234\n46237\n46240\n46241\n46245\n46268\n",
+          "stderr": ""
+        },
+        "process_query": {
+          "started": "2026-11-25T21:36:42.423225+00:00",
+          "finished": "2026-11-25T21:36:42.429443+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "46207,46227,46234,46237,46240,46241,46245,46268",
+            "-o",
+            "pid=",
+            "-o",
+            "ppid=",
+            "-o",
+            "rss=",
+            "-o",
+            "stat=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "46207 17368 32122620 I lean.real\n46227 17368 31249768 S check-exact\n46234 17368 28731172 S check-exact\n46237 17368 28379656 S lean.real\n46240 17368 27920396 S lean.real\n46241 17368 24456384 S lean.real\n46245 17368 19840204 S check-exact\n46268 17368    89724 R check-exact\n",
+          "stderr": ""
+        },
+        "workers": [
+          {
+            "pid": 46207,
+            "ppid": 17368,
+            "rss_kib": 32122620,
+            "stat": "I",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.KeepNumU",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46227,
+            "ppid": 17368,
+            "rss_kib": 31249768,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean",
+            "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.TopCovolSlim2Use",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46234,
+            "ppid": 17368,
+            "rss_kib": 28731172,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean4lean",
+            "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.MoriwakiBigness.HilbertSamuelApplications.TopCovolSlim2Use",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46237,
+            "ppid": 17368,
+            "rss_kib": 28379656,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.HodgeBundleWeights.TopCovolSlim2Use",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46240,
+            "ppid": 17368,
+            "rss_kib": 27920396,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VWinNumN",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46241,
+            "ppid": 17368,
+            "rss_kib": 24456384,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.FockModels.ArakSwapCovol",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46245,
+            "ppid": 17368,
+            "rss_kib": 19840204,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": "lean",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.DnEndsTop",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46268,
+            "ppid": 17368,
+            "rss_kib": 89724,
+            "stat": "R",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          }
+        ],
+        "errors": [],
+        "observed_worker_count": 8,
+        "maximum_observed_worker_rss_gib": 30.634517669677734,
+        "finished": "2026-11-25T21:36:42.429522+00:00"
+      },
+      "pinned_process_identities_matched": true,
+      "resource_review_requested": false,
+      "resource_review_thresholds": {
+        "maximum_sampled_worker_rss_gib": 48,
+        "minimum_sampled_free_gib": 80,
+        "action": "Stop this monitor for agent review only; do not signal proof processes."
+      }
+    },
+    {
+      "time": "2026-11-25T21:37:35.763318+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-25T21:37:32.087713+00:00",
+      "counts": {
+        "lean_pass": 186315,
+        "lean4lean_pass": 186268,
+        "build_pass": 175131,
+        "lean4lean_fail": 48,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 6,
+      "running_workers": [
+        {
+          "pid": 46305,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.FockModels.EveryCharacterE",
+          "seconds": 35.7
+        },
+        {
+          "pid": 46330,
+          "stage": "lean",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.KeepNumU",
+          "seconds": 18.8
+        },
+        {
+          "pid": 46336,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VWLevel",
+          "seconds": 17.2
+        },
+        {
+          "pid": 46337,
+          "stage": "build",
+          "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.TopCovolSlim2Use",
+          "seconds": 16.7
+        },
+        {
+          "pid": 46344,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.PublishedTheorems.NadelVanishingPairs.NadelVanishingLemmas.NadelVanishingTheorem",
+          "seconds": 10.7
+        },
+        {
+          "pid": 46363,
+          "stage": "build",
+          "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.KltOfKltRestrict",
+          "seconds": 0.5
+        }
+      ],
+      "control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "full",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 6,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 0,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 196.5184783935547,
+        "inactive_gib": 94.43225479125977,
+        "laundry_gib": 0.5826263427734375
+      },
+      "original_identities_match": false,
+      "identities": {
+        "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+        "12259": null,
+        "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+        "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+        "65893": "Sun Nov 22 17:49:13 2026 python3.12"
+      },
+      "comparator": {
+        "state": "finished",
+        "accepted": true,
+        "updated": "2026-11-24T05:54:10.863397+00:00"
+      },
+      "paranoid": {
+        "state": "finished",
+        "updated": "2026-11-25T12:36:11.276608+00:00",
+        "accepted": true
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n17368 Ss    1.8    107:27.74 python3.12\n20601 Ss    0.0      0:31.19 python3.12\n65893 Ss    0.0      8:49.52 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n",
+      "arc": {
+        "vfs.zfs.arc.free_target": 2446584,
+        "kstat.zfs.misc.arcstats.size": 74998792112,
+        "kstat.zfs.misc.arcstats.c": 76880872832,
+        "hw.pagesize": 4096
+      },
+      "source_worker_memory": {
+        "started": "2026-11-25T21:37:37.016972+00:00",
+        "parent_pid": 17368,
+        "parent_identity": {
+          "started": "2026-11-25T21:37:37.016972+00:00",
+          "finished": "2026-11-25T21:37:37.019500+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "17368",
+            "-o",
+            "lstart=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "Sat Nov 21 11:42:50 2026 python3.12\n",
+          "stderr": ""
+        },
+        "parent_identity_matched": true,
+        "scope": "Current direct children observed with pgrep then ps. Children may start or exit between reads; this is not a simultaneous census. RSS may include shared pages. No signals are sent.",
+        "children_query": {
+          "started": "2026-11-25T21:37:37.019525+00:00",
+          "finished": "2026-11-25T21:37:37.026313+00:00",
+          "argv": [
+            "pgrep",
+            "-P",
+            "17368"
+          ],
+          "rc": 0,
+          "stdout": "46336\n46337\n46363\n46365\n46367\n46370\n46305\n",
+          "stderr": ""
+        },
+        "process_query": {
+          "started": "2026-11-25T21:37:37.026382+00:00",
+          "finished": "2026-11-25T21:37:37.033166+00:00",
+          "argv": [
+            "ps",
+            "-p",
+            "46336,46337,46363,46365,46367,46370,46305",
+            "-o",
+            "pid=",
+            "-o",
+            "ppid=",
+            "-o",
+            "rss=",
+            "-o",
+            "stat=",
+            "-o",
+            "comm="
+          ],
+          "rc": 0,
+          "stdout": "46305 17368 56614240  I lean.real\n46336 17368 16720856 RE lean.real\n46337 17368 32664860  I lean.real\n46363 17368 11121548  S lean.real\n46365 17368 11023368  S check-exact\n46367 17368 10451852  S check-exact\n46370 17368  9491804  S lean.real\n",
+          "stderr": ""
+        },
+        "workers": [
+          {
+            "pid": 46305,
+            "ppid": 17368,
+            "rss_kib": 56614240,
+            "stat": "I",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.FockModels.EveryCharacterE",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46336,
+            "ppid": 17368,
+            "rss_kib": 16720856,
+            "stat": "RE",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VWLevel",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46337,
+            "ppid": 17368,
+            "rss_kib": 32664860,
+            "stat": "I",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.TopCovolSlim2Use",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46363,
+            "ppid": 17368,
+            "rss_kib": 11121548,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.KltOfKltRestrict",
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46365,
+            "ppid": 17368,
+            "rss_kib": 11023368,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46367,
+            "ppid": 17368,
+            "rss_kib": 10451852,
+            "stat": "S",
+            "comm": "check-exact",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          },
+          {
+            "pid": 46370,
+            "ppid": 17368,
+            "rss_kib": 9491804,
+            "stat": "S",
+            "comm": "lean.real",
+            "stage": null,
+            "module": null,
+            "module_attribution": "From a source status snapshot when PID matched; absent for newly started children."
+          }
+        ],
+        "errors": [],
+        "observed_worker_count": 7,
+        "maximum_observed_worker_rss_gib": 53.991546630859375,
+        "finished": "2026-11-25T21:37:37.033246+00:00"
+      },
+      "pinned_process_identities_matched": true,
+      "resource_review_requested": true,
+      "resource_review_thresholds": {
+        "maximum_sampled_worker_rss_gib": 48,
+        "minimum_sampled_free_gib": 80,
+        "action": "Stop this monitor for agent review only; do not signal proof processes."
+      }
+    }
+  ]
+}

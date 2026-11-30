@@ -1,0 +1,6 @@
+{"name": "process-semantics", "command": ["/usr/local/bin/python3.12", "-c", "import os,json,sys; closed=False\ntry:os.fstat(4096)\nexcept OSError:closed=True\nprint(json.dumps({'cwd':os.getcwd(),'env':os.environ.get('GRH_LAUNCH_CONTROL'),'fd_closed':closed}));print('stderr-marker',file=sys.stderr)"], "rc": 0, "seconds": 0.11696127709001303, "initially_running": true, "output": "stderr-marker\n{\"cwd\": \"/tmp/grh-verify/lean\", \"env\": \"preserved\", \"fd_closed\": false}\n", "log_sha256": "12e635ba6b2ab05ac691172de52c787117d3b65616c21ea5819b6839e83408ef"}
+Traceback (most recent call last):
+  File "/tmp/grh-verify/test-spawn-launcher.py", line 21, in <module>
+    assert answer=={'cwd':str(root),'env':'preserved','fd_closed':True};assert 'stderr-marker' in row['output']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

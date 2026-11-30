@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-11-21T23:36:23.181963+00:00",
+  "accepted": true,
+  "scope": "Scheduling controls only, not a proof result or demonstrated OOM prevention.",
+  "guard_sha256": "911378e3f32e5179969c1cd985d8d8ba7b1d543f17fb84ee0899ac18e2d5db2c",
+  "hysteresis_cases": [
+    {
+      "free_gib": 200,
+      "previously_held": true,
+      "held": false,
+      "jobs": 32
+    },
+    {
+      "free_gib": 100,
+      "previously_held": false,
+      "held": false,
+      "jobs": 32
+    },
+    {
+      "free_gib": 95,
+      "previously_held": false,
+      "held": true,
+      "jobs": 0
+    },
+    {
+      "free_gib": 100,
+      "previously_held": true,
+      "held": true,
+      "jobs": 0
+    },
+    {
+      "free_gib": 128,
+      "previously_held": true,
+      "held": false,
+      "jobs": 32
+    }
+  ],
+  "manual_hold_passed": true,
+  "invalid_policies_rejected": 5,
+  "actual_memory_counters": {
+    "free_gib": 140.0994758605957,
+    "inactive_gib": 94.36249923706055,
+    "laundry_gib": 70.61242294311523
+  }
+}

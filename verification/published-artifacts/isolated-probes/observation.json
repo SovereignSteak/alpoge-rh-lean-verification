@@ -1,0 +1,53 @@
+{
+  "observed_at": "2026-11-21T18:44:41.201760+00:00",
+  "source": "/tmp/grh-verify/lean/src/BuildAid/D1.lean",
+  "source_sha256": "31929a2acb212f4ff081fcbcf3be3450265e616d41567868214ed6a4d4e36208",
+  "source_text": "import Lean.LibrarySuggestions.Basic\nimport Lean.Elab.Command\n\nrun_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env \"CompanionTheory\"\n",
+  "files": [
+    {
+      "file": "lean-local.json",
+      "sha256": "f7d04cb0a8aca7b6a4a9bf76c914334c918247f57ee38483286bc26a462e685e"
+    },
+    {
+      "file": "lean-local.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "none-local.json",
+      "sha256": "b7190398c0cccafcb5199fedd16a5417f34862cf5497b4825900f4d973702ab4"
+    },
+    {
+      "file": "none-local.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "none-official.json",
+      "sha256": "b7190398c0cccafcb5199fedd16a5417f34862cf5497b4825900f4d973702ab4"
+    },
+    {
+      "file": "none-official.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "result.json",
+      "sha256": "79a99b7e46d55ef323f78934406a1aa808447adee986e61c416c00bde4d35f9b"
+    },
+    {
+      "file": "tree-local.json",
+      "sha256": "6196d1d58ed690a6339b51d487c3bb28e1e129f41c68f970cf179d2716e4df8c"
+    },
+    {
+      "file": "tree-local.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "tree-official.json",
+      "sha256": "6196d1d58ed690a6339b51d487c3bb28e1e129f41c68f970cf179d2716e4df8c"
+    },
+    {
+      "file": "tree-official.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "interpretation": "None of the five isolated variants reproduced the published BuildAid.D1 hash, either raw or after only replacing the Git-stamp bytes in memory. The original package tree variant exactly reproduced the active fresh artifact. Changing only the imported core to official Linux release oleans did not change the output. The cause of the remaining byte difference is unresolved. No active artifact was modified."
+}

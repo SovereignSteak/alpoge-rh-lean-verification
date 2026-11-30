@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-21T07:51:59.453859+00:00",
+  "passed": true,
+  "source_sha256": "4bc447f61ce34bea2001b14bb0c1dd28ced7a605c0200739254def9cb64133b0",
+  "controls": [
+    {
+      "target": "controlAllowed",
+      "exit_code": 0,
+      "output": "{\"accepted\":true,\"cached_axiom_extension_used\":false,\"environment_axioms\":[{\"module\":\"AxiomFixture\",\"name\":\"controlForbidden\"},{\"module\":\"Init.Prelude\",\"name\":\"isScalarObj\"},{\"module\":\"Init.Prelude\",\"name\":\"lcAny\"},{\"module\":\"Init.Prelude\",\"name\":\"lcCast\"},{\"module\":\"Init.Prelude\",\"name\":\"lcErased\"},{\"module\":\"Init.Prelude\",\"name\":\"lcProof\"},{\"module\":\"Init.Prelude\",\"name\":\"lcUnreachable\"},{\"module\":\"Init.Prelude\",\"name\":\"lcVoid\"},{\"module\":\"Init.Core\",\"name\":\"propext\"},{\"module\":\"Init.Prelude\",\"name\":\"sorryAx\"},{\"module\":\"Init.Prelude\",\"name\":\"Classical.choice\"},{\"module\":\"Init.Core\",\"name\":\"Lean.ofReduceBool\"},{\"module\":\"Init.Core\",\"name\":\"Lean.ofReduceNat\"},{\"module\":\"Init.Core\",\"name\":\"Lean.trustCompiler\"},{\"module\":\"Init.Prelude\",\"name\":\"Quot.lcInv\"},{\"module\":\"Init.Core\",\"name\":\"Quot.sound\"}],\"module\":\"AxiomFixture\",\"targets\":[{\"axioms\":[\"propext\"],\"permitted\":true,\"target\":\"controlAllowed\",\"visited_declarations\":6}]}\n",
+      "log_sha256": "d16377bb3e3f00c2773eaac6c02db0216134ebe830ddbee2867d5394bc7858d2"
+    },
+    {
+      "target": "controlForbiddenUse",
+      "exit_code": 1,
+      "output": "{\"accepted\":false,\"cached_axiom_extension_used\":false,\"environment_axioms\":[{\"module\":\"AxiomFixture\",\"name\":\"controlForbidden\"},{\"module\":\"Init.Prelude\",\"name\":\"isScalarObj\"},{\"module\":\"Init.Prelude\",\"name\":\"lcAny\"},{\"module\":\"Init.Prelude\",\"name\":\"lcCast\"},{\"module\":\"Init.Prelude\",\"name\":\"lcErased\"},{\"module\":\"Init.Prelude\",\"name\":\"lcProof\"},{\"module\":\"Init.Prelude\",\"name\":\"lcUnreachable\"},{\"module\":\"Init.Prelude\",\"name\":\"lcVoid\"},{\"module\":\"Init.Core\",\"name\":\"propext\"},{\"module\":\"Init.Prelude\",\"name\":\"sorryAx\"},{\"module\":\"Init.Prelude\",\"name\":\"Classical.choice\"},{\"module\":\"Init.Core\",\"name\":\"Lean.ofReduceBool\"},{\"module\":\"Init.Core\",\"name\":\"Lean.ofReduceNat\"},{\"module\":\"Init.Core\",\"name\":\"Lean.trustCompiler\"},{\"module\":\"Init.Prelude\",\"name\":\"Quot.lcInv\"},{\"module\":\"Init.Core\",\"name\":\"Quot.sound\"}],\"module\":\"AxiomFixture\",\"targets\":[{\"axioms\":[\"controlForbidden\"],\"permitted\":false,\"target\":\"controlForbiddenUse\",\"visited_declarations\":3}]}\n",
+      "log_sha256": "b68f5d1dcab632874622649ab328b2b1c035524efbcb8c3e064d0b85e1701b6c"
+    },
+    {
+      "target": "missingTarget",
+      "exit_code": 1,
+      "output": "uncaught exception: failed to trace missingTarget: missing declaration\n",
+      "log_sha256": "d2fed70bbdb11e3c642f156cd9f9fc6878b8e67621a1fb058b6b223f5e9a9876"
+    }
+  ],
+  "scope": "Controls only; the full Main axiom trace must run after the fresh source build completes."
+}

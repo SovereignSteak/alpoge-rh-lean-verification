@@ -1,0 +1,20 @@
+{
+  "scope": "Five-minute resource and progress observation with batch four, unchanged 32-worker cap and memory thresholds; not proof acceptance.",
+  "raw_sha256": "8c0723cfa7024439342c6db0491ccfe11c467f153b76d36a449dda895c917a6c",
+  "first_time": "2026-11-22T00:48:53.243710+00:00",
+  "last_time": "2026-11-22T00:53:53.244679+00:00",
+  "memory_samples": 301,
+  "progress_samples": 31,
+  "minimum_free_gib": 80.22552490234375,
+  "maximum_sampled_workers": 32,
+  "new_hold_events": 21,
+  "held_seconds_from_events": 203.527603,
+  "count_deltas": {
+    "lean_pass": 181,
+    "lean4lean_pass": 181,
+    "build_pass": 287,
+    "lean4lean_fail": 0
+  },
+  "completed_stages_per_second": 2.1633263457892364,
+  "decision": "Do not retain batch four at cap 32 under the present memory load. Frequent guard holds coincided with a lower overall stage completion rate. Test cap 24 with 12 replay slots at the same batch and memory thresholds. Different module mixes preclude a controlled causal performance claim."
+}

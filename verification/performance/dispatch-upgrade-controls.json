@@ -1,0 +1,62 @@
+{
+  "checked_at": "2026-11-21T17:39:31.535625+00:00",
+  "passed": true,
+  "candidate_hashes": {
+    "verify_parallel.py": "46d6b96e77c2dc0ff7a37dbe108e44a5266cae65559ef3bc1e661b3b735986e1",
+    "audit_run.py": "f75e1433207ea96b0fe4c45d59945511366fae2258702743a10b96915fb6beb2",
+    "audit_duplicate_replays.py": "8adc016ed00920657d9e9a2239c4d2ee2809ac4d555921937ae9d94230eaa980"
+  },
+  "controls": [
+    {
+      "control": "valid-two-upgrade-chain-preserves-supplement",
+      "errors": [],
+      "supplemental_duplicate_replays": 42,
+      "module_checks_complete": false
+    },
+    {
+      "control": "missing-runner-transition",
+      "errors": [
+        "latest runner upgrade does not match current identity",
+        "supplemental replay refers to a different primary run identity"
+      ],
+      "supplemental_duplicate_replays": 42,
+      "module_checks_complete": false
+    },
+    {
+      "control": "changed-proof-input-in-history",
+      "errors": [
+        "runner upgrade identity chain is broken",
+        "runner upgrade changed proof input identity",
+        "supplemental replay refers to a different primary run identity"
+      ],
+      "supplemental_duplicate_replays": 42,
+      "module_checks_complete": false
+    },
+    {
+      "control": "changed-preserved-journal",
+      "errors": [
+        "receipts before runner upgrade changed",
+        "supplemental replay refers to a different primary run identity"
+      ],
+      "supplemental_duplicate_replays": 42,
+      "module_checks_complete": false
+    },
+    {
+      "control": "unrecorded-supplemental-runner",
+      "errors": [
+        "supplemental replay refers to a different primary run identity"
+      ],
+      "supplemental_duplicate_replays": 42,
+      "module_checks_complete": false
+    },
+    {
+      "control": "changed-supplemental-proof-input",
+      "errors": [
+        "supplemental replay refers to a different primary run identity"
+      ],
+      "supplemental_duplicate_replays": 42,
+      "module_checks_complete": false
+    }
+  ],
+  "scope": "Copied receipt and upgrade evidence only; the live runner remains unchanged during these tests."
+}

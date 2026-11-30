@@ -1,0 +1,2028 @@
+{
+  "scope": "Five-minute scheduling observation; not proof acceptance, causal throughput evidence, or an OOM guarantee.",
+  "observer_sha256": "932d53b71adf5edd169df8b5d4317f584ee58738d5008a2e537ec6f6e83a8985",
+  "guard_sha256": "f53c89686417df11125bd7965a37515b8d1e29260f871ef499bebfb4d7ddaa5b",
+  "first_time": "2026-11-22T20:39:43.238331+00:00",
+  "last_time": "2026-11-22T20:44:43.238260+00:00",
+  "memory_samples": 301,
+  "progress_samples": 31,
+  "elapsed_seconds": 299.9999289512634,
+  "policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 100
+  },
+  "state_changed": false,
+  "original_process_identities_matched": true,
+  "minimum_free_gib": 90.12046432495117,
+  "maximum_sampled_workers": 8,
+  "count_deltas": {
+    "lean_pass": 63,
+    "lean4lean_pass": 63,
+    "build_pass": 63,
+    "lean4lean_fail": 0,
+    "lean4lean-high_pass": 0
+  },
+  "counts_before_release": {
+    "lean_pass": 95954,
+    "lean4lean_pass": 95907,
+    "build_pass": 84769,
+    "lean4lean_fail": 47,
+    "lean4lean-high_pass": 5
+  },
+  "last_counts": {
+    "lean_pass": 96017,
+    "lean4lean_pass": 95970,
+    "build_pass": 84832,
+    "lean4lean_fail": 47,
+    "lean4lean-high_pass": 5
+  },
+  "guard_mode_seconds_from_events": {
+    "paused": 101.25077772140503,
+    "small_recovery": 182.68216395378113,
+    "recovery": 16.06698727607727
+  },
+  "source_starts_by_guard_mode_at_event_time": {
+    "recovery": 142,
+    "small_recovery": 49
+  },
+  "small_recovery_starts_at_least_two_seconds_after_control_change": [
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:38:54.254433+00:00",
+        "pid": 41636,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIsEtaTildeUnramified",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIsEtaTildeUnramified"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:38:47.930465+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.81952285766602,
+          "inactive_gib": 134.52871704101562,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 6.323967933654785
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:38:58.762395+00:00",
+        "pid": 41645,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepMemSm",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepMemSm"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:38:47.930465+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.81952285766602,
+          "inactive_gib": 134.52871704101562,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 10.831929922103882
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:39:03.376583+00:00",
+        "pid": 41652,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepMemSm",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepMemSm"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:38:47.930465+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.81952285766602,
+          "inactive_gib": 134.52871704101562,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 15.446118116378784
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:39:07.884754+00:00",
+        "pid": 41661,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.HeckeCharLocalComponentExistsUniqueUnitaryStatement",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.HeckeCharLocalComponentExistsUniqueUnitaryStatement"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:38:47.930465+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.81952285766602,
+          "inactive_gib": 134.52871704101562,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 19.954288959503174
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:39:12.499218+00:00",
+        "pid": 41668,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.HeckeCharLocalComponentExistsUniqueUnitaryStatement",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.HeckeCharLocalComponentExistsUniqueUnitaryStatement"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:38:47.930465+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.81952285766602,
+          "inactive_gib": 134.52871704101562,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 24.568753004074097
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:39:17.008096+00:00",
+        "pid": 41676,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MultRealElt",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MultRealElt"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:38:47.930465+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.81952285766602,
+          "inactive_gib": 134.52871704101562,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 29.0776309967041
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:39:19.018602+00:00",
+        "pid": 41680,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MultRealElt",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MultRealElt"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:38:47.930465+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.81952285766602,
+          "inactive_gib": 134.52871704101562,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 31.088136911392212
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:39:57.098768+00:00",
+        "pid": 41817,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ParahoricLevelLiftsExistStatement",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ParahoricLevelLiftsExistStatement"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:39:53.162978+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.54171371459961,
+          "inactive_gib": 134.66162109375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 3.9357900619506836
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:40:02.211498+00:00",
+        "pid": 41827,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ParahoricLevelLiftsExistStatement",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ParahoricLevelLiftsExistStatement"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:39:53.162978+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.54171371459961,
+          "inactive_gib": 134.66162109375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 9.0485200881958
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:40:06.219233+00:00",
+        "pid": 41842,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IdempotentSumAddConjIdempotentConjFixed",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IdempotentSumAddConjIdempotentConjFixed"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:39:53.162978+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.54171371459961,
+          "inactive_gib": 134.66162109375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 13.056255102157593
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:40:10.726974+00:00",
+        "pid": 41849,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IdempotentSumAddConjIdempotentConjFixed",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IdempotentSumAddConjIdempotentConjFixed"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:39:53.162978+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.54171371459961,
+          "inactive_gib": 134.66162109375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 17.563996076583862
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:40:15.341895+00:00",
+        "pid": 41863,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.RankOneLocalComponentDet",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.RankOneLocalComponentDet"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:39:53.162978+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.54171371459961,
+          "inactive_gib": 134.66162109375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 22.178917169570923
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:40:18.852216+00:00",
+        "pid": 41868,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.RankOneLocalComponentDet",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.RankOneLocalComponentDet"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:39:53.162978+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.54171371459961,
+          "inactive_gib": 134.66162109375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 25.68923807144165
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:40:42.776224+00:00",
+        "pid": 41959,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.RankOneLocalComponentDetStatement",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.RankOneLocalComponentDetStatement"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:40:40.330153+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.22434997558594,
+          "inactive_gib": 134.74596786499023,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 2.446070909500122
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:40:47.784708+00:00",
+        "pid": 41973,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.RankOneLocalComponentDetStatement",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.RankOneLocalComponentDetStatement"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:40:40.330153+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.22434997558594,
+          "inactive_gib": 134.74596786499023,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 7.454555034637451
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:41:39.415512+00:00",
+        "pid": 42115,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.EqCompSectionOfSurjectiveAppTop",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.EqCompSectionOfSurjectiveAppTop"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:41:11.441026+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.7189826965332,
+          "inactive_gib": 134.74795150756836,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 27.974486112594604
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:41:44.026128+00:00",
+        "pid": 42133,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.EqCompSectionOfSurjectiveAppTop",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.EqCompSectionOfSurjectiveAppTop"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:41:11.441026+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.7189826965332,
+          "inactive_gib": 134.74795150756836,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 32.58510208129883
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:41:48.034343+00:00",
+        "pid": 42139,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Definitions.Divisors.IsEtLevZero",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Definitions.Divisors.IsEtLevZero"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:41:11.441026+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.7189826965332,
+          "inactive_gib": 134.74795150756836,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 36.59331703186035
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:41:52.041967+00:00",
+        "pid": 42145,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Definitions.Divisors.IsEtLevZero",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Definitions.Divisors.IsEtLevZero"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:41:11.441026+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.7189826965332,
+          "inactive_gib": 134.74795150756836,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 40.60094094276428
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:41:55.156679+00:00",
+        "pid": 42165,
+        "stage": "lean",
+        "module": "Formalism.SharpRestriction.Divisibility.GeneratorPowers.ChartTransportSt",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Formalism.SharpRestriction.Divisibility.GeneratorPowers.ChartTransportSt"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:41:11.441026+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.7189826965332,
+          "inactive_gib": 134.74795150756836,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 43.71565294265747
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:03.830480+00:00",
+        "pid": 42200,
+        "stage": "lean",
+        "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.DiscreteValuationRings.PullGen",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.DiscreteValuationRings.PullGen"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:00.612091+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.88179779052734,
+          "inactive_gib": 134.71018600463867,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 3.2183890342712402
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:04.340270+00:00",
+        "pid": 42202,
+        "stage": "lean4lean",
+        "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.DiscreteValuationRings.PullGen",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.DiscreteValuationRings.PullGen"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:00.612091+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.88179779052734,
+          "inactive_gib": 134.71018600463867,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 3.7281789779663086
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:18.472292+00:00",
+        "pid": 42234,
+        "stage": "lean",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.CapS",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.CapS"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:12.654810+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 100.57625579833984,
+          "inactive_gib": 134.8040771484375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 5.817481994628906
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:22.480332+00:00",
+        "pid": 42240,
+        "stage": "lean4lean",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.CapS",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.CapS"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:12.654810+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 100.57625579833984,
+          "inactive_gib": 134.8040771484375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 9.82552194595337
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:26.595915+00:00",
+        "pid": 42256,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.ModuliProofs.SubsingletonSpDualNumber",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.ModuliProofs.SubsingletonSpDualNumber"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:12.654810+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 100.57625579833984,
+          "inactive_gib": 134.8040771484375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 13.941105127334595
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:30.105590+00:00",
+        "pid": 42262,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.ModuliProofs.SubsingletonSpDualNumber",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.ModuliProofs.SubsingletonSpDualNumber"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:12.654810+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 100.57625579833984,
+          "inactive_gib": 134.8040771484375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 17.450780153274536
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:30.612754+00:00",
+        "pid": 42264,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.SurjectiveAppOfIsAbelianScheme",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.SurjectiveAppOfIsAbelianScheme"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:12.654810+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 100.57625579833984,
+          "inactive_gib": 134.8040771484375,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 17.95794415473938
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:56.022065+00:00",
+        "pid": 42367,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.DegenerationProofs.EqOfValFGeneric",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.DegenerationProofs.EqOfValFGeneric"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:49.787662+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.12522888183594,
+          "inactive_gib": 134.77817153930664,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 6.234402894973755
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:42:59.531743+00:00",
+        "pid": 42375,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsIrreducibleSmoothQuotient",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsIrreducibleSmoothQuotient"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:42:49.787662+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.12522888183594,
+          "inactive_gib": 134.77817153930664,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 9.744081020355225
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:43:15.347874+00:00",
+        "pid": 42436,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.ImportsBisTer",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.ImportsBisTer"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:43:12.873554+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.6403694152832,
+          "inactive_gib": 134.78217697143555,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 2.4743199348449707
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:43:37.635673+00:00",
+        "pid": 42509,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.SplitPlaceCompletionRealSubfieldRingEquiv",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.SplitPlaceCompletionRealSubfieldRingEquiv"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:43:34.953205+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.31742095947266,
+          "inactive_gib": 134.99430465698242,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 2.6824679374694824
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:43:42.644120+00:00",
+        "pid": 42519,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.SplitPlaceCompletionRealSubfieldRingEquiv",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.SplitPlaceCompletionRealSubfieldRingEquiv"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:43:34.953205+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.31742095947266,
+          "inactive_gib": 134.99430465698242,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 7.690914869308472
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:43:46.760899+00:00",
+        "pid": 42540,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.UnrAtOfMulLeft",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.SatakeParameters.UnrAtOfMulLeft"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:43:34.953205+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.31742095947266,
+          "inactive_gib": 134.99430465698242,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 11.80769395828247
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:44:10.130154+00:00",
+        "pid": 42636,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.UnitaryExistence.LandherrStOfHasseNormSt",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.UnitaryExistence.LandherrStOfHasseNormSt"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:44:08.073330+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.78258895874023,
+          "inactive_gib": 135.10496520996094,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 2.056823968887329
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T20:44:14.138215+00:00",
+        "pid": 42649,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.UnitaryExistence.LandherrStOfHasseNormSt",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.UnitaryExistence.LandherrStOfHasseNormSt"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T20:44:08.073330+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 2,
+          "check_jobs": 2,
+          "memory_reserve_gib": 200,
+          "launch_batch": 1
+        },
+        "mode": "small_recovery",
+        "memory": {
+          "free_gib": 101.78258895874023,
+          "inactive_gib": 135.10496520996094,
+          "laundry_gib": 74.02739715576172
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104,
+          "small_recovery_jobs": 2,
+          "small_recovery_free_gib": 100
+        }
+      },
+      "seconds_since_control_change": 6.064885139465332
+    }
+  ],
+  "source_status_with_small_recovery_cap": [
+    {
+      "sample_time": "2026-11-22T20:40:03.238266+00:00",
+      "source_updated": "2026-11-22T20:40:01.203483+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:40:13.238255+00:00",
+      "source_updated": "2026-11-22T20:40:11.333381+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:40:23.238273+00:00",
+      "source_updated": "2026-11-22T20:40:21.509175+00:00",
+      "workers": 8,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:40:43.238273+00:00",
+      "source_updated": "2026-11-22T20:40:41.767386+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:40:53.238260+00:00",
+      "source_updated": "2026-11-22T20:40:51.938371+00:00",
+      "workers": 8,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:41:13.238293+00:00",
+      "source_updated": "2026-11-22T20:41:12.185131+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:41:23.238269+00:00",
+      "source_updated": "2026-11-22T20:41:22.297037+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:41:33.238290+00:00",
+      "source_updated": "2026-11-22T20:41:32.403813+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:41:43.238258+00:00",
+      "source_updated": "2026-11-22T20:41:42.517528+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:41:53.238257+00:00",
+      "source_updated": "2026-11-22T20:41:52.646969+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:42:03.238258+00:00",
+      "source_updated": "2026-11-22T20:42:02.819341+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:42:13.238277+00:00",
+      "source_updated": "2026-11-22T20:42:12.961361+00:00",
+      "workers": 3,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:42:23.238260+00:00",
+      "source_updated": "2026-11-22T20:42:23.087691+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:42:33.238310+00:00",
+      "source_updated": "2026-11-22T20:42:23.087691+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:43:03.238268+00:00",
+      "source_updated": "2026-11-22T20:42:53.512860+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:43:23.238292+00:00",
+      "source_updated": "2026-11-22T20:43:13.839792+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:43:33.238269+00:00",
+      "source_updated": "2026-11-22T20:43:24.013850+00:00",
+      "workers": 8,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:43:53.238283+00:00",
+      "source_updated": "2026-11-22T20:43:44.249314+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:44:23.238267+00:00",
+      "source_updated": "2026-11-22T20:44:14.741201+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:44:33.238260+00:00",
+      "source_updated": "2026-11-22T20:44:24.900797+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    },
+    {
+      "sample_time": "2026-11-22T20:44:43.238260+00:00",
+      "source_updated": "2026-11-22T20:44:35.007816+00:00",
+      "workers": 2,
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      }
+    }
+  ],
+  "raw_sha256": "06534425cf59cca93dc77b1ce26c0c9ff31fb8a4f757c419b91d66fa95019845",
+  "source_events_sha256": "820629b55f481216e347e1fbe0dd9dab916cd402ee2dbdf85fda0ae32aa3c976",
+  "guard_events_sha256": "77f97f4a39727aff58e5086154c88791e549364a9e1c9c0221f8c9bf19ca478f",
+  "source_events_offset": 220844216,
+  "source_events_bytes": 153647,
+  "timing_qualification": "Statuses may lag about ten seconds. Event timestamps associate starts with control-write intervals, but do not establish which control the scheduler had read. Counter deltas begin at release; the sampling window starts later.",
+  "first_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 87161568   1257:59.12 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.9   722260     29:54.61 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.1 71353724   2240:34.99 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    24148      0:06.88 python3.12\n41512 Sun Nov 22 14:37:56 2026 Ss    0.0    23128      0:00.36 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "last_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 87211660   1262:58.57 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.2   722344     29:57.97 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.1 71353724   2245:34.44 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    24148      0:06.91 python3.12\n41512 Sun Nov 22 14:37:56 2026 Ss    0.0    23228      0:00.87 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "sampled_window_count_deltas": {
+    "lean_pass": 51,
+    "lean4lean_pass": 51,
+    "build_pass": 51,
+    "lean4lean_fail": 0,
+    "lean4lean-high_pass": 0
+  },
+  "sampled_window_source_starts_by_guard_mode_at_event_time": {
+    "small_recovery": 40,
+    "recovery": 107
+  },
+  "decision": "Retain the optional two-worker tier at 100\u2013104 GiB free during recovery, with one start per scheduler iteration. Actual source snapshots and starts exercised the tier; source build and both replay counts advanced without new failures. The 96 GiB stop threshold, existing eight/full twenty worker tiers, and 200 GiB reserve remain unchanged. Disable small_recovery_jobs to recover V3 admission. No causal speedup, future memory safety, or proof completion is claimed.",
+  "decision_at": "2026-11-22T20:45:44.026476+00:00"
+}

@@ -1,0 +1,68 @@
+{
+  "changed_at": "2026-11-22T00:11:38.996000+00:00",
+  "reason": "The emergency free-plus-inactive reserve blocked queued work with spare worker slots while every sampled immediately-free value exceeded 128 GiB. Retain the direct free-page guard and lower worker cap.",
+  "before": {
+    "jobs": 32,
+    "check_jobs": 16,
+    "launch_batch": 2,
+    "memory_reserve_gib": 240,
+    "stop_free_gib": 96,
+    "resume_free_gib": 128,
+    "hold": false
+  },
+  "after": {
+    "jobs": 32,
+    "check_jobs": 16,
+    "launch_batch": 2,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 128,
+    "hold": false
+  },
+  "memory_before": {
+    "free_gib": 138.37069702148438,
+    "inactive_gib": 101.4474983215332,
+    "laundry_gib": 72.49215316772461
+  },
+  "source_before": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T00:11:38.546082+00:00",
+    "elapsed_seconds": 23243.515444669873,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 52661,
+      "lean4lean_pass": 52615,
+      "build_pass": 62068,
+      "lean4lean_fail": 47
+    },
+    "ready_builds": 1513,
+    "pending_checks": 41173,
+    "available_gib": 249.1,
+    "control": {
+      "jobs": 32,
+      "check_jobs": 16,
+      "memory_reserve_gib": 240,
+      "launch_batch": 2
+    }
+  },
+  "source_workers_before": 16,
+  "baseline_failure_counters": {
+    "lean4lean_fail": 47
+  },
+  "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+  "guard_identity": "Sat Nov 21 17:36:23 2026 python3.12",
+  "observation_sha256": "f0c73913e7bfd96810dba242d70ab9c76fb2d3b9252081492ade3abea15a1c1d",
+  "samples": 10,
+  "samples_with_reserve_gate_and_spare_slots": 3,
+  "minimum_sampled_free_gib": 136.48211669921875,
+  "scope": "Scheduling adjustment only; no proof checker, compiler option, or live verifier was changed.",
+  "applied_at": "2026-11-22T00:11:39.497164+00:00",
+  "effective_control": {
+    "jobs": 32,
+    "check_jobs": 16,
+    "memory_reserve_gib": 200,
+    "launch_batch": 2
+  }
+}

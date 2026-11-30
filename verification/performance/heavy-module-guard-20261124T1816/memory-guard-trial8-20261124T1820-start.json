@@ -1,0 +1,24 @@
+{
+  "changed_at": "2026-11-24T18:20:43.203113+00:00",
+  "reason": "Twelve-worker admission kept free memory above 108 GiB but oscillated across stop and resume thresholds; trial eight workers and four checks with one launch per scheduler iteration to stabilize free pages.",
+  "previous_policy": "runs/parallel/memory-guard-policy-pretrial8-20261124T1820.json",
+  "previous_sha256": "098f4b1a1dace3fba17a221271280d2f3bfd94f10833e3c13096718829f461dd",
+  "new_policy": "runs/parallel/memory-guard-policy.json",
+  "new_sha256": "c79fcaefbc785e4799d702af292edf7a0d922a752864d83d41fbd43b907d432d",
+  "new_values": {
+    "jobs": 8,
+    "check_jobs": 4,
+    "launch_batch": 1,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 120,
+    "resume_free_gib": 160,
+    "hold": false,
+    "recovery_jobs": 3,
+    "recovery_free_gib": 136,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 124,
+    "middle_recovery_jobs": 3,
+    "middle_recovery_free_gib": 128
+  },
+  "scope": "Scheduling guard only; unchanged checker inputs and already-running proof processes."
+}

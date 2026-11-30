@@ -1,0 +1,298 @@
+{
+  "started": "2026-11-22T01:48:10.297025+00:00",
+  "state": "deferred_conditions_changed",
+  "before": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 120,
+    "hold": false
+  },
+  "reason": "After the earlier deferred preflight, long-running builds again kept new launches held with ready work, spare worker slots, and free memory above 112 GiB. Reduce only restart hysteresis if three fresh observations confirm the hold.",
+  "scope": "Scheduling only; the 96 GiB stop threshold, concurrency caps, proof tools and source scheduler remain unchanged. No OOM guarantee.",
+  "earlier_deferred_record_sha256": "51869a5cee63f730b2ad8e532f25565c62bc66238e9a431109193a4d518983f7",
+  "samples": [
+    {
+      "time": "2026-11-22T01:48:10.297544+00:00",
+      "memory": {
+        "free_gib": 119.49872589111328,
+        "inactive_gib": 103.25130462646484,
+        "laundry_gib": 72.89686584472656
+      },
+      "source_status": {
+        "pid": 17368,
+        "state": "running",
+        "updated": "2026-11-22T01:48:05.124775+00:00",
+        "elapsed_seconds": 29030.10888271313,
+        "source_modules": 175187,
+        "dependency_modules": 11185,
+        "counts": {
+          "lean_pass": 57934,
+          "lean4lean_pass": 57887,
+          "build_pass": 64911,
+          "lean4lean_fail": 47
+        },
+        "ready_builds": 692,
+        "pending_checks": 36329,
+        "available_gib": 218.8,
+        "control": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "running": [
+          {
+            "pid": 58642,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.GeoHalfUpd",
+            "seconds": 625.7
+          },
+          {
+            "pid": 60424,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.MemLevelGroupFaceLevelIffFlagGroupStatement",
+            "seconds": 33.3
+          },
+          {
+            "pid": 60425,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PrincipalLevelFormMemSpanAdelicRationalFormsStatement",
+            "seconds": 33.3
+          },
+          {
+            "pid": 60427,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ReFaceScalarsErrorsReadings",
+            "seconds": 33.3
+          },
+          {
+            "pid": 60428,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ReadUpdSKeep",
+            "seconds": 32.8
+          }
+        ]
+      },
+      "effective_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_status": {
+        "state": "guarding",
+        "updated": "2026-11-22T01:48:06.825770+00:00",
+        "pid": 39566,
+        "held": true,
+        "control": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "memory": {
+          "free_gib": 117.45050811767578,
+          "inactive_gib": 103.29168319702148,
+          "laundry_gib": 72.89686584472656
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 120,
+          "hold": false
+        }
+      },
+      "worker_processes": "  PID STARTED                  STAT %CPU     RSS     TIME COMMAND\n58642 Sat Nov 21 19:37:39 2026 I    99.1 8555296 10:30.34 lean.real\n60427 Sat Nov 21 19:47:31 2026 I    97.0 8469560  0:38.52 lean.real\n60428 Sat Nov 21 19:47:32 2026 I    93.6 9012156  0:38.02 lean.real\n"
+    },
+    {
+      "time": "2026-11-22T01:48:15.304906+00:00",
+      "memory": {
+        "free_gib": 119.49872589111328,
+        "inactive_gib": 103.25241088867188,
+        "laundry_gib": 72.89686584472656
+      },
+      "source_status": {
+        "pid": 17368,
+        "state": "running",
+        "updated": "2026-11-22T01:48:15.195494+00:00",
+        "elapsed_seconds": 29040.180591762997,
+        "source_modules": 175187,
+        "dependency_modules": 11185,
+        "counts": {
+          "lean_pass": 57934,
+          "lean4lean_pass": 57887,
+          "build_pass": 64913,
+          "lean4lean_fail": 47
+        },
+        "ready_builds": 692,
+        "pending_checks": 36333,
+        "available_gib": 222.8,
+        "control": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "running": [
+          {
+            "pid": 58642,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.GeoHalfUpd",
+            "seconds": 635.7
+          },
+          {
+            "pid": 60427,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ReFaceScalarsErrorsReadings",
+            "seconds": 43.4
+          },
+          {
+            "pid": 60428,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ReadUpdSKeep",
+            "seconds": 42.9
+          }
+        ]
+      },
+      "effective_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_status": {
+        "state": "guarding",
+        "updated": "2026-11-22T01:48:06.825770+00:00",
+        "pid": 39566,
+        "held": true,
+        "control": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "memory": {
+          "free_gib": 117.45050811767578,
+          "inactive_gib": 103.29168319702148,
+          "laundry_gib": 72.89686584472656
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 120,
+          "hold": false
+        }
+      },
+      "worker_processes": "  PID STARTED                  STAT %CPU     RSS     TIME COMMAND\n58642 Sat Nov 21 19:37:39 2026 I    99.1 8555296 10:35.34 lean.real\n60427 Sat Nov 21 19:47:31 2026 I    98.0 8474292  0:43.52 lean.real\n60428 Sat Nov 21 19:47:32 2026 I    94.3 9014220  0:43.03 lean.real\n"
+    },
+    {
+      "time": "2026-11-22T01:48:20.313216+00:00",
+      "memory": {
+        "free_gib": 118.24896240234375,
+        "inactive_gib": 103.14204788208008,
+        "laundry_gib": 72.89686584472656
+      },
+      "source_status": {
+        "pid": 17368,
+        "state": "running",
+        "updated": "2026-11-22T01:48:15.195494+00:00",
+        "elapsed_seconds": 29040.180591762997,
+        "source_modules": 175187,
+        "dependency_modules": 11185,
+        "counts": {
+          "lean_pass": 57934,
+          "lean4lean_pass": 57887,
+          "build_pass": 64913,
+          "lean4lean_fail": 47
+        },
+        "ready_builds": 692,
+        "pending_checks": 36333,
+        "available_gib": 222.8,
+        "control": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "running": [
+          {
+            "pid": 58642,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.GeoHalfUpd",
+            "seconds": 635.7
+          },
+          {
+            "pid": 60427,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ReFaceScalarsErrorsReadings",
+            "seconds": 43.4
+          },
+          {
+            "pid": 60428,
+            "stage": "build",
+            "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ReadUpdSKeep",
+            "seconds": 42.9
+          }
+        ]
+      },
+      "effective_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_status": {
+        "state": "guarding",
+        "updated": "2026-11-22T01:48:16.865384+00:00",
+        "pid": 39566,
+        "held": true,
+        "control": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "memory": {
+          "free_gib": 119.49872589111328,
+          "inactive_gib": 103.25302505493164,
+          "laundry_gib": 72.89686584472656
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 120,
+          "hold": false
+        }
+      },
+      "worker_processes": "  PID STARTED                  STAT %CPU     RSS     TIME COMMAND\n58642 Sat Nov 21 19:37:39 2026 I    99.1 8555296 10:40.35 lean.real\n60427 Sat Nov 21 19:47:31 2026 I    98.5 8482124  0:48.53 lean.real\n"
+    }
+  ],
+  "guard_identity": {
+    "started": "2026-11-22T00:47:41.610432+00:00",
+    "pid": 39566,
+    "process_identity": "Sat Nov 21 18:47:41 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 2
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  }
+}

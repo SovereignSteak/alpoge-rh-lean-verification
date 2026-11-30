@@ -1,0 +1,258 @@
+{
+  "started": "2026-11-22T21:05:35.706129+00:00",
+  "state": "small_tier_restored_and_progress_confirmed",
+  "reason": "The preceding ten minutes used only the small tier and pauses, with no eight-worker recovery. Test the already validated disabled-tier behavior on the current workload; workload differences prevent a causal speed claim.",
+  "guard_identity": {
+    "started": "2026-11-22T20:37:56.752957+00:00",
+    "pid": 41512,
+    "process_identity": "Sun Nov 22 14:37:56 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "f53c89686417df11125bd7965a37515b8d1e29260f871ef499bebfb4d7ddaa5b",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "protected_process_identities": {
+    "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+    "20061": "Sat Nov 21 00:52:08 2026 leanchecker",
+    "12259": "Sat Nov 21 17:39:59 2026 leanchecker-paranoi",
+    "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+    "9304": "Fri Nov 20 17:25:15 2026 xmrig"
+  },
+  "old_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 100
+  },
+  "trial_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104,
+    "small_recovery_jobs": 0,
+    "small_recovery_free_gib": 100
+  },
+  "memory_before": {
+    "free_gib": 99.37142944335938,
+    "inactive_gib": 139.19404983520508,
+    "laundry_gib": 74.02737426757812
+  },
+  "source_status_before": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T21:05:30.942101+00:00",
+    "elapsed_seconds": 98475.88914549723,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 96147,
+      "lean4lean_pass": 96100,
+      "build_pass": 84964,
+      "lean4lean_fail": 47,
+      "lean4lean-high_pass": 5
+    },
+    "ready_builds": 1661,
+    "pending_checks": 2,
+    "available_gib": 238.6,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": [
+      {
+        "pid": 45378,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NcardRationalPointsTranslatedCompactLePow",
+        "seconds": 4.0
+      },
+      {
+        "pid": 45380,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NcardRationalPointsTranslatedCompactLePow",
+        "seconds": 3.5
+      }
+    ]
+  },
+  "preceding_window": {
+    "begin": "2026-11-22T20:55:35.704849+00:00",
+    "end": "2026-11-22T21:05:35.704849+00:00",
+    "mode_seconds": {
+      "paused": 310.934657,
+      "small_recovery": 289.065343
+    },
+    "guard_events_sha256": "a1da91eb9a4daa851c6f4e1b4654b1c93069b4b1803f61e766860557df2a7e32"
+  },
+  "controls_sha256": "942b90708326cba558bfecc0990612d57e89edb8917081532429e9a6056b4158",
+  "source_events_offset": 221323019,
+  "guard_events_offset": 244630,
+  "scope": "Scheduling observation only. No proof checker, compiler, source scheduler, or guard executable is changed or signaled.",
+  "decision": "End the disabled-tier trial early: all source workers became idle, memory remained below the 104 GiB normal recovery threshold, and no source builds advanced. Restore the optional two-worker tier to permit progress under this workload. This does not establish a general throughput advantage.",
+  "restored_at": "2026-11-22T21:09:00.726028+00:00",
+  "source_status_before_restore": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T21:08:53.130096+00:00",
+    "elapsed_seconds": 98678.0703355223,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 96149,
+      "lean4lean_pass": 96102,
+      "build_pass": 84964,
+      "lean4lean_fail": 47,
+      "lean4lean-high_pass": 5
+    },
+    "ready_builds": 1661,
+    "pending_checks": 0,
+    "available_gib": 241.7,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": []
+  },
+  "guard_status_before_restore": {
+    "state": "guarding",
+    "updated": "2026-11-22T21:08:53.492325+00:00",
+    "pid": 41512,
+    "mode": "paused",
+    "held": true,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "memory": {
+      "free_gib": 102.55571365356445,
+      "inactive_gib": 139.16587829589844,
+      "laundry_gib": 74.02737426757812
+    },
+    "policy": {
+      "jobs": 20,
+      "check_jobs": 12,
+      "launch_batch": 4,
+      "memory_reserve_gib": 200,
+      "stop_free_gib": 96,
+      "resume_free_gib": 112,
+      "hold": false,
+      "recovery_jobs": 8,
+      "recovery_free_gib": 104,
+      "small_recovery_jobs": 0,
+      "small_recovery_free_gib": 100
+    }
+  },
+  "memory_before_restore": {
+    "free_gib": 102.56582641601562,
+    "inactive_gib": 139.1634635925293,
+    "laundry_gib": 74.02737426757812
+  },
+  "restored_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 100
+  },
+  "monitor_note": "Read-only monitor cell 2463 was stopped early. Its in-memory sample store was unavailable after termination, so no complete raw-monitor record is claimed. The displayed observations will be preserved as explicitly transcribed fields; this fresh source/guard snapshot independently confirms the idle condition. No proof process was terminated.",
+  "evidence_sha256": "7a42fe5ae561e9e0d799dd7d76088e5fc0cb1a1c793307e6cee03732de5c9afc",
+  "confirmed_at": "2026-11-22T21:09:56.956846+00:00",
+  "source_status_after_restore": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T21:09:53.861860+00:00",
+    "elapsed_seconds": 98738.80949564278,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 96153,
+      "lean4lean_pass": 96106,
+      "build_pass": 84968,
+      "lean4lean_fail": 47,
+      "lean4lean-high_pass": 5
+    },
+    "ready_builds": 1659,
+    "pending_checks": 0,
+    "available_gib": 238.3,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": [
+      {
+        "pid": 45806,
+        "stage": "build",
+        "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CuspidalOfLocalLanglands",
+        "seconds": 5.0
+      },
+      {
+        "pid": 45808,
+        "stage": "build",
+        "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.EqOfIsLocCompGL",
+        "seconds": 4.0
+      }
+    ]
+  },
+  "guard_status_after_restore": {
+    "state": "guarding",
+    "updated": "2026-11-22T21:09:53.716862+00:00",
+    "pid": 41512,
+    "mode": "paused",
+    "held": true,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "memory": {
+      "free_gib": 98.97875213623047,
+      "inactive_gib": 139.28271865844727,
+      "laundry_gib": 74.02737426757812
+    },
+    "policy": {
+      "jobs": 20,
+      "check_jobs": 12,
+      "launch_batch": 4,
+      "memory_reserve_gib": 200,
+      "stop_free_gib": 96,
+      "resume_free_gib": 112,
+      "hold": false,
+      "recovery_jobs": 8,
+      "recovery_free_gib": 104,
+      "small_recovery_jobs": 2,
+      "small_recovery_free_gib": 100
+    }
+  }
+}

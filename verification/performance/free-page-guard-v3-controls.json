@@ -1,0 +1,166 @@
+{
+  "checked_at": "2026-11-22T02:27:15.087633+00:00",
+  "accepted": true,
+  "scope": "Scheduling controls only; no proof acceptance or OOM guarantee.",
+  "previous_guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+  "guard_sha256": "2c729528b99b0adc20e11851f2e6b4063269567f42a288f4a0ebbdabc1805e52",
+  "test_sha256": "2f8d8e1aa6def8994ba429d1a6bed3d9f38b876bf1cbbfa5327b33856382b35a",
+  "existing_memory_and_ownership_loop_unchanged": true,
+  "original_policy_validation_retained": true,
+  "recovery_cases": [
+    {
+      "free_gib": 130,
+      "previously_held": true,
+      "held": false,
+      "mode": "full",
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 95,
+      "previously_held": false,
+      "held": true,
+      "mode": "paused",
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 103.9,
+      "previously_held": true,
+      "held": true,
+      "mode": "paused",
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 104,
+      "previously_held": true,
+      "held": true,
+      "mode": "recovery",
+      "control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 111.9,
+      "previously_held": true,
+      "held": true,
+      "mode": "recovery",
+      "control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 112,
+      "previously_held": true,
+      "held": false,
+      "mode": "full",
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 104,
+      "previously_held": false,
+      "held": false,
+      "mode": "full",
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    }
+  ],
+  "manual_hold_cases": 3,
+  "disabled_recovery_equivalence_cases": 36,
+  "invalid_policies_rejected": 12,
+  "trajectory": [
+    {
+      "free_gib": 130,
+      "held": false,
+      "mode": "full",
+      "jobs": 20
+    },
+    {
+      "free_gib": 95,
+      "held": true,
+      "mode": "paused",
+      "jobs": 0
+    },
+    {
+      "free_gib": 101,
+      "held": true,
+      "mode": "paused",
+      "jobs": 0
+    },
+    {
+      "free_gib": 105,
+      "held": true,
+      "mode": "recovery",
+      "jobs": 8
+    },
+    {
+      "free_gib": 103,
+      "held": true,
+      "mode": "paused",
+      "jobs": 0
+    },
+    {
+      "free_gib": 107,
+      "held": true,
+      "mode": "recovery",
+      "jobs": 8
+    },
+    {
+      "free_gib": 114,
+      "held": false,
+      "mode": "full",
+      "jobs": 20
+    },
+    {
+      "free_gib": 109,
+      "held": false,
+      "mode": "full",
+      "jobs": 20
+    },
+    {
+      "free_gib": 95,
+      "held": true,
+      "mode": "paused",
+      "jobs": 0
+    },
+    {
+      "free_gib": 108,
+      "held": true,
+      "mode": "recovery",
+      "jobs": 8
+    }
+  ],
+  "actual_memory_counters": {
+    "free_gib": 105.76108169555664,
+    "inactive_gib": 106.2868537902832,
+    "laundry_gib": 72.91046142578125
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "time": "2026-11-23T17:03:09.545905+00:00",
+  "source_state": "running",
+  "source_updated": "2026-11-23T17:03:00.966903+00:00",
+  "counts": {
+    "lean_pass": 123322,
+    "lean4lean_pass": 123274,
+    "build_pass": 112139,
+    "lean4lean_fail": 48,
+    "lean4lean-high_pass": 5
+  },
+  "active_workers": 3,
+  "running_workers": [
+    {
+      "pid": 3231,
+      "stage": "build",
+      "module": "Development.WeilBound.CoreStatements.LocalThetaKernels.LocpairAlg",
+      "seconds": 23.8
+    },
+    {
+      "pid": 3244,
+      "stage": "build",
+      "module": "Development.WeilBound.ThetaLifts.LocalTheory.ConeShifts.StarMemSchA",
+      "seconds": 16.6
+    },
+    {
+      "pid": 3270,
+      "stage": "lean",
+      "module": "Development.WeilBound.ThetaLifts.SphericalLattices.ExistsFixedSum",
+      "seconds": 0
+    }
+  ],
+  "control": {
+    "jobs": 4,
+    "check_jobs": 4,
+    "memory_reserve_gib": 200,
+    "launch_batch": 1
+  },
+  "guard_state": "guarding",
+  "guard_mode": "small_recovery",
+  "guard_control": {
+    "jobs": 2,
+    "check_jobs": 2,
+    "memory_reserve_gib": 200,
+    "launch_batch": 1
+  },
+  "ready_builds": 371,
+  "pending_checks": 3,
+  "memory": {
+    "free_gib": 93.74128341674805,
+    "inactive_gib": 204.60162734985352,
+    "laundry_gib": 74.0126724243164
+  },
+  "original_identities_match": true,
+  "comparator": {
+    "state": "waiting",
+    "updated": "2026-11-23T17:02:48.653184+00:00",
+    "live_original_pids": [
+      "9672",
+      "9673",
+      "20061"
+    ],
+    "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+    "accepted": false
+  },
+  "paranoid": {
+    "state": "waiting",
+    "updated": "2026-11-23T17:02:53.559660+00:00",
+    "live_original_pids": [
+      "12259",
+      "12099"
+    ],
+    "accepted": false
+  },
+  "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    99.1   2479:16.40 leanchecker-paranoi\n17368 Ss    0.5     46:46.21 python3.12\n20061 I    99.1   3461:54.02 leanchecker\n20601 Ss    0.0      0:13.54 python3.12\n65893 Ss    0.0      2:11.66 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n",
+  "arc": {
+    "vfs.zfs.arc.free_target": 2446584,
+    "kstat.zfs.misc.arcstats.size": 29607760416,
+    "kstat.zfs.misc.arcstats.c": 31112889728,
+    "hw.pagesize": 4096
+  }
+}

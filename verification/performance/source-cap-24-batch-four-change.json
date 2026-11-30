@@ -1,0 +1,197 @@
+{
+  "changed_at": "2026-11-22T00:54:36.786222+00:00",
+  "reason": "The faster launch batch triggered repeated free-page holds at approximately 28\u201332 active workers. Reduce the simultaneous worker cap while preserving faster dispatch and all memory thresholds.",
+  "before": {
+    "jobs": 32,
+    "check_jobs": 16,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 120,
+    "hold": false
+  },
+  "after": {
+    "jobs": 24,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 120,
+    "hold": false
+  },
+  "memory_before": {
+    "free_gib": 116.23260498046875,
+    "inactive_gib": 102.1098518371582,
+    "laundry_gib": 72.893310546875
+  },
+  "source_status_before": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T00:54:34.422640+00:00",
+    "elapsed_seconds": 25819.40882280469,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 55051,
+      "lean4lean_pass": 55003,
+      "build_pass": 63354,
+      "lean4lean_fail": 47
+    },
+    "ready_builds": 1089,
+    "pending_checks": 38978,
+    "available_gib": 199.9,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": [
+      {
+        "pid": 41220,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ExistsPolyBallOfCompact",
+        "seconds": 55.0
+      },
+      {
+        "pid": 41484,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.MulVecMidBlockDecompStatement",
+        "seconds": 5.6
+      },
+      {
+        "pid": 41485,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.MirabolicPairingDepthInductionStatement",
+        "seconds": 5.6
+      },
+      {
+        "pid": 41486,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ModulusMirabolicBlockFactorStatement",
+        "seconds": 5.5
+      },
+      {
+        "pid": 41487,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ModulusParabolicProjFactorStatement",
+        "seconds": 5.5
+      },
+      {
+        "pid": 41488,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.OpenCellDoubleCosetUniquenessStatement",
+        "seconds": 5.0
+      },
+      {
+        "pid": 41489,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.OpenCellParabolicNearIdentityStatement",
+        "seconds": 5.0
+      },
+      {
+        "pid": 41490,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.OpenEvaluationEquivariant",
+        "seconds": 5.0
+      },
+      {
+        "pid": 41491,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ParabolicProjEmbeddingCompat",
+        "seconds": 5.0
+      },
+      {
+        "pid": 41493,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ParabolicProjShiftedEmbeddingStatement",
+        "seconds": 4.5
+      },
+      {
+        "pid": 41494,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ParabolicProjUnipotentCharacterCompat",
+        "seconds": 4.5
+      },
+      {
+        "pid": 41495,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ParabolicUnipotentLeviDecomp",
+        "seconds": 4.5
+      },
+      {
+        "pid": 41496,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.PhiPreservesIsomorphismStatement",
+        "seconds": 4.5
+      },
+      {
+        "pid": 41497,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.PhiProductLeftRankZero",
+        "seconds": 4.0
+      },
+      {
+        "pid": 41498,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.PhiProductRankZeroTrivial",
+        "seconds": 4.0
+      },
+      {
+        "pid": 41499,
+        "stage": "build",
+        "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.PsiGpCommutationHolds",
+        "seconds": 4.0
+      },
+      {
+        "pid": 41501,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.JetHarmonics.BesselGapVanishingStatement",
+        "seconds": 3.0
+      },
+      {
+        "pid": 41502,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.DepletedCuspEigenformEigenvalueEqCharMulConj",
+        "seconds": 3.0
+      },
+      {
+        "pid": 41503,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.DepletedCuspEigenformEigenvalueEqCharMulConj",
+        "seconds": 3.0
+      },
+      {
+        "pid": 41504,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.AbsDetOnStableSubspaceConjTransposeStatement",
+        "seconds": 3.0
+      }
+    ]
+  },
+  "guard_identity": {
+    "started": "2026-11-22T00:47:41.610432+00:00",
+    "pid": 39566,
+    "process_identity": "Sat Nov 21 18:47:41 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 2
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "preceding_observation_sha256": "e60071ccb49f638c6d8b2b4638f3522fefb8e5b33e3decc0b37aa148878cd29d",
+  "scope": "Scheduling trial only; no checker, compiler, proof input, or source scheduler change.",
+  "applied_at": "2026-11-22T00:54:37.487951+00:00",
+  "effective_control": {
+    "jobs": 0,
+    "check_jobs": 12,
+    "memory_reserve_gib": 200,
+    "launch_batch": 4
+  }
+}

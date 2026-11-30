@@ -1,0 +1,326 @@
+{
+  "scope": "Read-only observations of live original processes and progress counters; not proof verdicts. Status snapshots may lag. Periodic samples do not bound intervening memory use.",
+  "summary": {
+    "started": "2026-11-22T23:56:25.543987+00:00",
+    "finished": "2026-11-22T23:58:56.622491+00:00",
+    "elapsed_seconds": 151.079,
+    "samples": 4,
+    "count_deltas": {
+      "lean_pass": 12,
+      "lean4lean_pass": 11,
+      "build_pass": 13,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 97.86524963378906,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "next_action": "Continue original live verification jobs. Full source coverage, headline/axiom audits, native and paranoid verdicts with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+  },
+  "samples": [
+    {
+      "time": "2026-11-22T23:56:25.543987+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-22T23:56:17.197979+00:00",
+      "counts": {
+        "lean_pass": 97058,
+        "lean4lean_pass": 97012,
+        "build_pass": 85874,
+        "lean4lean_fail": 47,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 4,
+      "running_workers": [
+        {
+          "pid": 67208,
+          "stage": "lean",
+          "module": "Development.WeilBound.CoreStatements.PadicHodgeComparison.EtaleCohomologyComparison.PerfectoidPullbacks.LevelChainValuations.ChainOf",
+          "seconds": 11.6
+        },
+        {
+          "pid": 67234,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.PadicHodgeComparison.EtaleCohomologyComparison.PerfectoidPullbacks.LevelChainValuations.RHof",
+          "seconds": 4.5
+        },
+        {
+          "pid": 67236,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.VolumeEquality.BaseUnifDefs",
+          "seconds": 3.5
+        },
+        {
+          "pid": 67237,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.VolumeEquality.HolNull",
+          "seconds": 3
+        }
+      ],
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_state": "guarding",
+      "guard_mode": "small_recovery",
+      "guard_control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 2931,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 97.86524963378906,
+        "inactive_gib": 148.26703643798828,
+        "laundry_gib": 74.0194206237793
+      },
+      "original_identities_match": true,
+      "comparator": {
+        "state": "waiting",
+        "updated": "2026-11-22T23:55:59.893085+00:00",
+        "live_original_pids": [
+          "9672",
+          "9673",
+          "20061"
+        ],
+        "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+        "accepted": false
+      },
+      "paranoid": {
+        "state": "waiting",
+        "updated": "2026-11-22T23:56:08.726704+00:00",
+        "live_original_pids": [
+          "12259",
+          "12099"
+        ],
+        "accepted": false
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    99.0   1454:26.00 leanchecker-paranoi\n17368 Ss    0.3     32:05.90 python3.12\n20061 I    99.0   2437:01.81 leanchecker\n20601 Ss    0.0      0:07.93 python3.12\n65893 Ss    0.0      0:01.03 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T23:57:15.901856+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-22T23:57:07.846979+00:00",
+      "counts": {
+        "lean_pass": 97065,
+        "lean4lean_pass": 97017,
+        "build_pass": 85880,
+        "lean4lean_fail": 47,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 4,
+      "running_workers": [
+        {
+          "pid": 67316,
+          "stage": "build",
+          "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.IsUnivRingBc",
+          "seconds": 18.6
+        },
+        {
+          "pid": 67345,
+          "stage": "lean4lean",
+          "module": "Development.WeilBound.ThetaLifts.LatticeBasics.IsCompactOfUnits",
+          "seconds": 2
+        },
+        {
+          "pid": 67348,
+          "stage": "build",
+          "module": "Formalism.LocalToGlobal.ProjectiveLattices.RealPtGeo",
+          "seconds": 1
+        },
+        {
+          "pid": 67349,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.AutomorphicKernels.SiegelWeilFormula.CayleyTransform.CompFinFinOne",
+          "seconds": 0.5
+        }
+      ],
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "small_recovery",
+      "guard_control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 2936,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 98.12659454345703,
+        "inactive_gib": 148.31406021118164,
+        "laundry_gib": 74.0194206237793
+      },
+      "original_identities_match": true,
+      "comparator": {
+        "state": "waiting",
+        "updated": "2026-11-22T23:56:59.910946+00:00",
+        "live_original_pids": [
+          "9672",
+          "9673",
+          "20061"
+        ],
+        "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+        "accepted": false
+      },
+      "paranoid": {
+        "state": "waiting",
+        "updated": "2026-11-22T23:57:08.740786+00:00",
+        "live_original_pids": [
+          "12259",
+          "12099"
+        ],
+        "accepted": false
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    99.0   1455:16.31 leanchecker-paranoi\n17368 Ss    0.2     32:06.47 python3.12\n20061 I    99.1   2437:52.12 leanchecker\n20601 Ss    0.0      0:07.93 python3.12\n65893 Ss    0.0      0:01.13 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T23:58:06.262898+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-22T23:57:58.442948+00:00",
+      "counts": {
+        "lean_pass": 97067,
+        "lean4lean_pass": 97020,
+        "build_pass": 85885,
+        "lean4lean_fail": 47,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 2,
+      "running_workers": [
+        {
+          "pid": 67403,
+          "stage": "lean",
+          "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.IsUnivRingBc",
+          "seconds": 24.2
+        },
+        {
+          "pid": 67406,
+          "stage": "lean4lean",
+          "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.IsUnivRingBc",
+          "seconds": 23.7
+        }
+      ],
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "small_recovery",
+      "guard_control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 2959,
+      "pending_checks": 4,
+      "memory": {
+        "free_gib": 99.66533660888672,
+        "inactive_gib": 148.4444122314453,
+        "laundry_gib": 74.0194206237793
+      },
+      "original_identities_match": true,
+      "comparator": {
+        "state": "waiting",
+        "updated": "2026-11-22T23:57:59.928517+00:00",
+        "live_original_pids": [
+          "9672",
+          "9673",
+          "20061"
+        ],
+        "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+        "accepted": false
+      },
+      "paranoid": {
+        "state": "waiting",
+        "updated": "2026-11-22T23:57:38.747942+00:00",
+        "live_original_pids": [
+          "12259",
+          "12099"
+        ],
+        "accepted": false
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    98.3   1456:06.35 leanchecker-paranoi\n17368 Ss    0.3     32:07.02 python3.12\n20061 I    98.3   2438:42.17 leanchecker\n20601 Is    0.0      0:07.94 python3.12\n65893 Ss    0.0      0:01.22 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T23:58:56.622491+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-22T23:58:49.036883+00:00",
+      "counts": {
+        "lean_pass": 97070,
+        "lean4lean_pass": 97023,
+        "build_pass": 85887,
+        "lean4lean_fail": 47,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 2,
+      "running_workers": [
+        {
+          "pid": 67519,
+          "stage": "build",
+          "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.LiePush",
+          "seconds": 16.1
+        },
+        {
+          "pid": 67535,
+          "stage": "lean",
+          "module": "Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsIsLieBasisBaseChange",
+          "seconds": 5
+        }
+      ],
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "middle_recovery",
+      "guard_control": {
+        "jobs": 4,
+        "check_jobs": 4,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 2958,
+      "pending_checks": 3,
+      "memory": {
+        "free_gib": 100.62948226928711,
+        "inactive_gib": 148.2256965637207,
+        "laundry_gib": 74.0194206237793
+      },
+      "original_identities_match": true,
+      "comparator": {
+        "state": "waiting",
+        "updated": "2026-11-22T23:58:29.939469+00:00",
+        "live_original_pids": [
+          "9672",
+          "9673",
+          "20061"
+        ],
+        "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+        "accepted": false
+      },
+      "paranoid": {
+        "state": "waiting",
+        "updated": "2026-11-22T23:58:38.761680+00:00",
+        "live_original_pids": [
+          "12259",
+          "12099"
+        ],
+        "accepted": false
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    99.1   1456:56.67 leanchecker-paranoi\n17368 Ss    0.5     32:07.59 python3.12\n20061 I    99.1   2439:32.48 leanchecker\n20601 Ss    0.0      0:07.94 python3.12\n65893 Ss    0.0      0:01.32 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n"
+    }
+  ]
+}

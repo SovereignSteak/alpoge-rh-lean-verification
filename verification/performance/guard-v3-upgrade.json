@@ -1,0 +1,188 @@
+{
+  "started": "2026-11-22T02:28:19.469591+00:00",
+  "state": "retained_after_observation",
+  "reason": "Binary holds repeatedly left ready work idle behind a few CPU-busy long builds. Add at most eight workers during recovery at 104\u2013112 GiB free, with zero new starts below 104 GiB in recovery, full cap 20 at 112 GiB, and unconditional manual holds. The existing 96 GiB stop threshold and full concurrency cap remain unchanged.",
+  "old_guard_identity": {
+    "started": "2026-11-22T00:47:41.610432+00:00",
+    "pid": 39566,
+    "process_identity": "Sat Nov 21 18:47:41 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 2
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "old_guard_command": "/usr/local/bin/python3.12 -u alpoge-rh-lean-verification/tools/guard_source_memory_v2.py --run-dir runs/parallel/full --policy runs/parallel/memory-guard-policy.json --output-dir alpoge-rh-lean-verification/verification/performance/free-page-guard-v2",
+  "old_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false
+  },
+  "memory_before": {
+    "free_gib": 111.2494125366211,
+    "inactive_gib": 107.2349739074707,
+    "laundry_gib": 72.91045379638672
+  },
+  "source_status_before": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T02:28:12.108844+00:00",
+    "elapsed_seconds": 31437.08979621809,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 60325,
+      "lean4lean_pass": 60277,
+      "build_pass": 66276,
+      "lean4lean_fail": 47
+    },
+    "ready_builds": 670,
+    "pending_checks": 34275,
+    "available_gib": 216.9,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": [
+      {
+        "pid": 75407,
+        "stage": "lean4lean",
+        "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.CokernelGLCounts.RankPointCounts.ThetaModuleTransport.HeadColumnCoordinates.UnitaryGramLifts.CardThetaGCScale",
+        "seconds": 138.4
+      },
+      {
+        "pid": 75808,
+        "stage": "lean",
+        "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.FlagStabilizerTensors.RootLatticeThresholds.PairMeasScaleN",
+        "seconds": 48.0
+      },
+      {
+        "pid": 75809,
+        "stage": "lean4lean",
+        "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.FlagStabilizerTensors.RootLatticeThresholds.PairMeasScaleN",
+        "seconds": 48.0
+      },
+      {
+        "pid": 75921,
+        "stage": "build",
+        "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.CokernelGLCounts.RankPointCounts.FStarNMove",
+        "seconds": 14.6
+      }
+    ]
+  },
+  "new_guard_source": "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v3.py",
+  "new_guard_sha256": "2c729528b99b0adc20e11851f2e6b4063269567f42a288f4a0ebbdabc1805e52",
+  "controls_sha256": "3649a6dc520fa0196cf43b08a9be80d87d29dfcda0953e72beaa762c455b1d7a",
+  "scope": "Replace only the scheduling guard. Preserve all proof-verifier and compiler processes, the frozen source scheduler, and the old helper files pinned by audit watchers.",
+  "termination": {
+    "state": "superseded",
+    "time": "2026-11-22T02:28:19.475632+00:00",
+    "signal": "SIGTERM",
+    "reason": "Intentional scheduling-guard handover with source launches held. No compiler or proof verifier was signaled.",
+    "replacement_source": "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v3.py",
+    "replacement_output": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/performance/free-page-guard-v3",
+    "source_control_after": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    }
+  },
+  "held_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": true,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104
+  },
+  "new_guard_identity": {
+    "started": "2026-11-22T02:28:44.193738+00:00",
+    "pid": 75980,
+    "process_identity": "Sat Nov 21 20:28:44 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "2c729528b99b0adc20e11851f2e6b4063269567f42a288f4a0ebbdabc1805e52",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "new_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104
+  },
+  "memory_before_release": {
+    "free_gib": 120.64701843261719,
+    "inactive_gib": 106.71017837524414,
+    "laundry_gib": 72.91085815429688
+  },
+  "source_status_before_release": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T02:30:02.913511+00:00",
+    "elapsed_seconds": 31547.8958706446,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 60326,
+      "lean4lean_pass": 60278,
+      "build_pass": 66277,
+      "lean4lean_fail": 47
+    },
+    "ready_builds": 672,
+    "pending_checks": 34277,
+    "available_gib": 227.5,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": [
+      {
+        "pid": 75809,
+        "stage": "lean4lean",
+        "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.FlagStabilizerTensors.RootLatticeThresholds.PairMeasScaleN",
+        "seconds": 158.8
+      }
+    ]
+  },
+  "applied_at": "2026-11-22T02:30:14.558936+00:00",
+  "effective_control": {
+    "jobs": 8,
+    "check_jobs": 8,
+    "memory_reserve_gib": 200,
+    "launch_batch": 4
+  },
+  "mode_at_release": "recovery",
+  "decision_at": "2026-11-22T02:39:55.174678+00:00",
+  "observation_summary_sha256": "d74c5f1f6ba154ef2c6df84bdd370cb4fa99bdb817ee1691e9ebe0b493432d58",
+  "decision": "Retain V3 recovery cap eight at 104 GiB while hysteresis is held, full cap twenty at 112 GiB, stop threshold 96 GiB, combined reserve 200 GiB and batches of four. The window recorded actual recovery-cap use and continued progress without new failure counters. Set recovery_jobs to zero to disable recovery admission. No checker acceptance or guarantee of future memory safety is claimed."
+}

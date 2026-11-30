@@ -1,0 +1,3472 @@
+{
+  "scope": "Five-minute live observation of bounded recovery admission. This is resource evidence, not proof acceptance or an OOM guarantee.",
+  "policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104
+  },
+  "guard_identity": {
+    "started": "2026-11-22T02:28:44.193738+00:00",
+    "pid": 75980,
+    "process_identity": "Sat Nov 21 20:28:44 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "2c729528b99b0adc20e11851f2e6b4063269567f42a288f4a0ebbdabc1805e52",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "live_identities": {
+    "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+    "20061": "Sat Nov 21 00:52:08 2026 leanchecker",
+    "12259": "Sat Nov 21 17:39:59 2026 leanchecker-paranoi",
+    "75980": "Sat Nov 21 20:28:44 2026 python3.12",
+    "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+    "9304": "Fri Nov 20 17:25:15 2026 xmrig"
+  },
+  "source_events_start_offset": 151121897,
+  "samples": [
+    {
+      "time": "2026-11-22T02:32:03.779073+00:00",
+      "elapsed_seconds": 6.076321005821228e-05,
+      "memory": {
+        "free_gib": 102.84626388549805,
+        "inactive_gib": 106.90264129638672,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60404,
+        "lean4lean_pass": 60356,
+        "build_pass": 66342,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:31:55.145435+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "paused",
+      "guard_updated": "2026-11-22T02:31:54.996665+00:00",
+      "guard_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86899640    171:42.59 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.5   675324     17:56.73 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1154:18.51 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    23860      0:01.01 python3.12\n75980 Sat Nov 21 20:28:44 2026 Ss    0.0    23108      0:00.57 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T02:32:04.779105+00:00",
+      "elapsed_seconds": 1.0000664228573442,
+      "memory": {
+        "free_gib": 95.94794845581055,
+        "inactive_gib": 107.26422500610352,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:05.779105+00:00",
+      "elapsed_seconds": 2.0000720536336303,
+      "memory": {
+        "free_gib": 97.18255996704102,
+        "inactive_gib": 107.83127212524414,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:06.779107+00:00",
+      "elapsed_seconds": 3.000082604587078,
+      "memory": {
+        "free_gib": 101.60100555419922,
+        "inactive_gib": 109.13345336914062,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:07.779113+00:00",
+      "elapsed_seconds": 4.000075864605606,
+      "memory": {
+        "free_gib": 114.55437088012695,
+        "inactive_gib": 106.83846664428711,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:08.779098+00:00",
+      "elapsed_seconds": 5.00006287265569,
+      "memory": {
+        "free_gib": 120.20206832885742,
+        "inactive_gib": 106.71309280395508,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:09.779103+00:00",
+      "elapsed_seconds": 6.000071813352406,
+      "memory": {
+        "free_gib": 120.02229690551758,
+        "inactive_gib": 106.62159729003906,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:10.779108+00:00",
+      "elapsed_seconds": 7.000083614140749,
+      "memory": {
+        "free_gib": 110.36055374145508,
+        "inactive_gib": 106.62178039550781,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:11.779103+00:00",
+      "elapsed_seconds": 8.000060612335801,
+      "memory": {
+        "free_gib": 101.97541809082031,
+        "inactive_gib": 106.71129989624023,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:12.779082+00:00",
+      "elapsed_seconds": 9.000031171366572,
+      "memory": {
+        "free_gib": 98.9926986694336,
+        "inactive_gib": 109.11172866821289,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:13.779103+00:00",
+      "elapsed_seconds": 10.00007149297744,
+      "memory": {
+        "free_gib": 104.86924743652344,
+        "inactive_gib": 108.97901916503906,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60416,
+        "lean4lean_pass": 60369,
+        "build_pass": 66350,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:32:05.417169+00:00",
+      "source_state": "running",
+      "running_count": 19,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "paused",
+      "guard_updated": "2026-11-22T02:32:05.039969+00:00",
+      "guard_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:14.779106+00:00",
+      "elapsed_seconds": 11.000075444579124,
+      "memory": {
+        "free_gib": 104.18650817871094,
+        "inactive_gib": 106.95544815063477,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:15.779114+00:00",
+      "elapsed_seconds": 12.00008675456047,
+      "memory": {
+        "free_gib": 96.05002975463867,
+        "inactive_gib": 106.96813583374023,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:16.779087+00:00",
+      "elapsed_seconds": 13.000045511871576,
+      "memory": {
+        "free_gib": 92.71836853027344,
+        "inactive_gib": 107.44102478027344,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:17.779094+00:00",
+      "elapsed_seconds": 14.000061003491282,
+      "memory": {
+        "free_gib": 97.77671432495117,
+        "inactive_gib": 111.5728988647461,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:18.779103+00:00",
+      "elapsed_seconds": 15.0000711241737,
+      "memory": {
+        "free_gib": 108.72282409667969,
+        "inactive_gib": 107.98745727539062,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:19.779100+00:00",
+      "elapsed_seconds": 16.000068983994424,
+      "memory": {
+        "free_gib": 116.80897521972656,
+        "inactive_gib": 106.79849624633789,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:20.779095+00:00",
+      "elapsed_seconds": 17.00005200318992,
+      "memory": {
+        "free_gib": 117.23762512207031,
+        "inactive_gib": 106.70645141601562,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:21.779105+00:00",
+      "elapsed_seconds": 18.000080475583673,
+      "memory": {
+        "free_gib": 111.03269577026367,
+        "inactive_gib": 106.66211318969727,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:22.779108+00:00",
+      "elapsed_seconds": 19.00008370541036,
+      "memory": {
+        "free_gib": 102.46767807006836,
+        "inactive_gib": 106.70553207397461,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:23.779116+00:00",
+      "elapsed_seconds": 20.00009419582784,
+      "memory": {
+        "free_gib": 97.08459091186523,
+        "inactive_gib": 110.18313217163086,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60428,
+        "lean4lean_pass": 60380,
+        "build_pass": 66358,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:32:15.694419+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:32:15.083131+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:24.779113+00:00",
+      "elapsed_seconds": 21.000084926374257,
+      "memory": {
+        "free_gib": 105.90949630737305,
+        "inactive_gib": 108.52815628051758,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:25.779103+00:00",
+      "elapsed_seconds": 22.000067515298724,
+      "memory": {
+        "free_gib": 104.01508712768555,
+        "inactive_gib": 106.95650482177734,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:26.779102+00:00",
+      "elapsed_seconds": 23.00006592553109,
+      "memory": {
+        "free_gib": 95.80926513671875,
+        "inactive_gib": 106.9555549621582,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:27.779102+00:00",
+      "elapsed_seconds": 24.000078315846622,
+      "memory": {
+        "free_gib": 92.23236083984375,
+        "inactive_gib": 107.08910369873047,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:28.779102+00:00",
+      "elapsed_seconds": 25.00006869621575,
+      "memory": {
+        "free_gib": 99.44256973266602,
+        "inactive_gib": 110.492431640625,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:29.779109+00:00",
+      "elapsed_seconds": 26.000088627450168,
+      "memory": {
+        "free_gib": 110.1456413269043,
+        "inactive_gib": 107.7772102355957,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:30.779089+00:00",
+      "elapsed_seconds": 27.000036885030568,
+      "memory": {
+        "free_gib": 115.07200241088867,
+        "inactive_gib": 107.77540588378906,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:31.779099+00:00",
+      "elapsed_seconds": 28.000066336244345,
+      "memory": {
+        "free_gib": 114.11416625976562,
+        "inactive_gib": 106.79762649536133,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:32.779107+00:00",
+      "elapsed_seconds": 29.0000786986202,
+      "memory": {
+        "free_gib": 111.2534408569336,
+        "inactive_gib": 106.70574951171875,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:33.779104+00:00",
+      "elapsed_seconds": 30.000075748190284,
+      "memory": {
+        "free_gib": 102.85938262939453,
+        "inactive_gib": 106.72722244262695,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60440,
+        "lean4lean_pass": 60392,
+        "build_pass": 66365,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:32:25.976789+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:32:25.127685+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:34.779107+00:00",
+      "elapsed_seconds": 31.000080658122897,
+      "memory": {
+        "free_gib": 96.8179702758789,
+        "inactive_gib": 106.96803665161133,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:35.779110+00:00",
+      "elapsed_seconds": 32.000087388791144,
+      "memory": {
+        "free_gib": 100.64912414550781,
+        "inactive_gib": 110.39079284667969,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:36.779113+00:00",
+      "elapsed_seconds": 33.00008261017501,
+      "memory": {
+        "free_gib": 112.52200317382812,
+        "inactive_gib": 107.19668197631836,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:37.779100+00:00",
+      "elapsed_seconds": 34.00007287878543,
+      "memory": {
+        "free_gib": 111.76316452026367,
+        "inactive_gib": 106.86380386352539,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:38.779097+00:00",
+      "elapsed_seconds": 35.0000539990142,
+      "memory": {
+        "free_gib": 107.78739547729492,
+        "inactive_gib": 106.82503509521484,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:39.779103+00:00",
+      "elapsed_seconds": 36.000077481381595,
+      "memory": {
+        "free_gib": 100.61331939697266,
+        "inactive_gib": 106.7906608581543,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:40.779104+00:00",
+      "elapsed_seconds": 37.00007613096386,
+      "memory": {
+        "free_gib": 97.59781646728516,
+        "inactive_gib": 107.28978729248047,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:41.779100+00:00",
+      "elapsed_seconds": 38.00007276143879,
+      "memory": {
+        "free_gib": 100.3567886352539,
+        "inactive_gib": 109.94048309326172,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:42.779110+00:00",
+      "elapsed_seconds": 39.000082122161984,
+      "memory": {
+        "free_gib": 106.42341232299805,
+        "inactive_gib": 106.87398529052734,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:43.779107+00:00",
+      "elapsed_seconds": 40.000074812211096,
+      "memory": {
+        "free_gib": 99.08076095581055,
+        "inactive_gib": 106.92355346679688,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60448,
+        "lean4lean_pass": 60401,
+        "build_pass": 66372,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:32:36.169973+00:00",
+      "source_state": "running",
+      "running_count": 14,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "paused",
+      "guard_updated": "2026-11-22T02:32:35.172305+00:00",
+      "guard_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:44.779103+00:00",
+      "elapsed_seconds": 41.00007243361324,
+      "memory": {
+        "free_gib": 95.82386016845703,
+        "inactive_gib": 107.02909469604492,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:45.779106+00:00",
+      "elapsed_seconds": 42.00007658358663,
+      "memory": {
+        "free_gib": 99.91072463989258,
+        "inactive_gib": 108.11868667602539,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:46.779107+00:00",
+      "elapsed_seconds": 43.00007890537381,
+      "memory": {
+        "free_gib": 105.44467163085938,
+        "inactive_gib": 107.71934127807617,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:47.779108+00:00",
+      "elapsed_seconds": 44.000084036029875,
+      "memory": {
+        "free_gib": 103.98872756958008,
+        "inactive_gib": 107.89469909667969,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:48.779108+00:00",
+      "elapsed_seconds": 45.0000772960484,
+      "memory": {
+        "free_gib": 103.41202163696289,
+        "inactive_gib": 106.77363967895508,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:49.779095+00:00",
+      "elapsed_seconds": 46.000055636279285,
+      "memory": {
+        "free_gib": 97.20755386352539,
+        "inactive_gib": 107.76572799682617,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:50.779109+00:00",
+      "elapsed_seconds": 47.000084437429905,
+      "memory": {
+        "free_gib": 98.63289642333984,
+        "inactive_gib": 107.47100830078125,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:51.779107+00:00",
+      "elapsed_seconds": 48.00007907859981,
+      "memory": {
+        "free_gib": 102.92159271240234,
+        "inactive_gib": 107.74992370605469,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:52.779101+00:00",
+      "elapsed_seconds": 49.00007283780724,
+      "memory": {
+        "free_gib": 105.18046569824219,
+        "inactive_gib": 107.63886642456055,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:53.779104+00:00",
+      "elapsed_seconds": 50.00007369928062,
+      "memory": {
+        "free_gib": 99.23703002929688,
+        "inactive_gib": 107.16240692138672,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60459,
+        "lean4lean_pass": 60412,
+        "build_pass": 66380,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:32:46.465514+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:32:45.215201+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:54.779103+00:00",
+      "elapsed_seconds": 51.000070319510996,
+      "memory": {
+        "free_gib": 96.18744659423828,
+        "inactive_gib": 108.41860580444336,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:55.779101+00:00",
+      "elapsed_seconds": 52.000069321133196,
+      "memory": {
+        "free_gib": 97.31655502319336,
+        "inactive_gib": 108.69457626342773,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:56.779096+00:00",
+      "elapsed_seconds": 53.00005120038986,
+      "memory": {
+        "free_gib": 103.28063201904297,
+        "inactive_gib": 107.41885757446289,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:57.779098+00:00",
+      "elapsed_seconds": 54.00006936211139,
+      "memory": {
+        "free_gib": 102.20042037963867,
+        "inactive_gib": 106.94963836669922,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:58.779106+00:00",
+      "elapsed_seconds": 55.000081113539636,
+      "memory": {
+        "free_gib": 96.46152877807617,
+        "inactive_gib": 107.39981460571289,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:32:59.779115+00:00",
+      "elapsed_seconds": 56.000090485438704,
+      "memory": {
+        "free_gib": 101.32456970214844,
+        "inactive_gib": 107.80396270751953,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:00.779104+00:00",
+      "elapsed_seconds": 57.000074974261224,
+      "memory": {
+        "free_gib": 100.62729263305664,
+        "inactive_gib": 110.48269653320312,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:01.779108+00:00",
+      "elapsed_seconds": 58.00007299520075,
+      "memory": {
+        "free_gib": 100.20175552368164,
+        "inactive_gib": 107.51863098144531,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:02.779089+00:00",
+      "elapsed_seconds": 59.000047855079174,
+      "memory": {
+        "free_gib": 98.67066192626953,
+        "inactive_gib": 106.93559265136719,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:03.779125+00:00",
+      "elapsed_seconds": 60.00009595789015,
+      "memory": {
+        "free_gib": 100.3828010559082,
+        "inactive_gib": 107.46292495727539,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60474,
+        "lean4lean_pass": 60427,
+        "build_pass": 66386,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:32:56.774054+00:00",
+      "source_state": "running",
+      "running_count": 18,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:32:55.257989+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86974188    172:42.50 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.5   675428     17:57.44 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1155:18.42 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    23860      0:01.01 python3.12\n75980 Sat Nov 21 20:28:44 2026 Ss    0.0    23120      0:00.70 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T02:33:04.779104+00:00",
+      "elapsed_seconds": 61.00008082948625,
+      "memory": {
+        "free_gib": 98.07629776000977,
+        "inactive_gib": 109.34460830688477,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:05.779109+00:00",
+      "elapsed_seconds": 62.000076388940215,
+      "memory": {
+        "free_gib": 102.8371467590332,
+        "inactive_gib": 107.54903030395508,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:06.779095+00:00",
+      "elapsed_seconds": 63.00005587935448,
+      "memory": {
+        "free_gib": 98.58563995361328,
+        "inactive_gib": 108.08586883544922,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:07.779105+00:00",
+      "elapsed_seconds": 64.00007244106382,
+      "memory": {
+        "free_gib": 99.38227462768555,
+        "inactive_gib": 107.03271102905273,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:08.779102+00:00",
+      "elapsed_seconds": 65.00006974115968,
+      "memory": {
+        "free_gib": 98.28100967407227,
+        "inactive_gib": 107.33931732177734,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:09.779107+00:00",
+      "elapsed_seconds": 66.00008819438517,
+      "memory": {
+        "free_gib": 97.01636123657227,
+        "inactive_gib": 109.19504928588867,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:10.779103+00:00",
+      "elapsed_seconds": 67.00007076468319,
+      "memory": {
+        "free_gib": 100.04410552978516,
+        "inactive_gib": 107.14900970458984,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:11.779102+00:00",
+      "elapsed_seconds": 68.00007117539644,
+      "memory": {
+        "free_gib": 97.78759002685547,
+        "inactive_gib": 107.50605773925781,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:12.779101+00:00",
+      "elapsed_seconds": 69.00006774626672,
+      "memory": {
+        "free_gib": 98.04364776611328,
+        "inactive_gib": 107.70256042480469,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:13.779102+00:00",
+      "elapsed_seconds": 70.000070117414,
+      "memory": {
+        "free_gib": 98.5655746459961,
+        "inactive_gib": 108.64661026000977,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60486,
+        "lean4lean_pass": 60438,
+        "build_pass": 66392,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:33:07.048842+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:33:05.300783+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:14.779100+00:00",
+      "elapsed_seconds": 71.00006865803152,
+      "memory": {
+        "free_gib": 101.86967468261719,
+        "inactive_gib": 107.01382064819336,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:15.779093+00:00",
+      "elapsed_seconds": 72.00005044788122,
+      "memory": {
+        "free_gib": 99.09759902954102,
+        "inactive_gib": 107.02765274047852,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:16.779093+00:00",
+      "elapsed_seconds": 73.00005582068115,
+      "memory": {
+        "free_gib": 97.10930252075195,
+        "inactive_gib": 107.02188873291016,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:17.779102+00:00",
+      "elapsed_seconds": 74.00007237121463,
+      "memory": {
+        "free_gib": 97.42914199829102,
+        "inactive_gib": 108.78609466552734,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:18.779099+00:00",
+      "elapsed_seconds": 75.00007092300802,
+      "memory": {
+        "free_gib": 103.38970565795898,
+        "inactive_gib": 109.90748977661133,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:19.779099+00:00",
+      "elapsed_seconds": 76.00006535463035,
+      "memory": {
+        "free_gib": 102.11490631103516,
+        "inactive_gib": 106.95312118530273,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:20.779120+00:00",
+      "elapsed_seconds": 77.00009121652693,
+      "memory": {
+        "free_gib": 96.92417907714844,
+        "inactive_gib": 107.98347473144531,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:21.779119+00:00",
+      "elapsed_seconds": 78.00010218843818,
+      "memory": {
+        "free_gib": 96.25929260253906,
+        "inactive_gib": 107.07534408569336,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:22.779122+00:00",
+      "elapsed_seconds": 79.00009084958583,
+      "memory": {
+        "free_gib": 95.48939514160156,
+        "inactive_gib": 110.13970184326172,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:23.779110+00:00",
+      "elapsed_seconds": 80.00008379947394,
+      "memory": {
+        "free_gib": 104.81299209594727,
+        "inactive_gib": 107.07301712036133,
+        "laundry_gib": 72.91085433959961
+      },
+      "counts": {
+        "lean_pass": 60497,
+        "lean4lean_pass": 60449,
+        "build_pass": 66398,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:33:17.303406+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:33:15.341924+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:24.779084+00:00",
+      "elapsed_seconds": 81.00003640912473,
+      "memory": {
+        "free_gib": 108.74398803710938,
+        "inactive_gib": 107.16584777832031,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:25.779102+00:00",
+      "elapsed_seconds": 82.00007233116776,
+      "memory": {
+        "free_gib": 115.69690704345703,
+        "inactive_gib": 106.86985778808594,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:26.779105+00:00",
+      "elapsed_seconds": 83.00007441360503,
+      "memory": {
+        "free_gib": 118.30667495727539,
+        "inactive_gib": 106.77288818359375,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:27.779121+00:00",
+      "elapsed_seconds": 84.0001040250063,
+      "memory": {
+        "free_gib": 113.27691650390625,
+        "inactive_gib": 106.72897720336914,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:28.779117+00:00",
+      "elapsed_seconds": 85.00008921697736,
+      "memory": {
+        "free_gib": 104.23728942871094,
+        "inactive_gib": 106.74445343017578,
+        "laundry_gib": 72.91085433959961
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:29.779098+00:00",
+      "elapsed_seconds": 86.00006018579006,
+      "memory": {
+        "free_gib": 98.38316345214844,
+        "inactive_gib": 108.51702499389648,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:30.779099+00:00",
+      "elapsed_seconds": 87.00006676837802,
+      "memory": {
+        "free_gib": 102.72361755371094,
+        "inactive_gib": 110.44994354248047,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:31.779090+00:00",
+      "elapsed_seconds": 88.0000517591834,
+      "memory": {
+        "free_gib": 107.32170867919922,
+        "inactive_gib": 106.95074844360352,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:32.779101+00:00",
+      "elapsed_seconds": 89.00005475990474,
+      "memory": {
+        "free_gib": 98.92888641357422,
+        "inactive_gib": 106.9741096496582,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:33.779120+00:00",
+      "elapsed_seconds": 90.00010115280747,
+      "memory": {
+        "free_gib": 94.24968719482422,
+        "inactive_gib": 107.08144760131836,
+        "laundry_gib": 72.91038131713867
+      },
+      "counts": {
+        "lean_pass": 60509,
+        "lean4lean_pass": 60462,
+        "build_pass": 66406,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:33:27.588839+00:00",
+      "source_state": "running",
+      "running_count": 18,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "recovery",
+      "guard_updated": "2026-11-22T02:33:25.384155+00:00",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:34.779104+00:00",
+      "elapsed_seconds": 91.000070204027,
+      "memory": {
+        "free_gib": 99.99858093261719,
+        "inactive_gib": 108.54762268066406,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:35.779103+00:00",
+      "elapsed_seconds": 92.00007759500295,
+      "memory": {
+        "free_gib": 111.4651985168457,
+        "inactive_gib": 108.49860763549805,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:36.779110+00:00",
+      "elapsed_seconds": 93.00009470805526,
+      "memory": {
+        "free_gib": 116.21564102172852,
+        "inactive_gib": 106.8558235168457,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:37.779102+00:00",
+      "elapsed_seconds": 94.00006742868572,
+      "memory": {
+        "free_gib": 112.42738342285156,
+        "inactive_gib": 106.8118782043457,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:38.779088+00:00",
+      "elapsed_seconds": 95.00004635937512,
+      "memory": {
+        "free_gib": 102.82716369628906,
+        "inactive_gib": 106.81320571899414,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:39.779102+00:00",
+      "elapsed_seconds": 96.00007888115942,
+      "memory": {
+        "free_gib": 100.56312942504883,
+        "inactive_gib": 106.8707160949707,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:40.779103+00:00",
+      "elapsed_seconds": 97.00007133278996,
+      "memory": {
+        "free_gib": 99.50794982910156,
+        "inactive_gib": 110.68294525146484,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:41.779098+00:00",
+      "elapsed_seconds": 98.00006768386811,
+      "memory": {
+        "free_gib": 106.32564544677734,
+        "inactive_gib": 106.98930740356445,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:42.779106+00:00",
+      "elapsed_seconds": 99.0000761570409,
+      "memory": {
+        "free_gib": 100.26985931396484,
+        "inactive_gib": 107.48946380615234,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:43.779117+00:00",
+      "elapsed_seconds": 100.00008814781904,
+      "memory": {
+        "free_gib": 95.62483978271484,
+        "inactive_gib": 107.06802749633789,
+        "laundry_gib": 72.91038131713867
+      },
+      "counts": {
+        "lean_pass": 60521,
+        "lean4lean_pass": 60474,
+        "build_pass": 66413,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:33:37.862398+00:00",
+      "source_state": "running",
+      "running_count": 19,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "recovery",
+      "guard_updated": "2026-11-22T02:33:35.425455+00:00",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:44.779113+00:00",
+      "elapsed_seconds": 101.00008102878928,
+      "memory": {
+        "free_gib": 94.60030364990234,
+        "inactive_gib": 107.26290512084961,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:45.779103+00:00",
+      "elapsed_seconds": 102.00007450114936,
+      "memory": {
+        "free_gib": 100.71480560302734,
+        "inactive_gib": 110.81108474731445,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:46.779100+00:00",
+      "elapsed_seconds": 103.00006999261677,
+      "memory": {
+        "free_gib": 112.25105285644531,
+        "inactive_gib": 107.55467224121094,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:47.779107+00:00",
+      "elapsed_seconds": 104.00007609464228,
+      "memory": {
+        "free_gib": 110.72663116455078,
+        "inactive_gib": 106.89655303955078,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:48.779106+00:00",
+      "elapsed_seconds": 105.00007628649473,
+      "memory": {
+        "free_gib": 103.55435943603516,
+        "inactive_gib": 106.86670684814453,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:49.779097+00:00",
+      "elapsed_seconds": 106.0000578276813,
+      "memory": {
+        "free_gib": 99.42130279541016,
+        "inactive_gib": 107.00040817260742,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:50.779103+00:00",
+      "elapsed_seconds": 107.00007158890367,
+      "memory": {
+        "free_gib": 103.2741928100586,
+        "inactive_gib": 108.98963165283203,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:51.779101+00:00",
+      "elapsed_seconds": 108.00007285084575,
+      "memory": {
+        "free_gib": 108.69392395019531,
+        "inactive_gib": 107.88531875610352,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:52.779102+00:00",
+      "elapsed_seconds": 109.0000589825213,
+      "memory": {
+        "free_gib": 103.26899719238281,
+        "inactive_gib": 106.88784408569336,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:53.779093+00:00",
+      "elapsed_seconds": 110.00005393382162,
+      "memory": {
+        "free_gib": 96.60224914550781,
+        "inactive_gib": 106.94125747680664,
+        "laundry_gib": 72.91038131713867
+      },
+      "counts": {
+        "lean_pass": 60533,
+        "lean4lean_pass": 60485,
+        "build_pass": 66419,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:33:48.130128+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "paused",
+      "guard_updated": "2026-11-22T02:33:45.466883+00:00",
+      "guard_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:54.779107+00:00",
+      "elapsed_seconds": 111.00007311627269,
+      "memory": {
+        "free_gib": 94.56343078613281,
+        "inactive_gib": 108.99266815185547,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:55.779105+00:00",
+      "elapsed_seconds": 112.00007842853665,
+      "memory": {
+        "free_gib": 101.45132827758789,
+        "inactive_gib": 108.86522674560547,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:56.779082+00:00",
+      "elapsed_seconds": 113.00002973806113,
+      "memory": {
+        "free_gib": 108.81772232055664,
+        "inactive_gib": 111.10380172729492,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:57.779101+00:00",
+      "elapsed_seconds": 114.00006474088877,
+      "memory": {
+        "free_gib": 112.89621353149414,
+        "inactive_gib": 106.91641616821289,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:58.779103+00:00",
+      "elapsed_seconds": 115.0000703940168,
+      "memory": {
+        "free_gib": 110.03982543945312,
+        "inactive_gib": 106.884033203125,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:33:59.779096+00:00",
+      "elapsed_seconds": 116.0000539040193,
+      "memory": {
+        "free_gib": 105.45502471923828,
+        "inactive_gib": 106.79333877563477,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:00.779112+00:00",
+      "elapsed_seconds": 117.0000863885507,
+      "memory": {
+        "free_gib": 98.90705108642578,
+        "inactive_gib": 107.6468620300293,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:01.779099+00:00",
+      "elapsed_seconds": 118.00005725957453,
+      "memory": {
+        "free_gib": 100.78590393066406,
+        "inactive_gib": 110.25549697875977,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:02.779104+00:00",
+      "elapsed_seconds": 119.0000741314143,
+      "memory": {
+        "free_gib": 105.73606491088867,
+        "inactive_gib": 107.64305877685547,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:03.779104+00:00",
+      "elapsed_seconds": 120.00006715301424,
+      "memory": {
+        "free_gib": 102.00259399414062,
+        "inactive_gib": 106.9793815612793,
+        "laundry_gib": 72.91038131713867
+      },
+      "counts": {
+        "lean_pass": 60544,
+        "lean4lean_pass": 60498,
+        "build_pass": 66426,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:33:58.396275+00:00",
+      "source_state": "running",
+      "running_count": 15,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "paused",
+      "guard_updated": "2026-11-22T02:33:55.511268+00:00",
+      "guard_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86974092    173:42.41 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.7   675508     17:58.15 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1156:18.33 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    23860      0:01.02 python3.12\n75980 Sat Nov 21 20:28:44 2026 Ss    0.0    23144      0:00.83 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T02:34:04.779109+00:00",
+      "elapsed_seconds": 121.00007539615035,
+      "memory": {
+        "free_gib": 95.97244262695312,
+        "inactive_gib": 106.98736953735352,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:05.779105+00:00",
+      "elapsed_seconds": 122.00006498768926,
+      "memory": {
+        "free_gib": 96.09420013427734,
+        "inactive_gib": 110.19683837890625,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:06.779099+00:00",
+      "elapsed_seconds": 123.00006680935621,
+      "memory": {
+        "free_gib": 103.81122589111328,
+        "inactive_gib": 107.47203063964844,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:07.779107+00:00",
+      "elapsed_seconds": 124.0000776713714,
+      "memory": {
+        "free_gib": 102.68881225585938,
+        "inactive_gib": 108.98981857299805,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:08.779093+00:00",
+      "elapsed_seconds": 125.00005604326725,
+      "memory": {
+        "free_gib": 103.02236557006836,
+        "inactive_gib": 106.85766220092773,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:09.779096+00:00",
+      "elapsed_seconds": 126.00005425419658,
+      "memory": {
+        "free_gib": 98.43110656738281,
+        "inactive_gib": 107.05483627319336,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:10.779097+00:00",
+      "elapsed_seconds": 127.00006662681699,
+      "memory": {
+        "free_gib": 99.92982482910156,
+        "inactive_gib": 108.174560546875,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:11.779104+00:00",
+      "elapsed_seconds": 128.000073030591,
+      "memory": {
+        "free_gib": 99.78776550292969,
+        "inactive_gib": 109.76127243041992,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:12.779091+00:00",
+      "elapsed_seconds": 129.0000537103042,
+      "memory": {
+        "free_gib": 106.56241607666016,
+        "inactive_gib": 108.03043365478516,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:13.779104+00:00",
+      "elapsed_seconds": 130.00006333366036,
+      "memory": {
+        "free_gib": 100.97356033325195,
+        "inactive_gib": 106.89759063720703,
+        "laundry_gib": 72.91038131713867
+      },
+      "counts": {
+        "lean_pass": 60557,
+        "lean4lean_pass": 60509,
+        "build_pass": 66433,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:34:08.682150+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:34:05.552635+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:14.779107+00:00",
+      "elapsed_seconds": 131.00007937662303,
+      "memory": {
+        "free_gib": 97.49621200561523,
+        "inactive_gib": 109.2318344116211,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:15.779106+00:00",
+      "elapsed_seconds": 132.00006812810898,
+      "memory": {
+        "free_gib": 102.36783981323242,
+        "inactive_gib": 106.9783935546875,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:16.779113+00:00",
+      "elapsed_seconds": 133.0000908812508,
+      "memory": {
+        "free_gib": 103.56132507324219,
+        "inactive_gib": 107.99848175048828,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:17.779099+00:00",
+      "elapsed_seconds": 134.0000698622316,
+      "memory": {
+        "free_gib": 102.71620178222656,
+        "inactive_gib": 108.34976196289062,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:18.779105+00:00",
+      "elapsed_seconds": 135.00006300397217,
+      "memory": {
+        "free_gib": 99.47169494628906,
+        "inactive_gib": 107.12202072143555,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:19.779099+00:00",
+      "elapsed_seconds": 136.00007206667215,
+      "memory": {
+        "free_gib": 103.16449737548828,
+        "inactive_gib": 106.88179397583008,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:20.779110+00:00",
+      "elapsed_seconds": 137.00008259899914,
+      "memory": {
+        "free_gib": 99.27826690673828,
+        "inactive_gib": 109.48131561279297,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:21.779113+00:00",
+      "elapsed_seconds": 138.00009094178677,
+      "memory": {
+        "free_gib": 101.75394439697266,
+        "inactive_gib": 107.01134872436523,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:22.779107+00:00",
+      "elapsed_seconds": 139.00007523410022,
+      "memory": {
+        "free_gib": 99.63288116455078,
+        "inactive_gib": 108.98302841186523,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:23.779098+00:00",
+      "elapsed_seconds": 140.00007201638073,
+      "memory": {
+        "free_gib": 99.95910263061523,
+        "inactive_gib": 109.52704620361328,
+        "laundry_gib": 72.91038131713867
+      },
+      "counts": {
+        "lean_pass": 60569,
+        "lean4lean_pass": 60521,
+        "build_pass": 66441,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:34:18.965801+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:34:15.594249+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:24.779106+00:00",
+      "elapsed_seconds": 141.00007568858564,
+      "memory": {
+        "free_gib": 103.52766036987305,
+        "inactive_gib": 106.87271118164062,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:25.779093+00:00",
+      "elapsed_seconds": 142.0000423491001,
+      "memory": {
+        "free_gib": 97.12067794799805,
+        "inactive_gib": 107.05772018432617,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:26.779104+00:00",
+      "elapsed_seconds": 143.00008055195212,
+      "memory": {
+        "free_gib": 94.88164520263672,
+        "inactive_gib": 111.13568496704102,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:27.779102+00:00",
+      "elapsed_seconds": 144.0000668251887,
+      "memory": {
+        "free_gib": 106.03950500488281,
+        "inactive_gib": 107.08477020263672,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:28.779087+00:00",
+      "elapsed_seconds": 145.00004508625716,
+      "memory": {
+        "free_gib": 109.86699676513672,
+        "inactive_gib": 108.69781875610352,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:29.779097+00:00",
+      "elapsed_seconds": 146.00006513949484,
+      "memory": {
+        "free_gib": 111.86223602294922,
+        "inactive_gib": 106.93961715698242,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:30.779106+00:00",
+      "elapsed_seconds": 147.00008167233318,
+      "memory": {
+        "free_gib": 114.47440719604492,
+        "inactive_gib": 106.86766815185547,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:31.779107+00:00",
+      "elapsed_seconds": 148.000076783821,
+      "memory": {
+        "free_gib": 110.90519332885742,
+        "inactive_gib": 106.82268524169922,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:32.779098+00:00",
+      "elapsed_seconds": 149.00005937647074,
+      "memory": {
+        "free_gib": 101.93644332885742,
+        "inactive_gib": 106.92146301269531,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:33.779091+00:00",
+      "elapsed_seconds": 150.00005245860666,
+      "memory": {
+        "free_gib": 101.49042892456055,
+        "inactive_gib": 107.29868698120117,
+        "laundry_gib": 72.91038131713867
+      },
+      "counts": {
+        "lean_pass": 60583,
+        "lean4lean_pass": 60536,
+        "build_pass": 66448,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:34:29.222556+00:00",
+      "source_state": "running",
+      "running_count": 8,
+      "control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:34:25.638894+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:34.779105+00:00",
+      "elapsed_seconds": 151.00007279217243,
+      "memory": {
+        "free_gib": 102.21900177001953,
+        "inactive_gib": 109.0811538696289,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:35.779100+00:00",
+      "elapsed_seconds": 152.0000584628433,
+      "memory": {
+        "free_gib": 104.5286979675293,
+        "inactive_gib": 106.90760803222656,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:36.779097+00:00",
+      "elapsed_seconds": 153.00005605630577,
+      "memory": {
+        "free_gib": 97.3996696472168,
+        "inactive_gib": 106.97710800170898,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:37.779102+00:00",
+      "elapsed_seconds": 154.00007570907474,
+      "memory": {
+        "free_gib": 92.8144645690918,
+        "inactive_gib": 107.63042449951172,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:38.779103+00:00",
+      "elapsed_seconds": 155.0000748327002,
+      "memory": {
+        "free_gib": 99.3178939819336,
+        "inactive_gib": 110.331298828125,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:39.779100+00:00",
+      "elapsed_seconds": 156.00007010437548,
+      "memory": {
+        "free_gib": 107.25490951538086,
+        "inactive_gib": 110.23863983154297,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:40.779105+00:00",
+      "elapsed_seconds": 157.00007585715503,
+      "memory": {
+        "free_gib": 116.14506530761719,
+        "inactive_gib": 106.85461044311523,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:41.779105+00:00",
+      "elapsed_seconds": 158.0000792304054,
+      "memory": {
+        "free_gib": 114.5615463256836,
+        "inactive_gib": 106.8094367980957,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:42.779105+00:00",
+      "elapsed_seconds": 159.00007425248623,
+      "memory": {
+        "free_gib": 105.73463821411133,
+        "inactive_gib": 106.81538391113281,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:43.779105+00:00",
+      "elapsed_seconds": 160.00007519498467,
+      "memory": {
+        "free_gib": 100.60831069946289,
+        "inactive_gib": 106.81048583984375,
+        "laundry_gib": 72.91038131713867
+      },
+      "counts": {
+        "lean_pass": 60592,
+        "lean4lean_pass": 60545,
+        "build_pass": 66454,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:34:39.476826+00:00",
+      "source_state": "running",
+      "running_count": 12,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:34:35.684818+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:44.779106+00:00",
+      "elapsed_seconds": 161.0000761281699,
+      "memory": {
+        "free_gib": 95.90697860717773,
+        "inactive_gib": 111.42892074584961,
+        "laundry_gib": 72.91038131713867
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:45.779104+00:00",
+      "elapsed_seconds": 162.00007509067655,
+      "memory": {
+        "free_gib": 107.12306594848633,
+        "inactive_gib": 108.32386779785156,
+        "laundry_gib": 72.91050720214844
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:46.779097+00:00",
+      "elapsed_seconds": 163.00005993247032,
+      "memory": {
+        "free_gib": 104.10034561157227,
+        "inactive_gib": 106.93015670776367,
+        "laundry_gib": 72.91050720214844
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:47.779084+00:00",
+      "elapsed_seconds": 164.0000413544476,
+      "memory": {
+        "free_gib": 96.38257217407227,
+        "inactive_gib": 106.93000030517578,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:48.779093+00:00",
+      "elapsed_seconds": 165.00004901736975,
+      "memory": {
+        "free_gib": 95.18995666503906,
+        "inactive_gib": 108.68472290039062,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:49.779100+00:00",
+      "elapsed_seconds": 166.00006502028555,
+      "memory": {
+        "free_gib": 105.18330764770508,
+        "inactive_gib": 109.30340957641602,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:50.779101+00:00",
+      "elapsed_seconds": 167.0000716028735,
+      "memory": {
+        "free_gib": 107.94758987426758,
+        "inactive_gib": 107.65462493896484,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:51.779085+00:00",
+      "elapsed_seconds": 168.0000438252464,
+      "memory": {
+        "free_gib": 112.26972579956055,
+        "inactive_gib": 107.63098526000977,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:52.779103+00:00",
+      "elapsed_seconds": 169.00008046999574,
+      "memory": {
+        "free_gib": 115.04172897338867,
+        "inactive_gib": 106.83687591552734,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:53.779103+00:00",
+      "elapsed_seconds": 170.00007654260844,
+      "memory": {
+        "free_gib": 112.47739791870117,
+        "inactive_gib": 106.81814575195312,
+        "laundry_gib": 72.91302490234375
+      },
+      "counts": {
+        "lean_pass": 60603,
+        "lean4lean_pass": 60556,
+        "build_pass": 66462,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:34:49.748927+00:00",
+      "source_state": "running",
+      "running_count": 14,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:34:45.726446+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:54.779109+00:00",
+      "elapsed_seconds": 171.0000842148438,
+      "memory": {
+        "free_gib": 103.27964401245117,
+        "inactive_gib": 106.82431411743164,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:55.779095+00:00",
+      "elapsed_seconds": 172.00005178712308,
+      "memory": {
+        "free_gib": 97.02561569213867,
+        "inactive_gib": 107.024169921875,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:56.779100+00:00",
+      "elapsed_seconds": 173.00007448159158,
+      "memory": {
+        "free_gib": 99.89255905151367,
+        "inactive_gib": 107.34059524536133,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:57.779111+00:00",
+      "elapsed_seconds": 174.00008219387382,
+      "memory": {
+        "free_gib": 106.31845474243164,
+        "inactive_gib": 107.42194747924805,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:58.779109+00:00",
+      "elapsed_seconds": 175.00007665716112,
+      "memory": {
+        "free_gib": 102.993408203125,
+        "inactive_gib": 106.92908096313477,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:34:59.779100+00:00",
+      "elapsed_seconds": 176.00006556883454,
+      "memory": {
+        "free_gib": 97.52819061279297,
+        "inactive_gib": 106.89263153076172,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:00.779113+00:00",
+      "elapsed_seconds": 177.0000725518912,
+      "memory": {
+        "free_gib": 97.90909576416016,
+        "inactive_gib": 107.42564392089844,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:01.779100+00:00",
+      "elapsed_seconds": 178.00007196515799,
+      "memory": {
+        "free_gib": 102.51287460327148,
+        "inactive_gib": 109.94018936157227,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:02.779101+00:00",
+      "elapsed_seconds": 179.00006830785424,
+      "memory": {
+        "free_gib": 106.01709747314453,
+        "inactive_gib": 108.09176254272461,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:03.779103+00:00",
+      "elapsed_seconds": 180.00007523130625,
+      "memory": {
+        "free_gib": 102.21612930297852,
+        "inactive_gib": 106.88712310791016,
+        "laundry_gib": 72.91302490234375
+      },
+      "counts": {
+        "lean_pass": 60613,
+        "lean4lean_pass": 60566,
+        "build_pass": 66468,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:35:00.023705+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:34:55.770196+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86975760    174:42.31 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.9   675600     17:58.89 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1157:18.23 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    23860      0:01.02 python3.12\n75980 Sat Nov 21 20:28:44 2026 Ss    0.0    23156      0:00.96 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T02:35:04.779124+00:00",
+      "elapsed_seconds": 181.00009368546307,
+      "memory": {
+        "free_gib": 95.35368728637695,
+        "inactive_gib": 107.01288986206055,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:05.779103+00:00",
+      "elapsed_seconds": 182.00007453747094,
+      "memory": {
+        "free_gib": 92.63883972167969,
+        "inactive_gib": 108.3906021118164,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:06.779093+00:00",
+      "elapsed_seconds": 183.00005250889808,
+      "memory": {
+        "free_gib": 100.93009948730469,
+        "inactive_gib": 108.61988830566406,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:07.779093+00:00",
+      "elapsed_seconds": 184.00004862248898,
+      "memory": {
+        "free_gib": 108.67290878295898,
+        "inactive_gib": 110.17855834960938,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:08.779100+00:00",
+      "elapsed_seconds": 185.00006709620357,
+      "memory": {
+        "free_gib": 113.04023361206055,
+        "inactive_gib": 106.89009475708008,
+        "laundry_gib": 72.91302490234375
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:09.779103+00:00",
+      "elapsed_seconds": 186.00007101893425,
+      "memory": {
+        "free_gib": 109.90339279174805,
+        "inactive_gib": 106.8931999206543,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:10.779103+00:00",
+      "elapsed_seconds": 187.00007400196046,
+      "memory": {
+        "free_gib": 104.46990203857422,
+        "inactive_gib": 106.85450744628906,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:11.779104+00:00",
+      "elapsed_seconds": 188.00008131656796,
+      "memory": {
+        "free_gib": 99.3884162902832,
+        "inactive_gib": 106.94301223754883,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:12.779087+00:00",
+      "elapsed_seconds": 189.00004047621042,
+      "memory": {
+        "free_gib": 99.56476593017578,
+        "inactive_gib": 108.80312728881836,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:13.779117+00:00",
+      "elapsed_seconds": 190.00009090267122,
+      "memory": {
+        "free_gib": 101.09532928466797,
+        "inactive_gib": 108.08814239501953,
+        "laundry_gib": 72.91315078735352
+      },
+      "counts": {
+        "lean_pass": 60625,
+        "lean4lean_pass": 60578,
+        "build_pass": 66475,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:35:10.307907+00:00",
+      "source_state": "running",
+      "running_count": 19,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "paused",
+      "guard_updated": "2026-11-22T02:35:05.812971+00:00",
+      "guard_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:14.779116+00:00",
+      "elapsed_seconds": 191.00008577667177,
+      "memory": {
+        "free_gib": 104.00733947753906,
+        "inactive_gib": 106.93911361694336,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:15.779104+00:00",
+      "elapsed_seconds": 192.00007385853678,
+      "memory": {
+        "free_gib": 99.35882186889648,
+        "inactive_gib": 106.92205810546875,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:16.779109+00:00",
+      "elapsed_seconds": 193.00008021108806,
+      "memory": {
+        "free_gib": 94.95476913452148,
+        "inactive_gib": 108.6812515258789,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:17.779111+00:00",
+      "elapsed_seconds": 194.00007424503565,
+      "memory": {
+        "free_gib": 102.18946075439453,
+        "inactive_gib": 107.34663772583008,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:18.779126+00:00",
+      "elapsed_seconds": 195.00010695960373,
+      "memory": {
+        "free_gib": 105.31006240844727,
+        "inactive_gib": 108.99314880371094,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:19.779109+00:00",
+      "elapsed_seconds": 196.0000741602853,
+      "memory": {
+        "free_gib": 113.96435928344727,
+        "inactive_gib": 106.86956405639648,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:20.779105+00:00",
+      "elapsed_seconds": 197.00007783435285,
+      "memory": {
+        "free_gib": 117.90507888793945,
+        "inactive_gib": 106.75688934326172,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:21.779120+00:00",
+      "elapsed_seconds": 198.00009526778013,
+      "memory": {
+        "free_gib": 110.21294021606445,
+        "inactive_gib": 106.75683212280273,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:22.779109+00:00",
+      "elapsed_seconds": 199.0000793710351,
+      "memory": {
+        "free_gib": 101.65861892700195,
+        "inactive_gib": 106.7725830078125,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:23.779112+00:00",
+      "elapsed_seconds": 200.00008146557957,
+      "memory": {
+        "free_gib": 98.09432601928711,
+        "inactive_gib": 109.58428573608398,
+        "laundry_gib": 72.91315078735352
+      },
+      "counts": {
+        "lean_pass": 60637,
+        "lean4lean_pass": 60590,
+        "build_pass": 66484,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:35:20.577604+00:00",
+      "source_state": "running",
+      "running_count": 11,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:35:15.855817+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:24.779106+00:00",
+      "elapsed_seconds": 201.00007435679436,
+      "memory": {
+        "free_gib": 105.21063613891602,
+        "inactive_gib": 109.319580078125,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:25.779103+00:00",
+      "elapsed_seconds": 202.0000760499388,
+      "memory": {
+        "free_gib": 103.74432754516602,
+        "inactive_gib": 107.87689208984375,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:26.779087+00:00",
+      "elapsed_seconds": 203.0000412929803,
+      "memory": {
+        "free_gib": 97.81073379516602,
+        "inactive_gib": 106.91063690185547,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:27.779103+00:00",
+      "elapsed_seconds": 204.0000627860427,
+      "memory": {
+        "free_gib": 95.24127578735352,
+        "inactive_gib": 107.59078598022461,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:28.779101+00:00",
+      "elapsed_seconds": 205.00007137004286,
+      "memory": {
+        "free_gib": 105.71619415283203,
+        "inactive_gib": 107.8997802734375,
+        "laundry_gib": 72.91315078735352
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:29.779094+00:00",
+      "elapsed_seconds": 206.00006123352796,
+      "memory": {
+        "free_gib": 115.37265014648438,
+        "inactive_gib": 106.87667465209961,
+        "laundry_gib": 72.91314315795898
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:30.779102+00:00",
+      "elapsed_seconds": 207.0000617876649,
+      "memory": {
+        "free_gib": 116.26582336425781,
+        "inactive_gib": 106.79679870605469,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:31.779106+00:00",
+      "elapsed_seconds": 208.00007681082934,
+      "memory": {
+        "free_gib": 109.90925598144531,
+        "inactive_gib": 106.79701614379883,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:32.779103+00:00",
+      "elapsed_seconds": 209.00005866307765,
+      "memory": {
+        "free_gib": 104.27934265136719,
+        "inactive_gib": 106.72823333740234,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:33.779098+00:00",
+      "elapsed_seconds": 210.00006106682122,
+      "memory": {
+        "free_gib": 99.27569961547852,
+        "inactive_gib": 108.8434829711914,
+        "laundry_gib": 72.91313934326172
+      },
+      "counts": {
+        "lean_pass": 60649,
+        "lean4lean_pass": 60602,
+        "build_pass": 66491,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:35:30.848321+00:00",
+      "source_state": "running",
+      "running_count": 12,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:35:25.898923+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:34.779107+00:00",
+      "elapsed_seconds": 211.00007811095566,
+      "memory": {
+        "free_gib": 103.2121696472168,
+        "inactive_gib": 107.98312759399414,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:35.779100+00:00",
+      "elapsed_seconds": 212.0000668046996,
+      "memory": {
+        "free_gib": 101.7575454711914,
+        "inactive_gib": 106.89790725708008,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:36.779091+00:00",
+      "elapsed_seconds": 213.00005181785673,
+      "memory": {
+        "free_gib": 94.8105239868164,
+        "inactive_gib": 107.03976821899414,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:37.779105+00:00",
+      "elapsed_seconds": 214.00007857196033,
+      "memory": {
+        "free_gib": 92.48610305786133,
+        "inactive_gib": 107.48733139038086,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:38.779087+00:00",
+      "elapsed_seconds": 215.00004679430276,
+      "memory": {
+        "free_gib": 96.84144592285156,
+        "inactive_gib": 109.9898796081543,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:39.779109+00:00",
+      "elapsed_seconds": 216.0000781295821,
+      "memory": {
+        "free_gib": 105.82271575927734,
+        "inactive_gib": 108.90740203857422,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:40.779108+00:00",
+      "elapsed_seconds": 217.00009222421795,
+      "memory": {
+        "free_gib": 113.23021697998047,
+        "inactive_gib": 107.01124954223633,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:41.779111+00:00",
+      "elapsed_seconds": 218.00008505769074,
+      "memory": {
+        "free_gib": 115.36652755737305,
+        "inactive_gib": 106.7901725769043,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:42.779106+00:00",
+      "elapsed_seconds": 219.00007646996528,
+      "memory": {
+        "free_gib": 110.42108535766602,
+        "inactive_gib": 106.74878692626953,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:43.779113+00:00",
+      "elapsed_seconds": 220.0000873543322,
+      "memory": {
+        "free_gib": 101.70868301391602,
+        "inactive_gib": 106.82843017578125,
+        "laundry_gib": 72.91313934326172
+      },
+      "counts": {
+        "lean_pass": 60660,
+        "lean4lean_pass": 60613,
+        "build_pass": 66497,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:35:41.091791+00:00",
+      "source_state": "running",
+      "running_count": 9,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:35:35.942444+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:44.779109+00:00",
+      "elapsed_seconds": 221.0000773984939,
+      "memory": {
+        "free_gib": 96.3908576965332,
+        "inactive_gib": 108.70088195800781,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:45.779107+00:00",
+      "elapsed_seconds": 222.00008091144264,
+      "memory": {
+        "free_gib": 103.0080337524414,
+        "inactive_gib": 108.93763732910156,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:46.779096+00:00",
+      "elapsed_seconds": 223.00005728378892,
+      "memory": {
+        "free_gib": 102.2475357055664,
+        "inactive_gib": 106.9594841003418,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:47.779102+00:00",
+      "elapsed_seconds": 224.00007006898522,
+      "memory": {
+        "free_gib": 96.4745864868164,
+        "inactive_gib": 106.95657730102539,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:48.779096+00:00",
+      "elapsed_seconds": 225.0000643124804,
+      "memory": {
+        "free_gib": 94.36749649047852,
+        "inactive_gib": 107.14287948608398,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:49.779109+00:00",
+      "elapsed_seconds": 226.00007529649884,
+      "memory": {
+        "free_gib": 104.28582763671875,
+        "inactive_gib": 107.60094833374023,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:50.779097+00:00",
+      "elapsed_seconds": 227.00006431899965,
+      "memory": {
+        "free_gib": 113.1082649230957,
+        "inactive_gib": 107.92410278320312,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:51.779129+00:00",
+      "elapsed_seconds": 228.00009934511036,
+      "memory": {
+        "free_gib": 114.60148239135742,
+        "inactive_gib": 106.79964828491211,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:52.779112+00:00",
+      "elapsed_seconds": 229.00008143857121,
+      "memory": {
+        "free_gib": 107.59306716918945,
+        "inactive_gib": 106.83916854858398,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:53.779104+00:00",
+      "elapsed_seconds": 230.00007173139602,
+      "memory": {
+        "free_gib": 101.12747573852539,
+        "inactive_gib": 106.79711532592773,
+        "laundry_gib": 72.91313934326172
+      },
+      "counts": {
+        "lean_pass": 60672,
+        "lean4lean_pass": 60625,
+        "build_pass": 66505,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:35:51.373789+00:00",
+      "source_state": "running",
+      "running_count": 10,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:35:45.983680+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:54.779104+00:00",
+      "elapsed_seconds": 231.0000735251233,
+      "memory": {
+        "free_gib": 97.80778121948242,
+        "inactive_gib": 107.34907531738281,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:55.779109+00:00",
+      "elapsed_seconds": 232.00009182002395,
+      "memory": {
+        "free_gib": 102.11029052734375,
+        "inactive_gib": 110.81621170043945,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:56.779108+00:00",
+      "elapsed_seconds": 233.00008072331548,
+      "memory": {
+        "free_gib": 106.42685317993164,
+        "inactive_gib": 107.55764389038086,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:57.779130+00:00",
+      "elapsed_seconds": 234.00010192859918,
+      "memory": {
+        "free_gib": 99.25666046142578,
+        "inactive_gib": 106.9125862121582,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:58.779103+00:00",
+      "elapsed_seconds": 235.00007096026093,
+      "memory": {
+        "free_gib": 92.88385772705078,
+        "inactive_gib": 106.99322509765625,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:35:59.779103+00:00",
+      "elapsed_seconds": 236.00007245410234,
+      "memory": {
+        "free_gib": 96.84168243408203,
+        "inactive_gib": 108.58282470703125,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:00.779106+00:00",
+      "elapsed_seconds": 237.0000820485875,
+      "memory": {
+        "free_gib": 105.54669189453125,
+        "inactive_gib": 108.65686416625977,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:01.779087+00:00",
+      "elapsed_seconds": 238.00003281980753,
+      "memory": {
+        "free_gib": 115.18241882324219,
+        "inactive_gib": 106.82715606689453,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:02.779098+00:00",
+      "elapsed_seconds": 239.0000649560243,
+      "memory": {
+        "free_gib": 115.28799819946289,
+        "inactive_gib": 106.78331756591797,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:03.779105+00:00",
+      "elapsed_seconds": 240.00007535982877,
+      "memory": {
+        "free_gib": 107.35232925415039,
+        "inactive_gib": 106.79058074951172,
+        "laundry_gib": 72.91313934326172
+      },
+      "counts": {
+        "lean_pass": 60683,
+        "lean4lean_pass": 60636,
+        "build_pass": 66512,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:36:01.624273+00:00",
+      "source_state": "running",
+      "running_count": 8,
+      "control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:35:56.027020+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 87106208    175:42.22 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    1.0   675696     17:59.62 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1158:18.14 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    23860      0:01.03 python3.12\n75980 Sat Nov 21 20:28:44 2026 Ss    0.0    23164      0:01.09 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T02:36:04.779115+00:00",
+      "elapsed_seconds": 241.0000871848315,
+      "memory": {
+        "free_gib": 99.52603530883789,
+        "inactive_gib": 106.83869552612305,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:05.779097+00:00",
+      "elapsed_seconds": 242.00005859788507,
+      "memory": {
+        "free_gib": 97.91645431518555,
+        "inactive_gib": 108.02302932739258,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:06.779094+00:00",
+      "elapsed_seconds": 243.00006145238876,
+      "memory": {
+        "free_gib": 102.86177444458008,
+        "inactive_gib": 109.48622131347656,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:07.779123+00:00",
+      "elapsed_seconds": 244.00009251758456,
+      "memory": {
+        "free_gib": 102.87630081176758,
+        "inactive_gib": 107.6753921508789,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:08.779095+00:00",
+      "elapsed_seconds": 245.00005898065865,
+      "memory": {
+        "free_gib": 96.72399520874023,
+        "inactive_gib": 107.12541580200195,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:09.779107+00:00",
+      "elapsed_seconds": 246.00008203554899,
+      "memory": {
+        "free_gib": 94.08087539672852,
+        "inactive_gib": 108.97780227661133,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:10.779126+00:00",
+      "elapsed_seconds": 247.0001003406942,
+      "memory": {
+        "free_gib": 104.1897087097168,
+        "inactive_gib": 108.22623825073242,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:11.779103+00:00",
+      "elapsed_seconds": 248.00007205363363,
+      "memory": {
+        "free_gib": 114.15362548828125,
+        "inactive_gib": 108.51910018920898,
+        "laundry_gib": 72.91313934326172
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:12.779097+00:00",
+      "elapsed_seconds": 249.00006283726543,
+      "memory": {
+        "free_gib": 115.11906051635742,
+        "inactive_gib": 107.97352981567383,
+        "laundry_gib": 72.91330337524414
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:13.779102+00:00",
+      "elapsed_seconds": 250.0000712107867,
+      "memory": {
+        "free_gib": 110.05659484863281,
+        "inactive_gib": 106.78779220581055,
+        "laundry_gib": 72.91330337524414
+      },
+      "counts": {
+        "lean_pass": 60695,
+        "lean4lean_pass": 60646,
+        "build_pass": 66520,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:36:11.895388+00:00",
+      "source_state": "running",
+      "running_count": 8,
+      "control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:36:06.069284+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:14.779137+00:00",
+      "elapsed_seconds": 251.00010952726007,
+      "memory": {
+        "free_gib": 103.39302825927734,
+        "inactive_gib": 106.75728607177734,
+        "laundry_gib": 72.91330337524414
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:15.779107+00:00",
+      "elapsed_seconds": 252.00007675029337,
+      "memory": {
+        "free_gib": 99.54337692260742,
+        "inactive_gib": 107.21357345581055,
+        "laundry_gib": 72.91330337524414
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:16.779102+00:00",
+      "elapsed_seconds": 253.00007168389857,
+      "memory": {
+        "free_gib": 98.79802703857422,
+        "inactive_gib": 109.54509735107422,
+        "laundry_gib": 72.91330337524414
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:17.779106+00:00",
+      "elapsed_seconds": 254.00007566809654,
+      "memory": {
+        "free_gib": 102.74571228027344,
+        "inactive_gib": 108.94613265991211,
+        "laundry_gib": 72.91330337524414
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:18.779107+00:00",
+      "elapsed_seconds": 255.00008750334382,
+      "memory": {
+        "free_gib": 99.14686965942383,
+        "inactive_gib": 106.92570495605469,
+        "laundry_gib": 72.91330337524414
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:19.779085+00:00",
+      "elapsed_seconds": 256.0000401856378,
+      "memory": {
+        "free_gib": 92.77577590942383,
+        "inactive_gib": 106.96372985839844,
+        "laundry_gib": 72.91330337524414
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:20.779113+00:00",
+      "elapsed_seconds": 257.00008806213737,
+      "memory": {
+        "free_gib": 94.85416030883789,
+        "inactive_gib": 108.5388412475586,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:21.779110+00:00",
+      "elapsed_seconds": 258.00008247513324,
+      "memory": {
+        "free_gib": 106.2535400390625,
+        "inactive_gib": 107.34500885009766,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:22.779105+00:00",
+      "elapsed_seconds": 259.0000491896644,
+      "memory": {
+        "free_gib": 111.36750793457031,
+        "inactive_gib": 107.8481674194336,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:23.779100+00:00",
+      "elapsed_seconds": 260.00008010398597,
+      "memory": {
+        "free_gib": 113.98191833496094,
+        "inactive_gib": 107.8074951171875,
+        "laundry_gib": 72.9133529663086
+      },
+      "counts": {
+        "lean_pass": 60705,
+        "lean4lean_pass": 60658,
+        "build_pass": 66525,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:36:22.145563+00:00",
+      "source_state": "running",
+      "running_count": 10,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:36:16.113870+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:24.779105+00:00",
+      "elapsed_seconds": 261.0000750478357,
+      "memory": {
+        "free_gib": 114.03762817382812,
+        "inactive_gib": 106.79358291625977,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:25.779109+00:00",
+      "elapsed_seconds": 262.0000893929973,
+      "memory": {
+        "free_gib": 108.77339553833008,
+        "inactive_gib": 106.75552368164062,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:26.779090+00:00",
+      "elapsed_seconds": 263.0000430960208,
+      "memory": {
+        "free_gib": 100.59841918945312,
+        "inactive_gib": 106.84310913085938,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:27.779086+00:00",
+      "elapsed_seconds": 264.00004332046956,
+      "memory": {
+        "free_gib": 95.19204330444336,
+        "inactive_gib": 109.84557723999023,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:28.779100+00:00",
+      "elapsed_seconds": 265.00007212534547,
+      "memory": {
+        "free_gib": 99.68675994873047,
+        "inactive_gib": 109.95385360717773,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:29.779121+00:00",
+      "elapsed_seconds": 266.0000953814015,
+      "memory": {
+        "free_gib": 99.9636116027832,
+        "inactive_gib": 107.99862289428711,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:30.779105+00:00",
+      "elapsed_seconds": 267.00007481407374,
+      "memory": {
+        "free_gib": 97.95812606811523,
+        "inactive_gib": 106.94216918945312,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:31.779109+00:00",
+      "elapsed_seconds": 268.00007809046656,
+      "memory": {
+        "free_gib": 93.58568954467773,
+        "inactive_gib": 107.20766830444336,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:32.779102+00:00",
+      "elapsed_seconds": 269.00006715394557,
+      "memory": {
+        "free_gib": 107.5383529663086,
+        "inactive_gib": 107.23321533203125,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:33.779080+00:00",
+      "elapsed_seconds": 270.0000286465511,
+      "memory": {
+        "free_gib": 113.08384704589844,
+        "inactive_gib": 108.76789474487305,
+        "laundry_gib": 72.9133529663086
+      },
+      "counts": {
+        "lean_pass": 60714,
+        "lean4lean_pass": 60667,
+        "build_pass": 66531,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:36:32.415195+00:00",
+      "source_state": "running",
+      "running_count": 17,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:36:26.159371+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:34.779101+00:00",
+      "elapsed_seconds": 271.00005689263344,
+      "memory": {
+        "free_gib": 116.11011505126953,
+        "inactive_gib": 106.77653884887695,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:35.779105+00:00",
+      "elapsed_seconds": 272.0000741770491,
+      "memory": {
+        "free_gib": 112.0250244140625,
+        "inactive_gib": 106.7482681274414,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:36.779113+00:00",
+      "elapsed_seconds": 273.00007520150393,
+      "memory": {
+        "free_gib": 103.140869140625,
+        "inactive_gib": 106.76422500610352,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:37.779090+00:00",
+      "elapsed_seconds": 274.000044724904,
+      "memory": {
+        "free_gib": 99.76860427856445,
+        "inactive_gib": 108.17562103271484,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:38.779095+00:00",
+      "elapsed_seconds": 275.0000626500696,
+      "memory": {
+        "free_gib": 102.04475784301758,
+        "inactive_gib": 110.0481948852539,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:39.779097+00:00",
+      "elapsed_seconds": 276.00006164517254,
+      "memory": {
+        "free_gib": 104.36445999145508,
+        "inactive_gib": 106.88832473754883,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:40.779113+00:00",
+      "elapsed_seconds": 277.000074130483,
+      "memory": {
+        "free_gib": 96.29035186767578,
+        "inactive_gib": 106.97174835205078,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:41.779101+00:00",
+      "elapsed_seconds": 278.0000684550032,
+      "memory": {
+        "free_gib": 91.51032257080078,
+        "inactive_gib": 107.55940628051758,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:42.779101+00:00",
+      "elapsed_seconds": 279.00006587896496,
+      "memory": {
+        "free_gib": 98.54182434082031,
+        "inactive_gib": 107.42218780517578,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:43.779094+00:00",
+      "elapsed_seconds": 280.00004941318184,
+      "memory": {
+        "free_gib": 106.78614044189453,
+        "inactive_gib": 109.74127197265625,
+        "laundry_gib": 72.9133529663086
+      },
+      "counts": {
+        "lean_pass": 60726,
+        "lean4lean_pass": 60680,
+        "build_pass": 66537,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:36:42.676633+00:00",
+      "source_state": "running",
+      "running_count": 17,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:36:36.201338+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:44.779098+00:00",
+      "elapsed_seconds": 281.00006627850235,
+      "memory": {
+        "free_gib": 116.5507698059082,
+        "inactive_gib": 107.39430236816406,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:45.779101+00:00",
+      "elapsed_seconds": 282.0000704135746,
+      "memory": {
+        "free_gib": 118.84322357177734,
+        "inactive_gib": 106.69977569580078,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:46.779112+00:00",
+      "elapsed_seconds": 283.00008485931903,
+      "memory": {
+        "free_gib": 113.0043830871582,
+        "inactive_gib": 106.6609115600586,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:47.779099+00:00",
+      "elapsed_seconds": 284.00006357301027,
+      "memory": {
+        "free_gib": 103.6229133605957,
+        "inactive_gib": 106.70648574829102,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:48.779109+00:00",
+      "elapsed_seconds": 285.00008335802704,
+      "memory": {
+        "free_gib": 96.4861946105957,
+        "inactive_gib": 109.71414184570312,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:49.779105+00:00",
+      "elapsed_seconds": 286.00008385349065,
+      "memory": {
+        "free_gib": 101.28108596801758,
+        "inactive_gib": 110.72818756103516,
+        "laundry_gib": 72.9133529663086
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:50.779115+00:00",
+      "elapsed_seconds": 287.0000837286934,
+      "memory": {
+        "free_gib": 100.88439559936523,
+        "inactive_gib": 106.93354415893555,
+        "laundry_gib": 72.92035675048828
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:51.779098+00:00",
+      "elapsed_seconds": 288.0000582812354,
+      "memory": {
+        "free_gib": 92.95243453979492,
+        "inactive_gib": 106.99309921264648,
+        "laundry_gib": 72.92035675048828
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:52.779110+00:00",
+      "elapsed_seconds": 289.00006932765245,
+      "memory": {
+        "free_gib": 91.81510543823242,
+        "inactive_gib": 107.16600799560547,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:53.779108+00:00",
+      "elapsed_seconds": 290.0000829426572,
+      "memory": {
+        "free_gib": 107.65715408325195,
+        "inactive_gib": 110.1065673828125,
+        "laundry_gib": 72.92060852050781
+      },
+      "counts": {
+        "lean_pass": 60738,
+        "lean4lean_pass": 60690,
+        "build_pass": 66545,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:36:52.944593+00:00",
+      "source_state": "running",
+      "running_count": 19,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:36:46.243601+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:54.779102+00:00",
+      "elapsed_seconds": 291.0000668168068,
+      "memory": {
+        "free_gib": 119.22763442993164,
+        "inactive_gib": 106.73303604125977,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:55.779097+00:00",
+      "elapsed_seconds": 292.0000612316653,
+      "memory": {
+        "free_gib": 114.58744812011719,
+        "inactive_gib": 107.73846054077148,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:56.779113+00:00",
+      "elapsed_seconds": 293.0000950284302,
+      "memory": {
+        "free_gib": 108.04551315307617,
+        "inactive_gib": 106.70663452148438,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:57.779111+00:00",
+      "elapsed_seconds": 294.0000894125551,
+      "memory": {
+        "free_gib": 99.96287155151367,
+        "inactive_gib": 107.12545776367188,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:58.779104+00:00",
+      "elapsed_seconds": 295.00007296632975,
+      "memory": {
+        "free_gib": 95.45376205444336,
+        "inactive_gib": 109.6439323425293,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:36:59.779103+00:00",
+      "elapsed_seconds": 296.00007600151,
+      "memory": {
+        "free_gib": 99.83523178100586,
+        "inactive_gib": 108.266357421875,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:37:00.779103+00:00",
+      "elapsed_seconds": 297.00007244665176,
+      "memory": {
+        "free_gib": 98.46171951293945,
+        "inactive_gib": 106.97673416137695,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:37:01.779105+00:00",
+      "elapsed_seconds": 298.000075051561,
+      "memory": {
+        "free_gib": 91.88127517700195,
+        "inactive_gib": 107.00004196166992,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:37:02.779100+00:00",
+      "elapsed_seconds": 299.0000685658306,
+      "memory": {
+        "free_gib": 91.61479949951172,
+        "inactive_gib": 108.80881118774414,
+        "laundry_gib": 72.92060852050781
+      }
+    },
+    {
+      "time": "2026-11-22T02:37:03.779093+00:00",
+      "elapsed_seconds": 300.00004948023707,
+      "memory": {
+        "free_gib": 110.68739700317383,
+        "inactive_gib": 109.39183807373047,
+        "laundry_gib": 72.92060852050781
+      },
+      "counts": {
+        "lean_pass": 60750,
+        "lean4lean_pass": 60703,
+        "build_pass": 66553,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T02:37:03.220349+00:00",
+      "source_state": "running",
+      "running_count": 17,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_mode": "full",
+      "guard_updated": "2026-11-22T02:36:56.287791+00:00",
+      "guard_control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 87267268    176:42.13 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.9   675780     18:00.29 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1159:18.05 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    23860      0:01.03 python3.12\n75980 Sat Nov 21 20:28:44 2026 Ss    0.0    23176      0:01.22 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    }
+  ],
+  "source_events_end_offset": 151801969,
+  "source_events_sha256": "3a5afd67c9f14b4af970120e05802e7ca4a603db4a5080b38e043312bad6a63b",
+  "state": "observation_complete"
+}

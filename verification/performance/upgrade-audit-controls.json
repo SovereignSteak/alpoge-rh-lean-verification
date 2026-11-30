@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-11-21T16:51:50.340776+00:00",
+  "passed": true,
+  "audit_script_sha256": "6c65d89b322a2c77af00eacd2c8a534d2297507fbe122a884a620449625ec8c7",
+  "scope": "Isolated receipt fixtures test upgrade bookkeeping only; they are not proof-checking results.",
+  "controls": [
+    {
+      "control": "consistent-history",
+      "errors": [],
+      "missing_receipts": 0
+    },
+    {
+      "control": "modified-prefix",
+      "errors": [
+        "receipts before runner upgrade changed",
+        "source receipt mismatch: Valid"
+      ],
+      "missing_receipts": 0
+    },
+    {
+      "control": "missing-runner-version",
+      "errors": [
+        "new receipt lacks its runner version"
+      ],
+      "missing_receipts": 0
+    },
+    {
+      "control": "changed-proof-input",
+      "errors": [
+        "runner upgrade changed proof input identity",
+        "latest runner upgrade does not match current identity"
+      ],
+      "missing_receipts": 0
+    }
+  ]
+}

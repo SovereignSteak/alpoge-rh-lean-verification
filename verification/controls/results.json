@@ -1,0 +1,38 @@
+[
+  {
+    "stage": "compile",
+    "module": "Valid",
+    "rc": 0,
+    "output": ""
+  },
+  {
+    "stage": "lean",
+    "module": "Valid",
+    "rc": 0,
+    "output": "{\"accepted\":true,\"declarations\":1,\"engine\":\"lean\",\"module\":\"Valid\"}\n"
+  },
+  {
+    "stage": "lean4lean",
+    "module": "Valid",
+    "rc": 0,
+    "output": "{\"accepted\":true,\"declarations\":1,\"engine\":\"lean4lean\",\"module\":\"Valid\"}\n"
+  },
+  {
+    "stage": "compile",
+    "module": "Invalid",
+    "rc": 0,
+    "output": ""
+  },
+  {
+    "stage": "lean",
+    "module": "Invalid",
+    "rc": 1,
+    "output": "uncaught exception: while replaying declaration 'controlInvalid':\n(kernel) declaration type mismatch, 'controlInvalid' has type\n  True\nbut it is expected to have type\n  False\n"
+  },
+  {
+    "stage": "lean4lean",
+    "module": "Invalid",
+    "rc": -6,
+    "output": "PANIC at _private.Lean.Environment.0.Lean.EnvExtension.getStateImpl Lean.Environment:1375:4: invalid environment extension has been accessed\n"
+  }
+]

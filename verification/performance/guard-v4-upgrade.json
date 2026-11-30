@@ -1,0 +1,241 @@
+{
+  "started": "2026-11-22T20:37:28.756797+00:00",
+  "state": "retained_after_observation",
+  "reason": "Recent source work repeatedly left one worker active below the 104 GiB recovery threshold. Test an optional cap of two workers at 100 GiB with one start per scheduler iteration; retain all existing thresholds, reserve, full and normal recovery limits.",
+  "old_guard_identity": {
+    "started": "2026-11-22T02:28:44.193738+00:00",
+    "pid": 75980,
+    "process_identity": "Sat Nov 21 20:28:44 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "2c729528b99b0adc20e11851f2e6b4063269567f42a288f4a0ebbdabc1805e52",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "old_guard_command": "/usr/local/bin/python3.12 -u alpoge-rh-lean-verification/tools/guard_source_memory_v3.py --run-dir runs/parallel/full --policy runs/parallel/memory-guard-policy.json --output-dir alpoge-rh-lean-verification/verification/performance/free-page-guard-v3",
+  "old_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104
+  },
+  "held_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": true,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104
+  },
+  "memory_before": {
+    "free_gib": 104.71479415893555,
+    "inactive_gib": 131.55195236206055,
+    "laundry_gib": 74.02739715576172
+  },
+  "source_status_before": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T20:37:19.055870+00:00",
+    "elapsed_seconds": 96784.00228296034,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 95946,
+      "lean4lean_pass": 95899,
+      "build_pass": 84768,
+      "lean4lean_fail": 47,
+      "lean4lean-high_pass": 5
+    },
+    "ready_builds": 1608,
+    "pending_checks": 14,
+    "available_gib": 235.4,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": [
+      {
+        "pid": 41345,
+        "stage": "build",
+        "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LintegralEqOfNorms",
+        "seconds": 32.3
+      }
+    ]
+  },
+  "protected_process_identities": {
+    "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+    "20061": "Sat Nov 21 00:52:08 2026 leanchecker",
+    "12259": "Sat Nov 21 17:39:59 2026 leanchecker-paranoi",
+    "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+    "9304": "Fri Nov 20 17:25:15 2026 xmrig"
+  },
+  "new_guard_source": "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v4.py",
+  "new_guard_sha256": "f53c89686417df11125bd7965a37515b8d1e29260f871ef499bebfb4d7ddaa5b",
+  "controls_sha256": "942b90708326cba558bfecc0990612d57e89edb8917081532429e9a6056b4158",
+  "baseline_sha256": "c50b00c52662e6ad9eed1ab704c86d2f33a7dd5defb225e88984a248728b023f",
+  "baseline_summary": {
+    "started": "2026-11-22T20:26:21.420319+00:00",
+    "finished": "2026-11-22T20:31:26.803884+00:00",
+    "elapsed_seconds": 305.383,
+    "samples": 7,
+    "count_deltas": {
+      "lean_pass": 31,
+      "lean4lean_pass": 31,
+      "build_pass": 32,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 103.79738998413086,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "next_action": "Continue original live verification jobs. Full source coverage, headline/axiom audits, native and paranoid verdicts with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+  },
+  "scope": "Scheduling only; preserve all proof checker/compiler processes, the frozen source scheduler, and older memory helpers. No proof verdict or causal performance claim.",
+  "old_guard_held_status": {
+    "state": "guarding",
+    "updated": "2026-11-22T20:37:41.695906+00:00",
+    "pid": 75980,
+    "mode": "manual_hold",
+    "held": true,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "memory": {
+      "free_gib": 105.69984436035156,
+      "inactive_gib": 131.55126190185547,
+      "laundry_gib": 74.02739715576172
+    },
+    "policy": {
+      "jobs": 20,
+      "check_jobs": 12,
+      "launch_batch": 4,
+      "memory_reserve_gib": 200,
+      "stop_free_gib": 96,
+      "resume_free_gib": 112,
+      "hold": true,
+      "recovery_jobs": 8,
+      "recovery_free_gib": 104
+    }
+  },
+  "signal_requested_at": "2026-11-22T20:37:43.812492+00:00",
+  "termination": {
+    "state": "superseded",
+    "time": "2026-11-22T20:37:43.814899+00:00",
+    "signal": "SIGTERM",
+    "reason": "Intentional scheduling-guard handover with source launches held. No compiler or proof verifier was signaled.",
+    "replacement_source": "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v4.py",
+    "replacement_output": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/performance/free-page-guard-v4",
+    "source_control_after": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    }
+  },
+  "old_guard_session_exit_code": 143,
+  "new_guard_held_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": true,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104,
+    "small_recovery_jobs": 0,
+    "small_recovery_free_gib": 100
+  },
+  "new_guard_identity": {
+    "started": "2026-11-22T20:37:56.752957+00:00",
+    "pid": 41512,
+    "process_identity": "Sun Nov 22 14:37:56 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "f53c89686417df11125bd7965a37515b8d1e29260f871ef499bebfb4d7ddaa5b",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "new_guard_session_id": 28797,
+  "new_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 100
+  },
+  "memory_before_release": {
+    "free_gib": 105.69635391235352,
+    "inactive_gib": 134.4285888671875,
+    "laundry_gib": 74.02739715576172
+  },
+  "source_status_before_release": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T20:38:29.946817+00:00",
+    "elapsed_seconds": 96854.89547671936,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 95954,
+      "lean4lean_pass": 95907,
+      "build_pass": 84769,
+      "lean4lean_fail": 47,
+      "lean4lean-high_pass": 5
+    },
+    "ready_builds": 1610,
+    "pending_checks": 0,
+    "available_gib": 240.0,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": []
+  },
+  "source_events_offset_before_release": 220844216,
+  "applied_at": "2026-11-22T20:38:38.841451+00:00",
+  "decision_at": "2026-11-22T20:45:44.026476+00:00",
+  "decision": "Retain the optional two-worker tier at 100\u2013104 GiB free during recovery, with one start per scheduler iteration. Actual source snapshots and starts exercised the tier; source build and both replay counts advanced without new failures. The 96 GiB stop threshold, existing eight/full twenty worker tiers, and 200 GiB reserve remain unchanged. Disable small_recovery_jobs to recover V3 admission. No causal speedup, future memory safety, or proof completion is claimed.",
+  "observation_summary_sha256": "6a2b43968c158cff0046b0d9391108fcc44dc8d5488c431d4b5a52ce49bc0a0a",
+  "sampled_window_count_deltas": {
+    "lean_pass": 51,
+    "lean4lean_pass": 51,
+    "build_pass": 51,
+    "lean4lean_fail": 0,
+    "lean4lean-high_pass": 0
+  },
+  "observation_session_exit_code": 0
+}

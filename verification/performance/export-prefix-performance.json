@@ -1,0 +1,35 @@
+[
+  {
+    "mode": "default",
+    "command": [
+      "/tmp/grh-verify/con-leche-5dc36dc1/.lake/build/bin/con-leche",
+      "--verified",
+      "--jobs=64",
+      "/tmp/grh-verify/aslr-probe/solution-prefix.ndjson"
+    ],
+    "rc": 0,
+    "seconds": 11.415891445241868,
+    "input_sha256": "5dae2e0ab440bf23c79aab62b4d208ffb0bf27c2bce5a516466368f481b31a4d",
+    "bytes": 268435450,
+    "scope": "performance probe of an incomplete prefix; not a full-proof check"
+  },
+  {
+    "mode": "aslr-disabled",
+    "command": [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-verify/con-leche-5dc36dc1/.lake/build/bin/con-leche",
+      "--verified",
+      "--jobs=64",
+      "/tmp/grh-verify/aslr-probe/solution-prefix.ndjson"
+    ],
+    "rc": 0,
+    "seconds": 19.570319117978215,
+    "input_sha256": "5dae2e0ab440bf23c79aab62b4d208ffb0bf27c2bce5a516466368f481b31a4d",
+    "bytes": 268435450,
+    "scope": "performance probe of an incomplete prefix; not a full-proof check"
+  }
+]

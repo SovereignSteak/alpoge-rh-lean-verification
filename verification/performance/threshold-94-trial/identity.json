@@ -1,0 +1,132 @@
+{
+  "started": "2026-11-22T22:43:31.246716+00:00",
+  "scope": "Scheduling only; no proof engine, compiler, scheduler, or guard code is changed.",
+  "script_sha256": "5df12cf4ccf63ab6fa771546594addc22ce41f213f433ea6455f20a3d4909a63",
+  "controls_sha256": "ede6213c9a7ced09664ac02ad1ad0ddbd009e1e63b53acc7821d860553472d57",
+  "guard_identity": {
+    "started": "2026-11-22T20:37:56.752957+00:00",
+    "pid": 41512,
+    "process_identity": "Sun Nov 22 14:37:56 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "f53c89686417df11125bd7965a37515b8d1e29260f871ef499bebfb4d7ddaa5b",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "protected_process_identities": {
+    "17368": "Sat Nov 21 11:42:50 2026 python3.12",
+    "20061": "Sat Nov 21 00:52:08 2026 leanchecker",
+    "12259": "Sat Nov 21 17:39:59 2026 leanchecker-paranoi",
+    "20601": "Sat Nov 21 17:57:24 2026 python3.12",
+    "9304": "Fri Nov 20 17:25:15 2026 xmrig",
+    "41512": "Sun Nov 22 14:37:56 2026 python3.12"
+  },
+  "previous_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 100
+  },
+  "trial_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 94,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 102,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 98
+  },
+  "baseline_sha256": "912ab1d7ec84731b745dc6bc008ac31d6b170f093b59a51197972b11d38455fd",
+  "source_status": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T22:43:22.521112+00:00",
+    "elapsed_seconds": 104347.46699278895,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 96651,
+      "lean4lean_pass": 96603,
+      "build_pass": 85466,
+      "lean4lean_fail": 47,
+      "lean4lean-high_pass": 5
+    },
+    "ready_builds": 2543,
+    "pending_checks": 0,
+    "available_gib": 248.4,
+    "control": {
+      "jobs": 2,
+      "check_jobs": 2,
+      "memory_reserve_gib": 200,
+      "launch_batch": 1
+    },
+    "running": [
+      {
+        "pid": 57080,
+        "stage": "build",
+        "module": "Development.AbelianVarietyTheory.PublishedTheorems.Divisors\u2082.ToroidalCompactification",
+        "seconds": 13.1
+      },
+      {
+        "pid": 57094,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.PublishedTheorems.Divisors\u2082.AbelianLifting",
+        "seconds": 3.0
+      }
+    ]
+  },
+  "guard_status": {
+    "state": "guarding",
+    "updated": "2026-11-22T22:43:24.220014+00:00",
+    "pid": 41512,
+    "mode": "small_recovery",
+    "held": true,
+    "control": {
+      "jobs": 2,
+      "check_jobs": 2,
+      "memory_reserve_gib": 200,
+      "launch_batch": 1
+    },
+    "memory": {
+      "free_gib": 101.54554748535156,
+      "inactive_gib": 146.7133445739746,
+      "laundry_gib": 74.02555465698242
+    },
+    "policy": {
+      "jobs": 20,
+      "check_jobs": 12,
+      "launch_batch": 4,
+      "memory_reserve_gib": 200,
+      "stop_free_gib": 96,
+      "resume_free_gib": 112,
+      "hold": false,
+      "recovery_jobs": 8,
+      "recovery_free_gib": 104,
+      "small_recovery_jobs": 2,
+      "small_recovery_free_gib": 100
+    }
+  },
+  "memory": {
+    "free_gib": 100.7192611694336,
+    "inactive_gib": 146.74967193603516,
+    "laundry_gib": 74.02555465698242
+  },
+  "source_events_offset": 222551016
+}

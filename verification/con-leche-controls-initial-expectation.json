@@ -1,0 +1,56 @@
+[
+  {
+    "name": "valid",
+    "command": [
+      "/tmp/grh-verify/con-leche-5dc36dc1/.lake/build/bin/con-leche",
+      "--verified",
+      "--jobs=4",
+      "--compare",
+      "/tmp/grh-verify/comparator-smoke/Challenge.export",
+      "/tmp/grh-verify/comparator-smoke/Solution.export"
+    ],
+    "rc": 0,
+    "expected_rc": 0,
+    "seconds": 0.814450316131115,
+    "log": "con-leche-control-valid.log",
+    "challenge_sha256": "8a6564150bfcfa95ce702583ffd8be1c82767532aafd1ee71c75afe93cf1f8df",
+    "solution_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+    "checker_sha256": "38e0808126b6364fc42ad7706798b04d28b2dda62e2d9582e64fd18c35e9ddfc"
+  },
+  {
+    "name": "wrong-statement",
+    "command": [
+      "/tmp/grh-verify/con-leche-5dc36dc1/.lake/build/bin/con-leche",
+      "--verified",
+      "--jobs=4",
+      "--compare",
+      "/tmp/grh-verify/comparator-smoke/Challenge.export",
+      "/tmp/grh-verify/comparator-smoke/Wrong.export"
+    ],
+    "rc": 1,
+    "expected_rc": 1,
+    "seconds": 0.6109314514324069,
+    "log": "con-leche-control-wrong-statement.log",
+    "challenge_sha256": "8a6564150bfcfa95ce702583ffd8be1c82767532aafd1ee71c75afe93cf1f8df",
+    "solution_sha256": "e6aeeaedd85ae7ca2003d8d19af9e91a90f602924488f463bcb485baa6aa1256",
+    "checker_sha256": "38e0808126b6364fc42ad7706798b04d28b2dda62e2d9582e64fd18c35e9ddfc"
+  },
+  {
+    "name": "sorry",
+    "command": [
+      "/tmp/grh-verify/con-leche-5dc36dc1/.lake/build/bin/con-leche",
+      "--verified",
+      "--jobs=4",
+      "--compare",
+      "/tmp/grh-verify/comparator-smoke/Challenge.export",
+      "/tmp/grh-verify/comparator-smoke/SorrySolution.export"
+    ],
+    "rc": 2,
+    "expected_rc": 1,
+    "seconds": 0.4476412907242775,
+    "log": "con-leche-control-sorry.log",
+    "challenge_sha256": "8a6564150bfcfa95ce702583ffd8be1c82767532aafd1ee71c75afe93cf1f8df",
+    "solution_sha256": "a37205d86b5cd0eb8db6db765a3170c8a4701625790402b79be1bfa859ddff4c",
+    "checker_sha256": "38e0808126b6364fc42ad7706798b04d28b2dda62e2d9582e64fd18c35e9ddfc"
+  }
+]

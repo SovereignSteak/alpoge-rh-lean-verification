@@ -1,0 +1,81 @@
+{
+  "checked_at": "2026-11-22T00:03:35.171585+00:00",
+  "passed": true,
+  "driver_sha256": "1dc541555ff2dfb08a0612f2f93d8baa68998a2b7ffbfa276b5101350f5a182d",
+  "previous_driver_sha256": "346f087ff03f3588b135336ed5bf00527a13aedef1883f8cf0411adebfed8309",
+  "guard_helper_sha256": "911378e3f32e5179969c1cd985d8d8ba7b1d543f17fb84ee0899ac18e2d5db2c",
+  "control_script_sha256": "0dc23ab7195fb648b6e39a539bd20e9d808bee01db032c1372f8577ee315c2f9",
+  "memory_cases": [
+    {
+      "case": "ample_free_memory",
+      "accepted": true
+    },
+    {
+      "case": "threshold_boundary",
+      "accepted": true
+    },
+    {
+      "case": "inactive_pages_cannot_replace_free_pages",
+      "rejected": true,
+      "reason": "insufficient available or immediately free memory; do not start the exporter yet"
+    },
+    {
+      "case": "independent_available_requirement",
+      "rejected": true,
+      "reason": "insufficient available or immediately free memory; do not start the exporter yet"
+    },
+    {
+      "case": "negative_measurement",
+      "rejected": true,
+      "reason": "invalid memory measurement or threshold"
+    },
+    {
+      "case": "nan_measurement",
+      "rejected": true,
+      "reason": "invalid memory measurement or threshold"
+    },
+    {
+      "case": "infinite_threshold",
+      "rejected": true,
+      "reason": "invalid memory measurement or threshold"
+    },
+    {
+      "case": "zero_threshold",
+      "rejected": true,
+      "reason": "memory thresholds must be positive"
+    }
+  ],
+  "actual_memory_observation": {
+    "available_gib": 242.48067474365234,
+    "free_gib": 134.02932739257812
+  },
+  "comparison_controls": {
+    "identical": {
+      "raw_byte_identical": true,
+      "declaration_payload_byte_identical": true,
+      "metadata_equal_except_git_stamp": true,
+      "local_git_stamp": "",
+      "published_git_stamp": "",
+      "only_metadata_line_differs": false
+    },
+    "metadata_only": {
+      "raw_byte_identical": false,
+      "declaration_payload_byte_identical": true,
+      "metadata_equal_except_git_stamp": true,
+      "local_git_stamp": "",
+      "published_git_stamp": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "only_metadata_line_differs": true
+    },
+    "changed_definition": {
+      "raw_byte_identical": false,
+      "declaration_payload_byte_identical": false,
+      "metadata_equal_except_git_stamp": true,
+      "local_git_stamp": "",
+      "published_git_stamp": "",
+      "only_metadata_line_differs": false
+    }
+  },
+  "actual_incomplete_run_rejected": true,
+  "full_export_started": false,
+  "scope": "Resource and readiness controls only; no full-source export or proof verdict."
+}

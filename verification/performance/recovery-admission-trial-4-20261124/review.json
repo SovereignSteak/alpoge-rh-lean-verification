@@ -1,0 +1,94 @@
+{
+  "reviewed_at": "2026-11-24T05:10:13.027460+00:00",
+  "kind": "four_worker_recovery_admission_review",
+  "trigger": {
+    "monitor": "monitor-20261124T0235.json",
+    "minimum_sampled_free_gib": 80.30317306518555,
+    "independent_pass_delta": 138,
+    "new_failure_delta": 0,
+    "review_floor_gib": 80
+  },
+  "policy": {
+    "active_file": "memory-guard-policy.json",
+    "active_sha256": "dd95d2a31fc91b6a606dc64b9df563e72a81305416b0c4dbcaff4155d5c04954",
+    "previous_six_worker_file": "memory-guard-policy-pretrial4-20261124T0254.json",
+    "previous_sha256": "01f7645646d645262a122212097b08fab55ebc40cac1dcf8c8b3922d98b5e70f",
+    "changes": {
+      "recovery_jobs": "6 to 4",
+      "launch_batch": "2 to 1"
+    },
+    "other_limits_and_thresholds_unchanged": true
+  },
+  "trial_windows": [
+    {
+      "file": "monitor-20261124T0254-trial4.json",
+      "sha256": "caee9e42e68882cfe192e89b5b233631ccdbcf82de196fd868b19bddd6a83969",
+      "seconds": 1028.941,
+      "independent_pass_delta": 130,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 88.80198669433594
+    },
+    {
+      "file": "monitor-20261124T0312-trial4-followup.json",
+      "sha256": "83f60226d1830c558d7dc21d7244816d70192150f886f95da28a06eed07eb523",
+      "seconds": 1027.055,
+      "independent_pass_delta": 185,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 98.79495239257812
+    },
+    {
+      "file": "monitor-20261124T0340.json",
+      "sha256": "25c9823d6abac21b4df7922572a28332fe80b5bc7ca6c5d3002e2c0f22e990ca",
+      "seconds": 307.75,
+      "independent_pass_delta": 51,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 97.36485290527344
+    },
+    {
+      "file": "monitor-20261124T0345.json",
+      "sha256": "1d54671a685e6a927049841336ae17077acc5671dc74d8087df824918d9f6094",
+      "seconds": 1027.412,
+      "independent_pass_delta": 139,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 95.57373046875
+    },
+    {
+      "file": "monitor-20261124T0410.json",
+      "sha256": "74f22a286a89d2ed292adfc34550bf1b12edf22ef4825864569a49bcbf1c1c0a",
+      "seconds": 1027.428,
+      "independent_pass_delta": 94,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 85.8779296875
+    },
+    {
+      "file": "monitor-20261124T0435.json",
+      "sha256": "ce38a106111df5a7118e047a1647f832cffd52ccda84c2b4691ed0b06711c512",
+      "seconds": 1028.132,
+      "independent_pass_delta": 97,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 86.08717727661133
+    },
+    {
+      "file": "monitor-20261124T0453.json",
+      "sha256": "effdd55151528a172cd0d71e9d3c0cc99b53dcdc2bb9ed9d333f9d5bd47488e6",
+      "seconds": 1027.521,
+      "independent_pass_delta": 105,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 87.0738410949707
+    }
+  ],
+  "aggregate": {
+    "independent_pass_delta": 801,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 85.8779296875,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "decision": "Retain four-worker/one-at-a-time recovery admission during the current memory-heavy source section. Re-evaluate if full-export checker state or memory headroom changes. Previous six-worker and original eight-worker policies are preserved for exact restoration.",
+  "limitations": [
+    "Different module mixes and sampled observations do not prove a causal throughput or memory improvement.",
+    "The guard controls new launches, not the memory growth of existing workers.",
+    "No full-source or full-export acceptance is implied."
+  ],
+  "process_actions": "No proof process was signaled and no proof source or verifier input was changed."
+}

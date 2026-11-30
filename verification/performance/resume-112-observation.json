@@ -1,0 +1,2001 @@
+{
+  "scope": "Three-minute observation after changing only restart hysteresis from 120 to 112 GiB. No proof acceptance or OOM guarantee.",
+  "policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false
+  },
+  "guard_identity": {
+    "started": "2026-11-22T00:47:41.610432+00:00",
+    "pid": 39566,
+    "process_identity": "Sat Nov 21 18:47:41 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 2
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "samples": [
+    {
+      "time": "2026-11-22T01:51:09.796640+00:00",
+      "elapsed_seconds": 6.047263741493225e-05,
+      "memory": {
+        "free_gib": 101.9381103515625,
+        "inactive_gib": 104.01605224609375,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58123,
+        "lean4lean_pass": 58076,
+        "build_pass": 65017,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:50:59.576341+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:51:07.580750+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86903080    130:52.04 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1113:27.96 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.08 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:51:10.796678+00:00",
+      "elapsed_seconds": 1.0000800741836429,
+      "memory": {
+        "free_gib": 100.9550552368164,
+        "inactive_gib": 104.22161102294922,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:11.796676+00:00",
+      "elapsed_seconds": 2.000076084397733,
+      "memory": {
+        "free_gib": 100.05737686157227,
+        "inactive_gib": 105.14130401611328,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:12.796677+00:00",
+      "elapsed_seconds": 3.0000663325190544,
+      "memory": {
+        "free_gib": 102.74191665649414,
+        "inactive_gib": 104.63082885742188,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:13.796672+00:00",
+      "elapsed_seconds": 4.000071004033089,
+      "memory": {
+        "free_gib": 105.31494140625,
+        "inactive_gib": 103.51072311401367,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:14.796681+00:00",
+      "elapsed_seconds": 5.0000864043831825,
+      "memory": {
+        "free_gib": 102.32848739624023,
+        "inactive_gib": 105.0061264038086,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:15.796679+00:00",
+      "elapsed_seconds": 6.000084673985839,
+      "memory": {
+        "free_gib": 101.49311828613281,
+        "inactive_gib": 103.55115509033203,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:16.796672+00:00",
+      "elapsed_seconds": 7.000070683658123,
+      "memory": {
+        "free_gib": 101.24665069580078,
+        "inactive_gib": 104.29834747314453,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:17.796672+00:00",
+      "elapsed_seconds": 8.000070033594966,
+      "memory": {
+        "free_gib": 101.35680770874023,
+        "inactive_gib": 105.37883758544922,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:18.796681+00:00",
+      "elapsed_seconds": 9.000077353790402,
+      "memory": {
+        "free_gib": 99.64208602905273,
+        "inactive_gib": 104.79488754272461,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:19.796671+00:00",
+      "elapsed_seconds": 10.000068614259362,
+      "memory": {
+        "free_gib": 104.08610916137695,
+        "inactive_gib": 103.53034210205078,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58137,
+        "lean4lean_pass": 58090,
+        "build_pass": 65023,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:51:09.870646+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:51:17.621449+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86900408    131:02.03 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1113:37.95 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.11 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:51:20.796674+00:00",
+      "elapsed_seconds": 11.000070244073868,
+      "memory": {
+        "free_gib": 104.04790115356445,
+        "inactive_gib": 105.46125030517578,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:21.796675+00:00",
+      "elapsed_seconds": 12.000077994540334,
+      "memory": {
+        "free_gib": 106.40250778198242,
+        "inactive_gib": 104.89307022094727,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:22.796672+00:00",
+      "elapsed_seconds": 13.000067664310336,
+      "memory": {
+        "free_gib": 104.33407592773438,
+        "inactive_gib": 103.9622802734375,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:23.796676+00:00",
+      "elapsed_seconds": 14.000076455064118,
+      "memory": {
+        "free_gib": 102.96743774414062,
+        "inactive_gib": 104.38541412353516,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:24.796674+00:00",
+      "elapsed_seconds": 15.0000631948933,
+      "memory": {
+        "free_gib": 100.833740234375,
+        "inactive_gib": 104.45455932617188,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:25.796681+00:00",
+      "elapsed_seconds": 16.000082085840404,
+      "memory": {
+        "free_gib": 100.87178802490234,
+        "inactive_gib": 105.08820724487305,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:26.796681+00:00",
+      "elapsed_seconds": 17.000088846310973,
+      "memory": {
+        "free_gib": 102.56058120727539,
+        "inactive_gib": 104.2905387878418,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:27.796678+00:00",
+      "elapsed_seconds": 18.00007985625416,
+      "memory": {
+        "free_gib": 102.68806457519531,
+        "inactive_gib": 104.97511291503906,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:28.796678+00:00",
+      "elapsed_seconds": 19.00007764622569,
+      "memory": {
+        "free_gib": 103.50768280029297,
+        "inactive_gib": 103.47943878173828,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:29.796669+00:00",
+      "elapsed_seconds": 20.00005874503404,
+      "memory": {
+        "free_gib": 98.52770233154297,
+        "inactive_gib": 104.44518661499023,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58151,
+        "lean4lean_pass": 58104,
+        "build_pass": 65029,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:51:20.165388+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:51:27.661288+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.0 86900156    131:12.01 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1113:47.93 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.13 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:51:30.796673+00:00",
+      "elapsed_seconds": 21.00006311573088,
+      "memory": {
+        "free_gib": 104.84901809692383,
+        "inactive_gib": 104.43690872192383,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:31.796673+00:00",
+      "elapsed_seconds": 22.000072127208114,
+      "memory": {
+        "free_gib": 104.84987258911133,
+        "inactive_gib": 103.7941780090332,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:32.796675+00:00",
+      "elapsed_seconds": 23.000076848082244,
+      "memory": {
+        "free_gib": 104.57251358032227,
+        "inactive_gib": 103.47295761108398,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:33.796670+00:00",
+      "elapsed_seconds": 24.00006186682731,
+      "memory": {
+        "free_gib": 98.39453506469727,
+        "inactive_gib": 103.61294555664062,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:34.796670+00:00",
+      "elapsed_seconds": 25.000057626515627,
+      "memory": {
+        "free_gib": 98.85704040527344,
+        "inactive_gib": 104.66913986206055,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:35.796668+00:00",
+      "elapsed_seconds": 26.00005770660937,
+      "memory": {
+        "free_gib": 104.84662628173828,
+        "inactive_gib": 104.70244216918945,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:36.796678+00:00",
+      "elapsed_seconds": 27.00008578877896,
+      "memory": {
+        "free_gib": 106.20099639892578,
+        "inactive_gib": 105.14554977416992,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:37.796676+00:00",
+      "elapsed_seconds": 28.000075738877058,
+      "memory": {
+        "free_gib": 102.59670639038086,
+        "inactive_gib": 103.43225479125977,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:38.796678+00:00",
+      "elapsed_seconds": 29.000080849975348,
+      "memory": {
+        "free_gib": 98.80276107788086,
+        "inactive_gib": 105.8056755065918,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:39.796674+00:00",
+      "elapsed_seconds": 30.000077299773693,
+      "memory": {
+        "free_gib": 104.10210800170898,
+        "inactive_gib": 105.36157989501953,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58164,
+        "lean4lean_pass": 58116,
+        "build_pass": 65037,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:51:30.435861+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:51:37.702952+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86898940    131:22.00 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1113:57.92 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.15 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:51:40.796681+00:00",
+      "elapsed_seconds": 31.00008349120617,
+      "memory": {
+        "free_gib": 102.68680572509766,
+        "inactive_gib": 104.92236709594727,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:41.796679+00:00",
+      "elapsed_seconds": 32.000082582235336,
+      "memory": {
+        "free_gib": 101.51456451416016,
+        "inactive_gib": 103.52142715454102,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:42.796657+00:00",
+      "elapsed_seconds": 33.00004730001092,
+      "memory": {
+        "free_gib": 96.84732818603516,
+        "inactive_gib": 103.75577926635742,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:43.796673+00:00",
+      "elapsed_seconds": 34.00005866121501,
+      "memory": {
+        "free_gib": 98.8471450805664,
+        "inactive_gib": 105.83636093139648,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:44.796663+00:00",
+      "elapsed_seconds": 35.00005114171654,
+      "memory": {
+        "free_gib": 104.8545913696289,
+        "inactive_gib": 105.00355529785156,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:45.796681+00:00",
+      "elapsed_seconds": 36.00009354390204,
+      "memory": {
+        "free_gib": 107.2664680480957,
+        "inactive_gib": 103.52485656738281,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:46.796674+00:00",
+      "elapsed_seconds": 37.00007664505392,
+      "memory": {
+        "free_gib": 100.3100471496582,
+        "inactive_gib": 103.57118225097656,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:47.796674+00:00",
+      "elapsed_seconds": 38.00007462501526,
+      "memory": {
+        "free_gib": 97.12648391723633,
+        "inactive_gib": 104.84251403808594,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:48.796675+00:00",
+      "elapsed_seconds": 39.00007815472782,
+      "memory": {
+        "free_gib": 103.47375869750977,
+        "inactive_gib": 104.24051666259766,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:49.796670+00:00",
+      "elapsed_seconds": 40.0000605750829,
+      "memory": {
+        "free_gib": 103.42931747436523,
+        "inactive_gib": 106.5073127746582,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58179,
+        "lean4lean_pass": 58132,
+        "build_pass": 65044,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:51:40.750273+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:51:47.745756+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86898716    131:31.98 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1114:07.90 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.17 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:51:50.796672+00:00",
+      "elapsed_seconds": 41.0000696759671,
+      "memory": {
+        "free_gib": 102.09460067749023,
+        "inactive_gib": 103.62676620483398,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:51.796656+00:00",
+      "elapsed_seconds": 42.000042085535824,
+      "memory": {
+        "free_gib": 102.53119277954102,
+        "inactive_gib": 103.8375473022461,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:52.796672+00:00",
+      "elapsed_seconds": 43.0000748578459,
+      "memory": {
+        "free_gib": 105.35270309448242,
+        "inactive_gib": 104.29045867919922,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:53.796676+00:00",
+      "elapsed_seconds": 44.00007745902985,
+      "memory": {
+        "free_gib": 103.33757400512695,
+        "inactive_gib": 105.49655151367188,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:54.796666+00:00",
+      "elapsed_seconds": 45.00005553942174,
+      "memory": {
+        "free_gib": 109.0114860534668,
+        "inactive_gib": 103.449951171875,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:55.796678+00:00",
+      "elapsed_seconds": 46.00008003972471,
+      "memory": {
+        "free_gib": 101.7807731628418,
+        "inactive_gib": 103.60185241699219,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:56.796667+00:00",
+      "elapsed_seconds": 47.00005905982107,
+      "memory": {
+        "free_gib": 98.08209609985352,
+        "inactive_gib": 105.89562225341797,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:57.796674+00:00",
+      "elapsed_seconds": 48.0000757612288,
+      "memory": {
+        "free_gib": 103.47872924804688,
+        "inactive_gib": 103.80286026000977,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:58.796669+00:00",
+      "elapsed_seconds": 49.0000582318753,
+      "memory": {
+        "free_gib": 106.84498596191406,
+        "inactive_gib": 105.79480361938477,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:51:59.796656+00:00",
+      "elapsed_seconds": 50.00004511233419,
+      "memory": {
+        "free_gib": 105.49402236938477,
+        "inactive_gib": 103.52919006347656,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58193,
+        "lean4lean_pass": 58146,
+        "build_pass": 65050,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:51:51.042673+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:51:57.787613+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86903508    131:41.96 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1114:17.89 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.19 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:52:00.796685+00:00",
+      "elapsed_seconds": 51.00008743535727,
+      "memory": {
+        "free_gib": 101.21348190307617,
+        "inactive_gib": 103.93230819702148,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:01.796673+00:00",
+      "elapsed_seconds": 52.0000787358731,
+      "memory": {
+        "free_gib": 102.60253524780273,
+        "inactive_gib": 104.77776718139648,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:02.796679+00:00",
+      "elapsed_seconds": 53.00007955636829,
+      "memory": {
+        "free_gib": 102.13978958129883,
+        "inactive_gib": 105.40109634399414,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:03.796677+00:00",
+      "elapsed_seconds": 54.00007766671479,
+      "memory": {
+        "free_gib": 104.74792098999023,
+        "inactive_gib": 103.63284301757812,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:04.796682+00:00",
+      "elapsed_seconds": 55.000083598308265,
+      "memory": {
+        "free_gib": 100.18066024780273,
+        "inactive_gib": 103.68631744384766,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:05.796671+00:00",
+      "elapsed_seconds": 56.000059898011386,
+      "memory": {
+        "free_gib": 95.45275497436523,
+        "inactive_gib": 105.47250747680664,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:06.796686+00:00",
+      "elapsed_seconds": 57.00009238999337,
+      "memory": {
+        "free_gib": 105.85420227050781,
+        "inactive_gib": 104.36415100097656,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:07.796660+00:00",
+      "elapsed_seconds": 58.000045228749514,
+      "memory": {
+        "free_gib": 113.20787811279297,
+        "inactive_gib": 105.71144485473633,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:08.796683+00:00",
+      "elapsed_seconds": 59.00008708238602,
+      "memory": {
+        "free_gib": 117.05374145507812,
+        "inactive_gib": 103.53739929199219,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:09.796682+00:00",
+      "elapsed_seconds": 60.00008024275303,
+      "memory": {
+        "free_gib": 109.61538696289062,
+        "inactive_gib": 103.54425048828125,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58205,
+        "lean4lean_pass": 58158,
+        "build_pass": 65061,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:52:01.315455+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:52:07.832153+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86902028    131:51.95 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1114:27.87 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.21 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:52:10.796699+00:00",
+      "elapsed_seconds": 61.00009342469275,
+      "memory": {
+        "free_gib": 100.84658813476562,
+        "inactive_gib": 103.57199478149414,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:11.796673+00:00",
+      "elapsed_seconds": 62.00006738398224,
+      "memory": {
+        "free_gib": 96.14175415039062,
+        "inactive_gib": 104.15571594238281,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:12.796678+00:00",
+      "elapsed_seconds": 63.000082205981016,
+      "memory": {
+        "free_gib": 106.51528930664062,
+        "inactive_gib": 107.65978240966797,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:13.796693+00:00",
+      "elapsed_seconds": 64.0000936165452,
+      "memory": {
+        "free_gib": 112.49117660522461,
+        "inactive_gib": 103.75091934204102,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:14.796674+00:00",
+      "elapsed_seconds": 65.00007311813533,
+      "memory": {
+        "free_gib": 110.28060531616211,
+        "inactive_gib": 103.75336456298828,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:15.796673+00:00",
+      "elapsed_seconds": 66.0000716689974,
+      "memory": {
+        "free_gib": 103.60958480834961,
+        "inactive_gib": 103.75866317749023,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:16.796665+00:00",
+      "elapsed_seconds": 67.00005113799125,
+      "memory": {
+        "free_gib": 101.63301467895508,
+        "inactive_gib": 103.63485717773438,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:17.796673+00:00",
+      "elapsed_seconds": 68.00007049087435,
+      "memory": {
+        "free_gib": 98.82107925415039,
+        "inactive_gib": 105.48397064208984,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:18.796679+00:00",
+      "elapsed_seconds": 69.000083851628,
+      "memory": {
+        "free_gib": 106.84363555908203,
+        "inactive_gib": 106.81912612915039,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:19.796669+00:00",
+      "elapsed_seconds": 70.00005848240107,
+      "memory": {
+        "free_gib": 107.65128707885742,
+        "inactive_gib": 103.68795013427734,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58217,
+        "lean4lean_pass": 58170,
+        "build_pass": 65067,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:52:11.577553+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:52:17.872120+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.0 86914584    132:01.94 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1114:37.86 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.24 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:52:20.796677+00:00",
+      "elapsed_seconds": 71.00007435493171,
+      "memory": {
+        "free_gib": 99.15762329101562,
+        "inactive_gib": 103.77371597290039,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:21.796676+00:00",
+      "elapsed_seconds": 72.00007967557758,
+      "memory": {
+        "free_gib": 94.87918090820312,
+        "inactive_gib": 104.54113006591797,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:22.796669+00:00",
+      "elapsed_seconds": 73.00006582587957,
+      "memory": {
+        "free_gib": 106.29771041870117,
+        "inactive_gib": 107.32664108276367,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:23.796671+00:00",
+      "elapsed_seconds": 74.00005649682134,
+      "memory": {
+        "free_gib": 118.91019439697266,
+        "inactive_gib": 103.6238784790039,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:24.796691+00:00",
+      "elapsed_seconds": 75.00009686965495,
+      "memory": {
+        "free_gib": 118.1469497680664,
+        "inactive_gib": 103.62287139892578,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:25.796681+00:00",
+      "elapsed_seconds": 76.00007933098823,
+      "memory": {
+        "free_gib": 113.03110122680664,
+        "inactive_gib": 103.62311553955078,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:26.796682+00:00",
+      "elapsed_seconds": 77.00008520204574,
+      "memory": {
+        "free_gib": 103.24972915649414,
+        "inactive_gib": 103.62308883666992,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:27.796679+00:00",
+      "elapsed_seconds": 78.00008453335613,
+      "memory": {
+        "free_gib": 97.08627700805664,
+        "inactive_gib": 103.8221549987793,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:28.796667+00:00",
+      "elapsed_seconds": 79.00006865430623,
+      "memory": {
+        "free_gib": 98.76449966430664,
+        "inactive_gib": 109.2746467590332,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:29.796684+00:00",
+      "elapsed_seconds": 80.00008959602565,
+      "memory": {
+        "free_gib": 107.77341079711914,
+        "inactive_gib": 103.8169937133789,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58229,
+        "lean4lean_pass": 58182,
+        "build_pass": 65073,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:52:21.833813+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:52:27.914432+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86928500    132:11.92 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1114:47.84 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.26 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:52:30.796684+00:00",
+      "elapsed_seconds": 81.00008699670434,
+      "memory": {
+        "free_gib": 100.61020278930664,
+        "inactive_gib": 103.83209609985352,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:31.796678+00:00",
+      "elapsed_seconds": 82.00007994752377,
+      "memory": {
+        "free_gib": 96.22339248657227,
+        "inactive_gib": 103.79863357543945,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:32.796677+00:00",
+      "elapsed_seconds": 83.00007267016917,
+      "memory": {
+        "free_gib": 99.70288467407227,
+        "inactive_gib": 104.04931640625,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:33.796672+00:00",
+      "elapsed_seconds": 84.00007910095155,
+      "memory": {
+        "free_gib": 109.55425643920898,
+        "inactive_gib": 107.03153228759766,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:34.796698+00:00",
+      "elapsed_seconds": 85.00010182429105,
+      "memory": {
+        "free_gib": 114.9366569519043,
+        "inactive_gib": 103.67798233032227,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:35.796679+00:00",
+      "elapsed_seconds": 86.0000838842243,
+      "memory": {
+        "free_gib": 113.6361198425293,
+        "inactive_gib": 103.72008514404297,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:36.796680+00:00",
+      "elapsed_seconds": 87.00007869582623,
+      "memory": {
+        "free_gib": 107.1659049987793,
+        "inactive_gib": 103.72623062133789,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:37.796670+00:00",
+      "elapsed_seconds": 88.00006970670074,
+      "memory": {
+        "free_gib": 103.13250732421875,
+        "inactive_gib": 103.62314987182617,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:38.796668+00:00",
+      "elapsed_seconds": 89.00005997810513,
+      "memory": {
+        "free_gib": 99.02152633666992,
+        "inactive_gib": 103.8158187866211,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:39.796675+00:00",
+      "elapsed_seconds": 90.00007495004684,
+      "memory": {
+        "free_gib": 102.10709762573242,
+        "inactive_gib": 104.54486083984375,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58241,
+        "lean4lean_pass": 58194,
+        "build_pass": 65080,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:52:32.125754+00:00",
+      "source_state": "running",
+      "running_count": 19,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:52:37.959732+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86902316    132:21.91 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    98.9 71339452   1114:57.83 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.28 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:52:40.796675+00:00",
+      "elapsed_seconds": 91.00007482152432,
+      "memory": {
+        "free_gib": 107.99106216430664,
+        "inactive_gib": 104.38248825073242,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:41.796681+00:00",
+      "elapsed_seconds": 92.00008227303624,
+      "memory": {
+        "free_gib": 101.64171600341797,
+        "inactive_gib": 103.66400909423828,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:42.796675+00:00",
+      "elapsed_seconds": 93.00007476378232,
+      "memory": {
+        "free_gib": 95.37401580810547,
+        "inactive_gib": 103.69638061523438,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:43.796679+00:00",
+      "elapsed_seconds": 94.00009486731142,
+      "memory": {
+        "free_gib": 99.34751892089844,
+        "inactive_gib": 106.63650894165039,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:44.796676+00:00",
+      "elapsed_seconds": 95.0000751875341,
+      "memory": {
+        "free_gib": 106.91305160522461,
+        "inactive_gib": 106.65538787841797,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:45.796682+00:00",
+      "elapsed_seconds": 96.0000859098509,
+      "memory": {
+        "free_gib": 108.61087799072266,
+        "inactive_gib": 103.54281616210938,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:46.796677+00:00",
+      "elapsed_seconds": 97.0000774608925,
+      "memory": {
+        "free_gib": 100.34281158447266,
+        "inactive_gib": 103.57891464233398,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:47.796661+00:00",
+      "elapsed_seconds": 98.000050871633,
+      "memory": {
+        "free_gib": 97.03549194335938,
+        "inactive_gib": 104.43157196044922,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:48.796675+00:00",
+      "elapsed_seconds": 99.00008223485202,
+      "memory": {
+        "free_gib": 104.5433120727539,
+        "inactive_gib": 106.08538818359375,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:49.796674+00:00",
+      "elapsed_seconds": 100.00007479637861,
+      "memory": {
+        "free_gib": 108.84150314331055,
+        "inactive_gib": 103.6170539855957,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58252,
+        "lean4lean_pass": 58206,
+        "build_pass": 65086,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:52:42.411434+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:52:48.001714+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86899068    132:31.88 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1115:07.80 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.30 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:52:50.796690+00:00",
+      "elapsed_seconds": 101.00009083840996,
+      "memory": {
+        "free_gib": 101.20190048217773,
+        "inactive_gib": 103.63262176513672,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:51.796672+00:00",
+      "elapsed_seconds": 102.00006901938468,
+      "memory": {
+        "free_gib": 95.82799911499023,
+        "inactive_gib": 103.80011749267578,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:52.796673+00:00",
+      "elapsed_seconds": 103.00007450953126,
+      "memory": {
+        "free_gib": 100.98084259033203,
+        "inactive_gib": 106.64327239990234,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:53.796669+00:00",
+      "elapsed_seconds": 104.0000604018569,
+      "memory": {
+        "free_gib": 108.71285247802734,
+        "inactive_gib": 105.99860382080078,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:54.796683+00:00",
+      "elapsed_seconds": 105.00008458457887,
+      "memory": {
+        "free_gib": 117.83118438720703,
+        "inactive_gib": 103.55656051635742,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:55.796678+00:00",
+      "elapsed_seconds": 106.00008436664939,
+      "memory": {
+        "free_gib": 120.82223892211914,
+        "inactive_gib": 103.47282791137695,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:56.796676+00:00",
+      "elapsed_seconds": 107.0000790078193,
+      "memory": {
+        "free_gib": 114.5621452331543,
+        "inactive_gib": 103.4734115600586,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:57.796656+00:00",
+      "elapsed_seconds": 108.00004177819937,
+      "memory": {
+        "free_gib": 106.44420623779297,
+        "inactive_gib": 103.4312973022461,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:58.796667+00:00",
+      "elapsed_seconds": 109.000065500848,
+      "memory": {
+        "free_gib": 99.75695037841797,
+        "inactive_gib": 105.097900390625,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:52:59.796677+00:00",
+      "elapsed_seconds": 110.00008198432624,
+      "memory": {
+        "free_gib": 102.58089828491211,
+        "inactive_gib": 106.45085144042969,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58264,
+        "lean4lean_pass": 58218,
+        "build_pass": 65095,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:52:52.668735+00:00",
+      "source_state": "running",
+      "running_count": 17,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:52:58.044109+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86899572    132:41.87 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1115:17.79 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.32 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:53:00.796680+00:00",
+      "elapsed_seconds": 111.00008105579764,
+      "memory": {
+        "free_gib": 107.1260757446289,
+        "inactive_gib": 103.6293830871582,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:01.796654+00:00",
+      "elapsed_seconds": 112.00004120543599,
+      "memory": {
+        "free_gib": 98.9144058227539,
+        "inactive_gib": 103.70695495605469,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:02.796686+00:00",
+      "elapsed_seconds": 113.000085179694,
+      "memory": {
+        "free_gib": 94.3847427368164,
+        "inactive_gib": 103.91247177124023,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:03.796672+00:00",
+      "elapsed_seconds": 114.00007264968008,
+      "memory": {
+        "free_gib": 104.04522323608398,
+        "inactive_gib": 107.15296173095703,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:04.796678+00:00",
+      "elapsed_seconds": 115.00009027309716,
+      "memory": {
+        "free_gib": 118.60004806518555,
+        "inactive_gib": 104.68356323242188,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:05.796659+00:00",
+      "elapsed_seconds": 116.0000471631065,
+      "memory": {
+        "free_gib": 121.43209075927734,
+        "inactive_gib": 103.47022247314453,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:06.796671+00:00",
+      "elapsed_seconds": 117.00007319729775,
+      "memory": {
+        "free_gib": 116.75243377685547,
+        "inactive_gib": 103.47027587890625,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:07.796676+00:00",
+      "elapsed_seconds": 118.00007840897888,
+      "memory": {
+        "free_gib": 107.39485168457031,
+        "inactive_gib": 103.47050094604492,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:08.796685+00:00",
+      "elapsed_seconds": 119.00007705111057,
+      "memory": {
+        "free_gib": 100.08467483520508,
+        "inactive_gib": 103.65967178344727,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:09.796673+00:00",
+      "elapsed_seconds": 120.00007315259427,
+      "memory": {
+        "free_gib": 97.56137466430664,
+        "inactive_gib": 109.03518676757812,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58276,
+        "lean4lean_pass": 58229,
+        "build_pass": 65100,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:53:02.931165+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:53:08.086615+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.0 86897032    132:51.86 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1115:27.78 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.34 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:53:10.796679+00:00",
+      "elapsed_seconds": 121.0000774236396,
+      "memory": {
+        "free_gib": 108.31086730957031,
+        "inactive_gib": 104.66284561157227,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:11.796674+00:00",
+      "elapsed_seconds": 122.00007718615234,
+      "memory": {
+        "free_gib": 103.17366027832031,
+        "inactive_gib": 103.71167755126953,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:12.796667+00:00",
+      "elapsed_seconds": 123.00005744770169,
+      "memory": {
+        "free_gib": 96.07795715332031,
+        "inactive_gib": 103.71160125732422,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:13.796674+00:00",
+      "elapsed_seconds": 124.00007862132043,
+      "memory": {
+        "free_gib": 93.78023529052734,
+        "inactive_gib": 104.63606262207031,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:14.796686+00:00",
+      "elapsed_seconds": 125.00009588431567,
+      "memory": {
+        "free_gib": 99.63912963867188,
+        "inactive_gib": 107.91587829589844,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:15.796689+00:00",
+      "elapsed_seconds": 126.0000948663801,
+      "memory": {
+        "free_gib": 111.40626907348633,
+        "inactive_gib": 103.6814193725586,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:16.796645+00:00",
+      "elapsed_seconds": 127.00001995358616,
+      "memory": {
+        "free_gib": 111.40610885620117,
+        "inactive_gib": 103.68989944458008,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:17.796655+00:00",
+      "elapsed_seconds": 128.00002866704017,
+      "memory": {
+        "free_gib": 111.40612411499023,
+        "inactive_gib": 103.72533416748047,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:18.796678+00:00",
+      "elapsed_seconds": 129.00007742084563,
+      "memory": {
+        "free_gib": 114.59680938720703,
+        "inactive_gib": 103.60882568359375,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:19.796682+00:00",
+      "elapsed_seconds": 130.0000827740878,
+      "memory": {
+        "free_gib": 110.46711730957031,
+        "inactive_gib": 103.5630989074707,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58288,
+        "lean4lean_pass": 58241,
+        "build_pass": 65106,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:53:13.194239+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:53:18.130007+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86910040    133:01.85 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1115:37.77 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.36 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:53:20.796707+00:00",
+      "elapsed_seconds": 131.00010808743536,
+      "memory": {
+        "free_gib": 101.91365432739258,
+        "inactive_gib": 103.57884216308594,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:21.796692+00:00",
+      "elapsed_seconds": 132.000095798634,
+      "memory": {
+        "free_gib": 96.57051849365234,
+        "inactive_gib": 105.04406356811523,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:22.796671+00:00",
+      "elapsed_seconds": 133.00007360987365,
+      "memory": {
+        "free_gib": 99.81076049804688,
+        "inactive_gib": 106.84270095825195,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:23.796679+00:00",
+      "elapsed_seconds": 134.0000828029588,
+      "memory": {
+        "free_gib": 105.58032608032227,
+        "inactive_gib": 104.50763320922852,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:24.796681+00:00",
+      "elapsed_seconds": 135.00009309500456,
+      "memory": {
+        "free_gib": 98.87085342407227,
+        "inactive_gib": 103.72146224975586,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:25.796674+00:00",
+      "elapsed_seconds": 136.00007078703493,
+      "memory": {
+        "free_gib": 94.24463272094727,
+        "inactive_gib": 103.75862503051758,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:26.796682+00:00",
+      "elapsed_seconds": 137.00007915869355,
+      "memory": {
+        "free_gib": 94.20019912719727,
+        "inactive_gib": 106.4065170288086,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:27.796671+00:00",
+      "elapsed_seconds": 138.00007141102105,
+      "memory": {
+        "free_gib": 108.20558547973633,
+        "inactive_gib": 104.66119384765625,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:28.796683+00:00",
+      "elapsed_seconds": 139.000085843727,
+      "memory": {
+        "free_gib": 115.03600692749023,
+        "inactive_gib": 103.59687042236328,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:29.796677+00:00",
+      "elapsed_seconds": 140.00007855705917,
+      "memory": {
+        "free_gib": 112.48831176757812,
+        "inactive_gib": 103.55820083618164,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58297,
+        "lean4lean_pass": 58252,
+        "build_pass": 65110,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:53:23.431793+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:53:28.173768+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86906904    133:11.84 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1115:47.76 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.39 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:53:30.796671+00:00",
+      "elapsed_seconds": 141.00006181839854,
+      "memory": {
+        "free_gib": 103.56819534301758,
+        "inactive_gib": 103.55902099609375,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:31.796689+00:00",
+      "elapsed_seconds": 142.0000888016075,
+      "memory": {
+        "free_gib": 97.59102249145508,
+        "inactive_gib": 103.75955200195312,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:32.796676+00:00",
+      "elapsed_seconds": 143.00008073356003,
+      "memory": {
+        "free_gib": 97.46541213989258,
+        "inactive_gib": 107.70893478393555,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:33.796662+00:00",
+      "elapsed_seconds": 144.00005792453885,
+      "memory": {
+        "free_gib": 110.04791641235352,
+        "inactive_gib": 103.72115707397461,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:34.796648+00:00",
+      "elapsed_seconds": 145.00002468563616,
+      "memory": {
+        "free_gib": 109.45832443237305,
+        "inactive_gib": 103.75797653198242,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:35.796685+00:00",
+      "elapsed_seconds": 146.0000809011981,
+      "memory": {
+        "free_gib": 109.24447250366211,
+        "inactive_gib": 103.75813293457031,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:36.796653+00:00",
+      "elapsed_seconds": 147.00003543123603,
+      "memory": {
+        "free_gib": 109.20089340209961,
+        "inactive_gib": 103.76808166503906,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:37.796651+00:00",
+      "elapsed_seconds": 148.00003300327808,
+      "memory": {
+        "free_gib": 113.15482330322266,
+        "inactive_gib": 103.6851692199707,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:38.796676+00:00",
+      "elapsed_seconds": 149.00008217897266,
+      "memory": {
+        "free_gib": 115.26522064208984,
+        "inactive_gib": 103.65047454833984,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:39.796670+00:00",
+      "elapsed_seconds": 150.00006825011224,
+      "memory": {
+        "free_gib": 113.68842697143555,
+        "inactive_gib": 103.6024055480957,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58310,
+        "lean4lean_pass": 58265,
+        "build_pass": 65114,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:53:33.638626+00:00",
+      "source_state": "running",
+      "running_count": 10,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:53:38.217227+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.0 86903152    133:21.83 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1115:57.75 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.41 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:53:40.796676+00:00",
+      "elapsed_seconds": 151.00006388220936,
+      "memory": {
+        "free_gib": 107.15327453613281,
+        "inactive_gib": 103.54558181762695,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:41.796670+00:00",
+      "elapsed_seconds": 152.00006659515202,
+      "memory": {
+        "free_gib": 99.45771789550781,
+        "inactive_gib": 103.56231307983398,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:42.796680+00:00",
+      "elapsed_seconds": 153.00008762907237,
+      "memory": {
+        "free_gib": 97.50605773925781,
+        "inactive_gib": 107.10824584960938,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:43.796682+00:00",
+      "elapsed_seconds": 154.00009250082076,
+      "memory": {
+        "free_gib": 106.48634338378906,
+        "inactive_gib": 106.1344108581543,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:44.796686+00:00",
+      "elapsed_seconds": 155.00008791405708,
+      "memory": {
+        "free_gib": 105.41986846923828,
+        "inactive_gib": 103.67681884765625,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:45.796684+00:00",
+      "elapsed_seconds": 156.0000741155818,
+      "memory": {
+        "free_gib": 97.64826583862305,
+        "inactive_gib": 103.67745208740234,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:46.796667+00:00",
+      "elapsed_seconds": 157.00006017833948,
+      "memory": {
+        "free_gib": 96.20161056518555,
+        "inactive_gib": 103.90842819213867,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:47.796677+00:00",
+      "elapsed_seconds": 158.00007995124906,
+      "memory": {
+        "free_gib": 100.13911437988281,
+        "inactive_gib": 109.27157211303711,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:48.796673+00:00",
+      "elapsed_seconds": 159.00007667392492,
+      "memory": {
+        "free_gib": 111.41328430175781,
+        "inactive_gib": 103.69964599609375,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:49.796668+00:00",
+      "elapsed_seconds": 160.0000475551933,
+      "memory": {
+        "free_gib": 111.4073257446289,
+        "inactive_gib": 103.71955490112305,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58316,
+        "lean4lean_pass": 58269,
+        "build_pass": 65120,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:53:43.864135+00:00",
+      "source_state": "running",
+      "running_count": 19,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": true,
+      "guard_updated": "2026-11-22T01:53:48.260348+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86899236    133:31.81 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1116:07.73 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.43 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:53:50.796670+00:00",
+      "elapsed_seconds": 161.0000529382378,
+      "memory": {
+        "free_gib": 111.55601119995117,
+        "inactive_gib": 103.73061752319336,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:51.796682+00:00",
+      "elapsed_seconds": 162.00008504185826,
+      "memory": {
+        "free_gib": 114.80906295776367,
+        "inactive_gib": 103.64448928833008,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:52.796684+00:00",
+      "elapsed_seconds": 163.00008865632117,
+      "memory": {
+        "free_gib": 109.99229431152344,
+        "inactive_gib": 103.65048599243164,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:53.796666+00:00",
+      "elapsed_seconds": 164.00005574710667,
+      "memory": {
+        "free_gib": 103.48296356201172,
+        "inactive_gib": 103.57251358032227,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:54.796672+00:00",
+      "elapsed_seconds": 165.00007294956595,
+      "memory": {
+        "free_gib": 101.48731994628906,
+        "inactive_gib": 103.67816162109375,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:55.796679+00:00",
+      "elapsed_seconds": 166.000079032965,
+      "memory": {
+        "free_gib": 102.4702262878418,
+        "inactive_gib": 106.20487213134766,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:56.796671+00:00",
+      "elapsed_seconds": 167.00007226597518,
+      "memory": {
+        "free_gib": 106.50537872314453,
+        "inactive_gib": 105.03705978393555,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:57.796675+00:00",
+      "elapsed_seconds": 168.00007528811693,
+      "memory": {
+        "free_gib": 103.27734375,
+        "inactive_gib": 103.5997314453125,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:58.796685+00:00",
+      "elapsed_seconds": 169.0000797221437,
+      "memory": {
+        "free_gib": 98.2392578125,
+        "inactive_gib": 103.63178253173828,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:53:59.796684+00:00",
+      "elapsed_seconds": 170.000090344809,
+      "memory": {
+        "free_gib": 97.7880859375,
+        "inactive_gib": 107.14977645874023,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58324,
+        "lean4lean_pass": 58277,
+        "build_pass": 65124,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:53:54.068738+00:00",
+      "source_state": "running",
+      "running_count": 20,
+      "control": {
+        "jobs": 20,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:53:58.302635+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86909972    133:41.79 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1116:17.71 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.45 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T01:54:00.796679+00:00",
+      "elapsed_seconds": 171.0000779768452,
+      "memory": {
+        "free_gib": 104.33777618408203,
+        "inactive_gib": 107.14458084106445,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:01.796672+00:00",
+      "elapsed_seconds": 172.00006433855742,
+      "memory": {
+        "free_gib": 104.03699493408203,
+        "inactive_gib": 103.62393951416016,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:02.796678+00:00",
+      "elapsed_seconds": 173.00007562339306,
+      "memory": {
+        "free_gib": 96.66785430908203,
+        "inactive_gib": 103.68291473388672,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:03.796665+00:00",
+      "elapsed_seconds": 174.00005215406418,
+      "memory": {
+        "free_gib": 95.62030029296875,
+        "inactive_gib": 104.86295318603516,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:04.796672+00:00",
+      "elapsed_seconds": 175.000076148659,
+      "memory": {
+        "free_gib": 100.47616958618164,
+        "inactive_gib": 105.91605758666992,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:05.796676+00:00",
+      "elapsed_seconds": 176.00007272139192,
+      "memory": {
+        "free_gib": 113.12425994873047,
+        "inactive_gib": 103.63423538208008,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:06.796668+00:00",
+      "elapsed_seconds": 177.00006801541895,
+      "memory": {
+        "free_gib": 112.5340805053711,
+        "inactive_gib": 103.63196182250977,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:07.796675+00:00",
+      "elapsed_seconds": 178.00007598754019,
+      "memory": {
+        "free_gib": 107.021728515625,
+        "inactive_gib": 103.65535736083984,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:08.796685+00:00",
+      "elapsed_seconds": 179.0000867107883,
+      "memory": {
+        "free_gib": 98.67675399780273,
+        "inactive_gib": 103.6555290222168,
+        "laundry_gib": 72.8968505859375
+      }
+    },
+    {
+      "time": "2026-11-22T01:54:09.796677+00:00",
+      "elapsed_seconds": 180.00007541291416,
+      "memory": {
+        "free_gib": 98.74660110473633,
+        "inactive_gib": 104.13768005371094,
+        "laundry_gib": 72.8968505859375
+      },
+      "counts": {
+        "lean_pass": 58336,
+        "lean4lean_pass": 58290,
+        "build_pass": 65130,
+        "lean4lean_fail": 47
+      },
+      "source_updated": "2026-11-22T01:54:04.327891+00:00",
+      "source_state": "running",
+      "running_count": 18,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_held": false,
+      "guard_updated": "2026-11-22T01:54:08.345937+00:00",
+      "processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86902092    133:51.78 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1116:27.70 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.47 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n"
+    }
+  ]
+}

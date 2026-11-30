@@ -1,0 +1,108 @@
+[
+  {
+    "stage": "preflight",
+    "command": [
+      "/usr/local/bin/python3.12",
+      "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/audit_run.py",
+      "/home/jake/codex/grh/runs/parallel/full",
+      "--verify-files"
+    ],
+    "rc": 1,
+    "seconds": 172.09700721874833,
+    "finished": "2026-11-25T22:03:23.959446+00:00",
+    "log": "preflight.log",
+    "log_sha256": "0c8f35376235446203e674d17c94179cb81bbd08027a594990b6dfa2fe9426b5",
+    "memory_at_launch": {
+      "observed_at": "2026-11-25T22:00:31.861494+00:00",
+      "available_gib": 291.99671173095703,
+      "free_gib": 197.46986389160156,
+      "ready": true
+    }
+  },
+  {
+    "stage": "compile-targets",
+    "command": [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+      "-j1",
+      "--tstack=400000",
+      "-o",
+      "/home/jake/codex/grh/runs/parallel/full/headline-audit/lib/AuditTargets.olean",
+      "AuditTargets.lean"
+    ],
+    "rc": 0,
+    "seconds": 5.47135064098984,
+    "finished": "2026-11-25T22:03:29.433438+00:00",
+    "log": "compile-targets.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "memory_at_launch": {
+      "observed_at": "2026-11-25T22:03:23.961357+00:00",
+      "available_gib": 272.539306640625,
+      "free_gib": 246.61522674560547,
+      "ready": true
+    }
+  },
+  {
+    "stage": "bind-statements",
+    "command": [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+      "-j1",
+      "--tstack=400000",
+      "-o",
+      "/home/jake/codex/grh/runs/parallel/full/headline-audit/lib/Check.olean",
+      "Check.lean"
+    ],
+    "rc": 0,
+    "seconds": 64.68799143098295,
+    "finished": "2026-11-25T22:04:34.123977+00:00",
+    "log": "bind-statements.log",
+    "log_sha256": "2a7b0791143ea94b12496d2f94af445289c5132e3aa8eb73f3653988d0027f57",
+    "memory_at_launch": {
+      "observed_at": "2026-11-25T22:03:29.435255+00:00",
+      "available_gib": 272.53328704833984,
+      "free_gib": 246.58166885375977,
+      "ready": true
+    }
+  },
+  {
+    "stage": "direct-axioms",
+    "command": [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+      "-j1",
+      "--tstack=400000",
+      "--run",
+      "AuditAxioms.lean",
+      "Main",
+      "riemannHypothesis",
+      "riemannZeta_eq_zero_re",
+      "LFunction_ne_zero_of_half_lt_re",
+      "LFunction_eq_zero_re",
+      "LFunction_eq_zero_re_of_isPrimitive"
+    ],
+    "rc": 0,
+    "seconds": 3765.419923537411,
+    "finished": "2026-11-25T23:07:19.546921+00:00",
+    "log": "direct-axioms.log",
+    "log_sha256": "3c87dd9c016f11846841710553cf44a5f4d38650465f0cd8da3b2d3c8d6f05ec",
+    "memory_at_launch": {
+      "observed_at": "2026-11-25T22:04:34.126258+00:00",
+      "available_gib": 279.31103897094727,
+      "free_gib": 246.49199295043945,
+      "ready": true
+    }
+  }
+]

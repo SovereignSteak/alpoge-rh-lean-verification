@@ -1,0 +1,45 @@
+--- upstream/lake-manifest.json
++++ local/lake-manifest.json
+@@ -1,15 +1,12 @@
+ {"version": "1.2.0",
+  "packagesDir": ".lake/packages",
+  "packages":
+- [{"url": "https://github.com/leanprover-community/batteries",
+-   "type": "git",
+-   "subDir": null,
++ [{"type": "path",
+    "scope": "",
+-   "rev": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+    "name": "batteries",
+    "manifestFile": "lake-manifest.json",
+-   "inputRev": "v4.33.0-rc2",
+    "inherited": false,
++   "dir": "/tmp/grh-verify/lean/.lake/packages/batteries",
+    "configFile": "lakefile.toml"}],
+  "name": "lean4lean",
+  "lakeDir": ".lake",
+--- upstream/lakefile.toml
++++ local/lakefile.toml
+@@ -3,8 +3,7 @@
+ 
+ [[require]]
+ name = "batteries"
+-git = "https://github.com/leanprover-community/batteries"
+-rev = "v4.33.0-rc2"
++path = "/tmp/grh-verify/lean/.lake/packages/batteries"
+ 
+ [[lean_lib]]
+ name = "Lean4Lean"
+@@ -29,3 +28,7 @@
+ name = "lean4lean"
+ root = "Main"
+ supportInterpreter = true
++
++[[lean_exe]]
++name = "check-exact"
++root = "CheckExact"
+--- upstream/lean-toolchain
++++ local/lean-toolchain
+@@ -1 +1 @@
+-leanprover/lean4:v4.33.0-rc2
++leanprover/lean4:v4.33.1

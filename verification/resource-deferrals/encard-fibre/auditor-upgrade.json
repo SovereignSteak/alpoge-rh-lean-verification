@@ -1,0 +1,60 @@
+{
+  "created": "2026-11-25T23:25:20.955040+00:00",
+  "reason": "Retry appends new receipts for the 42 duplicate-private-theorem failures; the previous auditor compared only the last receipt and the live log. The retry-aware auditor also verifies the original journal receipt and preserved original log, while requiring the latest failure to refer to the same artifact and report the same duplicate condition.",
+  "frozen_headline_auditors": {
+    "audit_run.py": {
+      "headline_frozen_sha256": "f75e1433207ea96b0fe4c45d59945511366fae2258702743a10b96915fb6beb2",
+      "retry_aware_sha256": "fd375a1d6391bbf2a0c41db7ed9e3fbd60defda2b991bc3260013ce6758c1fab"
+    },
+    "audit_duplicate_replays.py": {
+      "headline_frozen_sha256": "8adc016ed00920657d9e9a2239c4d2ee2809ac4d555921937ae9d94230eaa980",
+      "retry_aware_sha256": "567ebca1b2b395e155bde16d3b6ef527bf2421259e2140e5f429b5de46f39c49"
+    }
+  },
+  "preserved_original_duplicate_logs": {
+    "Init.Data.Array.Int": "e243f88296d29349208265bfe30c7f094a402b1fcbce328b61b45a3aa07817e6",
+    "Init.Data.Array.Nat": "e243f88296d29349208265bfe30c7f094a402b1fcbce328b61b45a3aa07817e6",
+    "Init.Data.Array.OfFn": "798cf9b39e2556a0b6e96128e10e66125010268dd20983e66b1acf645f5d5b0a",
+    "Init.Data.Iterators.Lemmas.Combinators.FlatMap": "d1e27c2e2827fefb14add693a552687cfeffd64f9afe5aec74b650d73a32645d",
+    "Init.Data.List.Erase": "6a4a5db5d952a98b365f1a3c11438628cd5080b02c000589f32df8af26050ffa",
+    "Init.Data.List.Impl": "89feb1766979434a7b8e4025b8ccaf74fecac7764a52f36835f9360dbcb344cf",
+    "Init.Data.List.Nat.InsertIdx": "ea5d35384a26d6dfa443c5237d428ca00a3b77d153d6ce140a47c5ffdf285f66",
+    "Init.Data.List.Nat.Modify": "3962d63ac629f7d3be24acaab91b82694877e3937f6ab7aa19970104fbbb4a6e",
+    "Init.Data.List.Perm": "ea5d35384a26d6dfa443c5237d428ca00a3b77d153d6ce140a47c5ffdf285f66",
+    "Init.Data.List.Sort.Lemmas": "58a7adbe8241f64fb81610e89b59e1b08ee385599d29c54ab5cb8265056b492a",
+    "Init.Data.List.TakeDrop": "a4d04a4eaa2d895dea7469e82e35fd1e855d00580c0fadcb37e760f48c066b0d",
+    "Init.Data.List.ToArray": "3f0b6405cac5e84f0672162fcaebb888eacc23647f6246fb06c10809d8f443e3",
+    "Init.Data.Nat.Sqrt.Basic": "1a83c36cf6e6bcbe3c0ae4f4b3704ece9cba727137e5b7509a14d0e797615fed",
+    "Init.Data.Option.Attach": "f25b40bec39259c71bf27aa6a85a382ee8e80244f4cba9d9b33da0af1db00560",
+    "Init.Data.String.Basic": "5722cc4285cfd93e84cc75162a3b8c1c7c93ac41ca69f08d9dbffed91a86d1fc",
+    "Init.Data.String.Decode": "6da2c139a65bfe19f8d2b6754ced591c45c74969eea6bcbe0329833c537bd48e",
+    "Init.Data.String.Lemmas.Pattern.Char": "4e747df6f13aa4557ed94d723ef37a66a30b2c0b226b4b17d2bfad35573dcad1",
+    "Init.Data.String.Lemmas.Pattern.Split.Char": "f490dce7cbcd9bccf56c9261fa59410cb06f3ce5540d136b80f190d0f3aaea74",
+    "Init.Data.String.Lemmas.Pattern.String.ForwardPattern": "1312225c8be995db62ba896787c229b0c3ef8098566cea3f3a23c5ba7342d152",
+    "Init.Data.String.Modify": "b3579dd6a62f6095b68affd58f60acfe6c3a80d65ba67d7da8f2078f684bfd29",
+    "Init.Data.String.Search": "837a37c48a3d465965246b8d80ce282a4dfbe0aa43f9bf8edd99b428ba0aa9b3",
+    "Init.Data.String.Substring": "837a37c48a3d465965246b8d80ce282a4dfbe0aa43f9bf8edd99b428ba0aa9b3",
+    "Init.Data.UInt.IntToBitVec": "bc88779078600dafceceaea7784204738f163a9193429c4da04eaf1f4fbf1216",
+    "Init.GetElem": "1a83c36cf6e6bcbe3c0ae4f4b3704ece9cba727137e5b7509a14d0e797615fed",
+    "Init.Internal.Order.Lemmas": "c42c6420e9681e77c3bd3791eadc9d9bfa1b0d341f494f061102416240a131d8",
+    "Lake.Util.Version": "c40bfb0fa6bca11b607e3e6452090a6a5f76ef33d775d76c109a2a370909028a",
+    "Lean.Compiler.NameMangling": "955225db776170899c90e06029f2ba477bb71f5fbf888cd9f573180ec8c2629b",
+    "Lean.Elab.Tactic.Omega.MinNatAbs": "0d8d4adbe6c8de4dcf6d9495caf28d0615903ac03f7f7958ae2ebf21add8032c",
+    "Mathlib.Analysis.Normed.Operator.Mul": "5885866bd083b012a64b95fa99019d9185cadeb6fe08f7a0972b5b5cc6aa170a",
+    "Mathlib.CategoryTheory.Monoidal.Free.Coherence": "5cb467147923a48083ab783aeb37da3266c0ac3cf3120cece69e64241fef1daa",
+    "Mathlib.Data.Multiset.Functor": "5cb467147923a48083ab783aeb37da3266c0ac3cf3120cece69e64241fef1daa",
+    "Mathlib.GroupTheory.Coprod.Basic": "15b3dca7af74b30ae341760764a0a053dedb0dd36dc9ae701337ae7e603f46f5",
+    "Mathlib.GroupTheory.Coset.Basic": "5cb467147923a48083ab783aeb37da3266c0ac3cf3120cece69e64241fef1daa",
+    "Mathlib.ModelTheory.DirectLimit": "5cb467147923a48083ab783aeb37da3266c0ac3cf3120cece69e64241fef1daa",
+    "Mathlib.RingTheory.Ideal.IsPrincipal": "5cb467147923a48083ab783aeb37da3266c0ac3cf3120cece69e64241fef1daa",
+    "Mathlib.Topology.Connected.Clopen": "5cb467147923a48083ab783aeb37da3266c0ac3cf3120cece69e64241fef1daa",
+    "Std.Data.DTreeMap.Internal.Balancing": "aaf7e9288b732b289fbd838a79e39e0fde801d2e318a18858b4e05c69cc5f392",
+    "Std.Data.DTreeMap.Internal.Operations": "5d5166c0c43650e65dcbc73ae240cbfa3a840b55e0fde26710655d77b73b7355",
+    "Std.Data.DTreeMap.Internal.Zipper": "734eb866a7cc1c326fc3a549abb760c62caaaeb3b8cde7eed25fdeb236cae3d2",
+    "Std.Data.Internal.List.Associative": "5d5166c0c43650e65dcbc73ae240cbfa3a840b55e0fde26710655d77b73b7355",
+    "Std.Data.Iterators.Lemmas.Combinators.Monadic.TakeWhile": "734eb866a7cc1c326fc3a549abb760c62caaaeb3b8cde7eed25fdeb236cae3d2",
+    "Std.Data.Iterators.Lemmas.Equivalence.StepCongr": "50d33a11c520e4ae981a1018f576dc7fde3ff9ecd44963eed6e3f1ea0aa3832f"
+  },
+  "run_identity_sha256": "490d8e4c4fbaf3136c2e7b17649a01ba154a60aad2f2c08a1f4a9413beae3230",
+  "retry_aware_controls_sha256": "a61b81797a416159022006a1d6c57b839c129e4e11119da8d1980a7dcf07e369"
+}

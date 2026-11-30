@@ -1,0 +1,134 @@
+{
+  "checked_at": "2026-11-21T18:14:10.982744+00:00",
+  "passed": true,
+  "reader_sha256": "d74c9373e08c80a755524915c5665e417726f156744778b5be4a12b6a7b0f1b7",
+  "controls": [
+    {
+      "control": "valid-terminal-status-'exit_code=0\\n'",
+      "accepted": true
+    },
+    {
+      "control": "valid-terminal-status-'exit_code=0\\\\n'",
+      "accepted": true
+    },
+    {
+      "control": "still-running-log",
+      "rejected": true,
+      "diagnostic": "terminal shell exit status is missing or malformed"
+    },
+    {
+      "control": "missing-exit-status",
+      "rejected": true,
+      "diagnostic": "terminal shell exit status is missing or malformed"
+    },
+    {
+      "control": "nonzero-exit-after-success-words",
+      "rejected": true,
+      "diagnostic": "Comparator exited with 1"
+    },
+    {
+      "control": "signal-exit",
+      "rejected": true,
+      "diagnostic": "Comparator exited with 139"
+    },
+    {
+      "control": "missing-native-pass",
+      "rejected": true,
+      "diagnostic": "missing or repeated success stage: Lean default kernel accepts the solution"
+    },
+    {
+      "control": "missing-overall-pass",
+      "rejected": true,
+      "diagnostic": "missing or repeated success stage: Your solution is okay!"
+    },
+    {
+      "control": "repeated-exit",
+      "rejected": true,
+      "diagnostic": "repeated shell exit status"
+    },
+    {
+      "control": "repeated-success",
+      "rejected": true,
+      "diagnostic": "missing or repeated success stage: Your solution is okay!"
+    },
+    {
+      "control": "wrong-stage-order",
+      "rejected": true,
+      "diagnostic": "Comparator success stages are out of order"
+    },
+    {
+      "control": "rejection-plus-success",
+      "rejected": true,
+      "diagnostic": "Comparator log contains a rejection or error"
+    },
+    {
+      "control": "unexpected-kernel",
+      "rejected": true,
+      "diagnostic": "unexpected kernel configuration in transcript"
+    },
+    {
+      "control": "trailing-output-after-status",
+      "rejected": true,
+      "diagnostic": "terminal shell exit status is missing or malformed"
+    },
+    {
+      "control": "actual-tiny-comparator-acceptance",
+      "accepted": true,
+      "log_sha256": "f993b45f4736a9599271d09d652911205a77ca8576a614505bf61b3eb78451c1"
+    },
+    {
+      "control": "actual-tiny-comparator-wrong-statement",
+      "rejected": true,
+      "diagnostic": "Comparator exited with 1"
+    },
+    {
+      "control": "exact-five-target-config",
+      "accepted": true
+    },
+    {
+      "control": "missing-target",
+      "rejected": true,
+      "diagnostic": "Comparator configuration differs from the five-target native-only run"
+    },
+    {
+      "control": "additional-forbidden-axiom",
+      "rejected": true,
+      "diagnostic": "Comparator configuration differs from the five-target native-only run"
+    },
+    {
+      "control": "additional-kernel",
+      "rejected": true,
+      "diagnostic": "Comparator configuration differs from the five-target native-only run"
+    },
+    {
+      "control": "wrong-solution-module",
+      "rejected": true,
+      "diagnostic": "Comparator configuration differs from the five-target native-only run"
+    },
+    {
+      "control": "actual-small-file-rehash",
+      "accepted": true
+    },
+    {
+      "control": "changed-export-size",
+      "rejected": true,
+      "diagnostic": "export size differs: fixture.ndjson"
+    },
+    {
+      "control": "changed-export-content-same-size",
+      "rejected": true,
+      "diagnostic": "export hash differs: fixture.ndjson"
+    },
+    {
+      "control": "actual-mapped-libraries-captured",
+      "accepted": true,
+      "libraries": 17
+    },
+    {
+      "control": "actual-live-run-cannot-pass",
+      "rejected": true
+    }
+  ],
+  "initial_fixture_launch_note": "The first added tiny-run control lacked the local Git directory on PATH and stopped before verification; its log is preserved. The corrected environment matches the active run.",
+  "scope": "Transcript/configuration and small-file integrity controls, plus an actual pending-run gate. No full-export acceptance is claimed."
+}

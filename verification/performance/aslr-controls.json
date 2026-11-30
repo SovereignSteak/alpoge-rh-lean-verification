@@ -1,0 +1,70 @@
+[
+  {
+    "engine": "lean",
+    "module": "Valid",
+    "rc": 0,
+    "seconds": 3.140915498137474,
+    "output": "{\"accepted\":true,\"declarations\":1,\"engine\":\"lean\",\"module\":\"Valid\"}\n",
+    "command": [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+      "lean",
+      "Valid"
+    ]
+  },
+  {
+    "engine": "lean",
+    "module": "Invalid",
+    "rc": 1,
+    "seconds": 11.43910023290664,
+    "output": "uncaught exception: while replaying declaration 'controlInvalid':\n(kernel) declaration type mismatch, 'controlInvalid' has type\n  True\nbut it is expected to have type\n  False\n",
+    "command": [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+      "lean",
+      "Invalid"
+    ]
+  },
+  {
+    "engine": "lean4lean",
+    "module": "Valid",
+    "rc": 0,
+    "seconds": 3.9307044548913836,
+    "output": "{\"accepted\":true,\"declarations\":1,\"engine\":\"lean4lean\",\"module\":\"Valid\"}\n",
+    "command": [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+      "lean4lean",
+      "Valid"
+    ]
+  },
+  {
+    "engine": "lean4lean",
+    "module": "Invalid",
+    "rc": -6,
+    "seconds": 10.567826303653419,
+    "output": "PANIC at _private.Lean.Environment.0.Lean.EnvExtension.getStateImpl Lean.Environment:1375:4: invalid environment extension has been accessed\n",
+    "command": [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+      "lean4lean",
+      "Invalid"
+    ]
+  }
+]

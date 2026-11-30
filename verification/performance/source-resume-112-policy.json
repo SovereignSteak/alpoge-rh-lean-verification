@@ -1,0 +1,204 @@
+{
+  "changed_at": "2026-11-22T01:50:09.870755+00:00",
+  "state": "retained_after_observation",
+  "reason": "Repeated free-page holds left hundreds of ready builds and thousands of queued replays idle while three or four long builds continued at approximately one CPU each and free memory remained around 116\u2013119 GiB. Two held-only preflights deferred because automatic resumes happened during sampling. This hot policy adjustment applies to future pause/resume cycles without requiring the scheduler to remain paused.",
+  "before": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 120,
+    "hold": false
+  },
+  "after": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false
+  },
+  "memory_before": {
+    "free_gib": 108.59845352172852,
+    "inactive_gib": 104.29217529296875,
+    "laundry_gib": 72.89685821533203
+  },
+  "source_status_before": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T01:50:08.063588+00:00",
+    "elapsed_seconds": 29153.048423700035,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 58053,
+      "lean4lean_pass": 58006,
+      "build_pass": 64979,
+      "lean4lean_fail": 47
+    },
+    "ready_builds": 662,
+    "pending_checks": 36215,
+    "available_gib": 208.8,
+    "control": {
+      "jobs": 20,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": [
+      {
+        "pid": 61237,
+        "stage": "build",
+        "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ValuationLocalVolumes.OmVSDBwdHolds",
+        "seconds": 13.4
+      },
+      {
+        "pid": 61259,
+        "stage": "build",
+        "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ValuationLocalVolumes.OmVBadTOfFourX",
+        "seconds": 10.3
+      },
+      {
+        "pid": 61269,
+        "stage": "build",
+        "module": "Formalism.SharpRestriction.CuspSpanNormBounds.BruhatCellsKronecker.AbsPointwiseMonoConstant",
+        "seconds": 8.7
+      },
+      {
+        "pid": 61273,
+        "stage": "build",
+        "module": "Formalism.SharpRestriction.CuspSpanNormBounds.CayleyDegreeNondegeneracy.GenericCountAllConstants",
+        "seconds": 8.2
+      },
+      {
+        "pid": 61288,
+        "stage": "build",
+        "module": "Formalism.SharpRestriction.CuspSpanNormBounds.CayleyDegreeNondegeneracy.GluingMassOfFibreStructure",
+        "seconds": 6.6
+      },
+      {
+        "pid": 61292,
+        "stage": "build",
+        "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.GramSchmidtFrames.PartEq",
+        "seconds": 6.1
+      },
+      {
+        "pid": 61303,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FlagMeasures.LatticeSeenInDefiniteSpaceDetRankIndex",
+        "seconds": 4.1
+      },
+      {
+        "pid": 61304,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FlagMeasures.LatticeSeenInDefiniteSpaceDetRankIndex",
+        "seconds": 4.1
+      },
+      {
+        "pid": 61308,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsCentralCircleDistinctGradedEigen",
+        "seconds": 3.6
+      },
+      {
+        "pid": 61309,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsCentralCircleDistinctGradedEigen",
+        "seconds": 3.6
+      },
+      {
+        "pid": 61310,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsGeneratorPowFractionalIdealNonarchSize",
+        "seconds": 3.6
+      },
+      {
+        "pid": 61322,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsGeneratorPowFractionalIdealNonarchSize",
+        "seconds": 3.0
+      },
+      {
+        "pid": 61325,
+        "stage": "build",
+        "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.IrreducibleFinrankOne.IrrOfFinrankOne",
+        "seconds": 2.5
+      },
+      {
+        "pid": 61326,
+        "stage": "build",
+        "module": "Formalism.SharpRestriction.CuspSpanNormBounds.CayleyDegreeNondegeneracy.HypothesesNumericalConsequences",
+        "seconds": 2.5
+      },
+      {
+        "pid": 61330,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsMatrixUnitStableSubspaceOfExtremalStatement",
+        "seconds": 2.0
+      },
+      {
+        "pid": 61331,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsMatrixUnitStableSubspaceOfExtremalStatement",
+        "seconds": 2.0
+      },
+      {
+        "pid": 61335,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FlagMeasures.BesselAmplitudeIndependentOfQuotientMeasure",
+        "seconds": 1.5
+      },
+      {
+        "pid": 61336,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FlagMeasures.BesselAmplitudeIndependentOfQuotientMeasure",
+        "seconds": 1.5
+      },
+      {
+        "pid": 61339,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsIsNonarchimedeanLocalField",
+        "seconds": 1.0
+      },
+      {
+        "pid": 61340,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsIsNonarchimedeanLocalField",
+        "seconds": 1.0
+      }
+    ]
+  },
+  "guard_identity": {
+    "started": "2026-11-22T00:47:41.610432+00:00",
+    "pid": 39566,
+    "process_identity": "Sat Nov 21 18:47:41 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 2
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "deferred_preflights": {
+    "source-resume-112-change.json": "51869a5cee63f730b2ad8e532f25565c62bc66238e9a431109193a4d518983f7",
+    "source-resume-112-trial-2.json": "1f99bde93a458acfb44cda2dbffeb8d06405b635002faf60a284aa2c5086aaca"
+  },
+  "scope": "Scheduling only; unchanged stop threshold, concurrency caps, compiler, proof checker, inputs, and frozen scheduler. Free-memory thresholds do not guarantee OOM prevention.",
+  "applied_at": "2026-11-22T01:50:17.368325+00:00",
+  "application_observed_at": "2026-11-22T01:50:17.387266+00:00",
+  "effective_control": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "memory_reserve_gib": 200,
+    "launch_batch": 4
+  },
+  "observation_summary_sha256": "538e9acabfa7d8ccf2007b9d060405a9249cae0d8ad4c6bd2fbd5c35f6017453",
+  "decision": "Retain restart threshold 112 GiB with cap 20, 12 replay slots, batch four, combined reserve 200 GiB and stop threshold 96 GiB. This window sustained source progress with no new failure counters. Different module mixes preclude a causal speedup claim; these measurements do not guarantee future memory safety or establish a full-proof result."
+}

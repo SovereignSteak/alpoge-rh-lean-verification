@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-11-22T00:46:48.926127+00:00",
+  "accepted": true,
+  "scope": "Scheduling controls only; no proof acceptance or OOM guarantee.",
+  "old_guard_sha256": "911378e3f32e5179969c1cd985d8d8ba7b1d543f17fb84ee0899ac18e2d5db2c",
+  "guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+  "test_sha256": "60079db57a9f81b72f3a3fb11715d43f027dd3dff8b34ca0bcf5985e637779af",
+  "only_changes": "Module docstring and maximum permitted launch batch from two to four.",
+  "hysteresis_cases": [
+    {
+      "free_gib": 127,
+      "previously_held": true,
+      "held": false,
+      "control": {
+        "jobs": 32,
+        "check_jobs": 16,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 105,
+      "previously_held": false,
+      "held": false,
+      "control": {
+        "jobs": 32,
+        "check_jobs": 16,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 95,
+      "previously_held": false,
+      "held": true,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 16,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 119,
+      "previously_held": true,
+      "held": true,
+      "control": {
+        "jobs": 0,
+        "check_jobs": 16,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "free_gib": 120,
+      "previously_held": true,
+      "held": false,
+      "control": {
+        "jobs": 32,
+        "check_jobs": 16,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    }
+  ],
+  "manual_hold_passed": true,
+  "invalid_policies_rejected": 8,
+  "invalid_memory_observations_rejected": 2,
+  "actual_memory_counters": {
+    "free_gib": 103.62437438964844,
+    "inactive_gib": 102.24561309814453,
+    "laundry_gib": 72.8630599975586
+  }
+}

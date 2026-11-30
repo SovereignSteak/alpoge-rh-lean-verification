@@ -1,0 +1,28 @@
+{
+  "reviewed_at": "2026-11-25T12:41:12.758661+00:00",
+  "kind": "paranoid-exit-source-monitor-handover",
+  "paranoid_result_sha256": "24825b9b4201c7a923b2c9075bfc559189e8680f301816780846079b6bf6779d",
+  "paranoid_terminal_receipt_sha256": "4b86540168c2183b3954113a4a2230cb6cba4bf022201340a0fafbab8a4fcb0e",
+  "stopped_monitor_file": "monitor-20261125T1235-poststop.json",
+  "stopped_monitor_sha256": "e7a79a20223d70245ade0ac158bc48dbddc53da6b252d8e86c2da45276252634",
+  "source_session_handle_poll": {
+    "session_id": 96035,
+    "session_live": false,
+    "exit_code": 0,
+    "qualification": "The tool session handle closed; it is not the source scheduler process."
+  },
+  "source_status": {
+    "state": "running",
+    "pid": 17368,
+    "counts": {
+      "lean_pass": 177891,
+      "lean4lean_pass": 177842,
+      "build_pass": 166708,
+      "lean4lean_fail": 48,
+      "lean4lean-high_pass": 5
+    }
+  },
+  "live_source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+  "live_guard_identity": "Sun Nov 22 17:49:13 2026 python3.12",
+  "decision": "Do not restart the live source scheduler. The previous monitor stopped on the expected paranoid PID exit and a stale session-handle poll; continue with a read-only monitor pinned to the live source and guard process identities. The paranoid post-exit audit is accepted separately."
+}

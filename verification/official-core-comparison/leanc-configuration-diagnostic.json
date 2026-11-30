@@ -1,0 +1,41 @@
+{
+  "recorded_at": "2026-11-21T18:48:48.149961+00:00",
+  "rc": 0,
+  "result": {
+    "accepted_diagnostic": true,
+    "changed_declarations": 1,
+    "declarations": 5,
+    "local_compiler_literal": "/usr/bin/cc",
+    "official_compiler_literal": "ROOT/bin/clang",
+    "scope": "Exact ConstantInfo comparison after only this in-memory string-literal substitution. No file changed; this is not a proof check."
+  },
+  "source_sha256": "92bf01c7e1f907b6d99f33fff859d8a4760fe91c5ced85ffd4c361fc88fe3d19",
+  "log_sha256": "dfde09acb322e1e2097a00fafa7421f7485c6af544b9e6a2842291d4968e3fea",
+  "command": [
+    "/usr/bin/proccontrol",
+    "-m",
+    "aslr",
+    "-s",
+    "disable",
+    "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+    "-j1",
+    "--run",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/CompareLeancConfiguration.lean",
+    "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/lib/lean/Leanc.olean",
+    "/tmp/grh-verify/official-lean433/reference/Leanc.olean"
+  ],
+  "input_files": [
+    {
+      "side": "local",
+      "path": "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/lib/lean/Leanc.olean",
+      "sha256": "168031126e966be3623b7a5e60173b0f60b806ee0c0003bd200bc9a51d570476"
+    },
+    {
+      "side": "official",
+      "path": "/tmp/grh-verify/official-lean433/reference/Leanc.olean",
+      "sha256": "4dfbe6dc6e56c6d4273cd4d9d9cf392c259be4fb8d02b60eb8a804061791422e"
+    }
+  ],
+  "input_files_match_full_comparison": true,
+  "note": "The original all-module comparison remains a mismatch for Leanc. This diagnostic establishes that its only stored-declaration difference is the C compiler path string. Two earlier diagnostic compile errors occurred before comparison and their logs are retained. No source or artifact used by the active proof checks was changed."
+}

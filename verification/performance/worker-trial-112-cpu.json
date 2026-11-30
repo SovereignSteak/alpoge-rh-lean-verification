@@ -1,0 +1,13 @@
+{
+  "started": "2026-11-21T19:33:16.851606+00:00",
+  "finished": "2026-11-21T19:33:19.547775+00:00",
+  "command": [
+    "vmstat",
+    "-w",
+    "1",
+    "-c",
+    "3"
+  ],
+  "stdout": " procs    memory    page                      disks       faults       cpu\n r  b  w  avm  fre  flt  re  pi  po   fr   sr nda0 ada0   in   sy   cs us sy id\n111  0  0 6410858545152 22854430720 25003   7   0   0 25619 5139    0    0  235 60096 21525 71  1 27\n111  0  0 6406677897216 23174348800 4248508   0  30   0 3987723    0    0    4  138 5568942 11213 48 38 13\n113  0  0 6414440312832 16898887680 4651858   0  25   0 4349140    0    0    7  742 6286483 13882 55 32 12\n",
+  "interpretation": "The first data row is the boot-average sample; use subsequent one-second samples for current CPU activity. This is a resource observation, not a causal throughput comparison."
+}

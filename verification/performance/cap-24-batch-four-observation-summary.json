@@ -1,0 +1,20 @@
+{
+  "scope": "Three-minute observation with cap 24, 12 replay slots, batch four and unchanged memory thresholds. Operational evidence only.",
+  "raw_sha256": "98009e22dd4a1616dd29b78540fd0c1ccc0c6ad48a47aa0c9fcdbae35b97835f",
+  "first_time": "2026-11-22T00:55:02.263185+00:00",
+  "last_time": "2026-11-22T00:58:02.263224+00:00",
+  "memory_samples": 181,
+  "progress_samples": 19,
+  "minimum_free_gib": 89.7357177734375,
+  "maximum_sampled_workers": 24,
+  "new_hold_events": 13,
+  "held_seconds_from_events": 90.619896,
+  "count_deltas": {
+    "lean_pass": 143,
+    "lean4lean_pass": 143,
+    "build_pass": 143,
+    "lean4lean_fail": 0
+  },
+  "completed_stages_per_second": 2.3833328169445567,
+  "decision": "Cap 24 still produces frequent holds. Test cap 20 with the same 12 replay slots, batch four, and memory thresholds. If this fails to sustain progress, restore the earlier batch-two settings; do not continue tuning without a material resource-state change. These windows are not a controlled causal comparison."
+}

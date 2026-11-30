@@ -1,0 +1,171 @@
+{
+  "time": "2026-11-21T16:57:04.914424+00:00",
+  "commands": [
+    [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+      "-j1",
+      "--tstack=400000",
+      "-c",
+      "/tmp/grh-verify/duplicate-replay/CheckDuplicateTheorems.c",
+      "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/CheckDuplicateTheorems.lean"
+    ],
+    [
+      "cc",
+      "-c",
+      "-o",
+      "/tmp/grh-verify/duplicate-replay/CheckDuplicateTheorems.o",
+      "/tmp/grh-verify/duplicate-replay/CheckDuplicateTheorems.c",
+      "-I",
+      "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/include",
+      "-fstack-clash-protection",
+      "-ffp-contract=off",
+      "-fdata-sections",
+      "-ffunction-sections",
+      "-fPIC",
+      "-fvisibility=hidden",
+      "-Wno-unused-command-line-argument",
+      "-O3",
+      "-DNDEBUG",
+      "-DLEAN_EXPORTING"
+    ],
+    [
+      "cc",
+      "-o",
+      "/tmp/grh-verify/duplicate-replay/check-duplicates",
+      "@/tmp/grh-verify/duplicate-replay/check-duplicates.rsp"
+    ]
+  ],
+  "driver_sha256": "a9a2d68159e93480dce2e23b70eca79e37d3606be148b74c5a8a9205cb3bc99c",
+  "executable": "/tmp/grh-verify/duplicate-replay/check-duplicates",
+  "executable_sha256": "1817fe18b4821071745ac85e384b7ad2524b2717d1d6c499c387bdc1d98ac279",
+  "linked_existing_inputs": [
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Declaration.c.o.export",
+      "sha256": "c8311e941d433c91b0fcfcbc3708bd2767db06db9525e3361cb24cf807a8a5cf"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/List.c.o.export",
+      "sha256": "4fe7b89eb988513f6d90917ec576293b107e00bd4888bde62a4046ffa0f466d5"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Level.c.o.export",
+      "sha256": "c34045c3a528c705ea180dde6821fde0b427f0501151f192a45b086a754780b3"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/Tactic/OpenPrivate.c.o.export",
+      "sha256": "bd4fc43dd3e6a04384f9862f285f7605ba06ecaa195e782169135d50a10214de"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Environment/Basic.c.o.export",
+      "sha256": "97ed6ca8b547f1d28afdeff9add4985bee9e9081d0aa49717dcddbfa6c0b7d10"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Expr.c.o.export",
+      "sha256": "5c1898945456f9a745aa013b3e7f4a25d0409f56246e5e56c01ade53a21153ea"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Instantiate.c.o.export",
+      "sha256": "725f4f6fc017f26c1bedaf0321ab8787b2b1adc3e3c87ac73fe81aa1b7308717"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/LocalContext.c.o.export",
+      "sha256": "14bdade51baf86051825dd98feb7617555c82d39372fc7499b6d8223a1aabbdc"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Quot.c.o.export",
+      "sha256": "ff552891e9ce36b1e376e756d508651e024310a532be247406354a51b2c98b43"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Inductive/Reduce.c.o.export",
+      "sha256": "b46eab450f4b7fb2f3458c86f63b8588ae5a6212fee0c392e76aab20e42ace5b"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/ForEachExprV.c.o.export",
+      "sha256": "61821347cce80b25c8b10361b5a27bdc7b30227f220f971fece372c98cdb31f2"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/Tactic/Lint/Basic.c.o.export",
+      "sha256": "9459e6cfa00d2f2bf969799241a7aa3b2c9f3027d8090d085b7eb3d14a56cf8c"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/Tactic/Lint/Misc.c.o.export",
+      "sha256": "3ce0d1e49dd3444713ce789d06bfa5ce772a5135e969c734f45e904bb890b3ad"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/Tactic/SeqFocus.c.o.export",
+      "sha256": "167a4c122606701dc724280c842ea462acd8b557592fb9255daaf64398a47e60"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/Util/Panic.c.o.export",
+      "sha256": "9c9c0fc3d1d438fc80fb101ac5862f9a970a01a488ea0c3bd2c8dc6450d93b3b"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/Data/UnionFind/Basic.c.o.export",
+      "sha256": "b53e4ca501a2997e6c4d493eb411f5e115b072dd454a48d208a5246df7819928"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/PtrEq.c.o.export",
+      "sha256": "9e1b2655d60c6561e13151a35094833321bb7ee1ece9cfa9952003eb78807cb7"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/EquivManager.c.o.export",
+      "sha256": "47e5de3f61f953cc9d8a78fe888f02040acd7ef4478b43130548a1d5ff1c780c"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/FuelConfig.c.o.export",
+      "sha256": "fb3b82a6a4fd665d200878d286a4ff89f4edcef2767e4f0545f7de00fde3a73a"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/TypeChecker.c.o.export",
+      "sha256": "7f08b49b3c522f58a86a282b9b5db2d07b84fbf15c72fae8b183a84dea781960"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/CodeAction/Deprecated.c.o.export",
+      "sha256": "9e7c7c816c843e03a769d87283dfef6a2a350b9a4cfbc9dfaa0d003222448155"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/Tactic/Alias.c.o.export",
+      "sha256": "906e8f35e3add38770e663d618d9da7a0e250eab88ca4f805dfdf4bd678f0e18"
+    },
+    {
+      "path": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/ir/Batteries/Data/List/Basic.c.o.export",
+      "sha256": "342d916e67cd9f46ef0206a33d266a22adc14750f5c688e0ad87842b922f2008"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Inductive/Add.c.o.export",
+      "sha256": "6ae184892d2a4295209d22f516e06ddae7d3da1bfe6e58bb15b8f10124315fc5"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Primitive.c.o.export",
+      "sha256": "efe889114122f49be88b660429329a4e5c586a24be6198b0e7a4a1757f59cde2"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Environment.c.o.export",
+      "sha256": "17d6d11912e6e38563f7ea0fcf3625407d61c6f8009f6c426eabf45d7826b332"
+    },
+    {
+      "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/ir/Lean4Lean/Replay.c.o.export",
+      "sha256": "160a04e72d73c33528ed15a3a90d0b1f0a0c747ad6efe4c43eed2da0f7eb8efe"
+    },
+    {
+      "path": "/usr/local/lib/libgmp.so",
+      "sha256": "b9b7d294de081070def56a55be2d89b5f9c06d78ef0587b01d1f17c7a72457c4"
+    },
+    {
+      "path": "/usr/lib/libssl.so",
+      "sha256": "cd473b955543d43759b8c09218d4d0b9b9c9c78024bf93d1a8e049db18dca1d2"
+    },
+    {
+      "path": "/usr/lib/libcrypto.so",
+      "sha256": "3657f50b377e37b3c2f382e0491d7c6f2baf0e99d059406ab43c53d76bfa7266"
+    }
+  ],
+  "original_checker_sha256": "1f05375981d6c0aa991c2587048d894f84f54b43a0296e0f4f8e61d10b209783",
+  "toolchain": "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1",
+  "note": "Only the new driver object is compiled. Existing lean4lean checking-engine and dependency objects are linked unchanged."
+}

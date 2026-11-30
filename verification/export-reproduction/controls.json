@@ -1,0 +1,329 @@
+{
+  "finished": "2026-11-21T18:56:48.405947+00:00",
+  "passed": true,
+  "control_driver_sha256": "ab7b1c8f3ac28f51f45aa3da591d50702841df1c1129943523c49452b9376de5",
+  "exporter_sha256": "d6e6efdbb41bd4f026076bd1cb814c2026893e977079d84013b696633083a236",
+  "native_checker_sha256": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a",
+  "fingerprint_tool_sha256": "b0bf29d6e1d07e6c5276bb291ff3e50dc7fe4a839aed443858ce3df0afeca02b",
+  "variants": [
+    {
+      "label": "tree",
+      "source_sha256": "1ddc28b5d6c095bf8552161a15fcc9f23d6903094d49bf6ac5769e090c4d450e",
+      "artifact_sha256": "d51ed6ecaac880f43a7c561cad9e7432eb0dde399c763e26bede290211b5eee5",
+      "fingerprint": {
+        "file": "/tmp/grh-verify/export-reproduction/controls/tree/fixture.ndjson",
+        "bytes": 14431,
+        "sha256": "dc409371a1d2f0ff30e41eaf5f0488f45d9b2820208fd8f725f184d63f9faaee",
+        "header_bytes": 133,
+        "header_utf8": "{\"meta\":{\"exporter\":{\"name\":\"lean4export\",\"version\":\"3.1.0\"},\"format\":{\"version\":\"3.1.0\"},\"lean\":{\"githash\":\"\",\"version\":\"4.33.1\"}}}\n",
+        "metadata": {
+          "meta": {
+            "exporter": {
+              "name": "lean4export",
+              "version": "3.1.0"
+            },
+            "format": {
+              "version": "3.1.0"
+            },
+            "lean": {
+              "githash": "",
+              "version": "4.33.1"
+            }
+          }
+        },
+        "payload_bytes": 14298,
+        "payload_sha256": "8c1b1526d077217fdb6e50cc40e323a063a106ca520dfac3271d465a1bdf0833",
+        "mtime_ns": 1795287402307197000,
+        "inode": 2250090
+      }
+    },
+    {
+      "label": "alternate-package",
+      "source_sha256": "1ddc28b5d6c095bf8552161a15fcc9f23d6903094d49bf6ac5769e090c4d450e",
+      "artifact_sha256": "588ff580eb71462dc689edaa60f018728676205c06bdd4cddeea27a6e8f6d71a",
+      "fingerprint": {
+        "file": "/tmp/grh-verify/export-reproduction/controls/alternate-package/fixture.ndjson",
+        "bytes": 14431,
+        "sha256": "dc409371a1d2f0ff30e41eaf5f0488f45d9b2820208fd8f725f184d63f9faaee",
+        "header_bytes": 133,
+        "header_utf8": "{\"meta\":{\"exporter\":{\"name\":\"lean4export\",\"version\":\"3.1.0\"},\"format\":{\"version\":\"3.1.0\"},\"lean\":{\"githash\":\"\",\"version\":\"4.33.1\"}}}\n",
+        "metadata": {
+          "meta": {
+            "exporter": {
+              "name": "lean4export",
+              "version": "3.1.0"
+            },
+            "format": {
+              "version": "3.1.0"
+            },
+            "lean": {
+              "githash": "",
+              "version": "4.33.1"
+            }
+          }
+        },
+        "payload_bytes": 14298,
+        "payload_sha256": "8c1b1526d077217fdb6e50cc40e323a063a106ca520dfac3271d465a1bdf0833",
+        "mtime_ns": 1795287404350002000,
+        "inode": 848844
+      }
+    },
+    {
+      "label": "changed-definition",
+      "source_sha256": "2934f0aafe7a214c8c7a318a40100891c3a33c006ab07bad1bd962c840f4c4f7",
+      "artifact_sha256": "ebb14b53b98ccf3d7cd205c91ac196707b00e7b3bc5848a419035c4fe69a4257",
+      "fingerprint": {
+        "file": "/tmp/grh-verify/export-reproduction/controls/changed-definition/fixture.ndjson",
+        "bytes": 14431,
+        "sha256": "21e64155499b5f21e2475be87f353566723d045462cd1d71548b6edbc5185ee9",
+        "header_bytes": 133,
+        "header_utf8": "{\"meta\":{\"exporter\":{\"name\":\"lean4export\",\"version\":\"3.1.0\"},\"format\":{\"version\":\"3.1.0\"},\"lean\":{\"githash\":\"\",\"version\":\"4.33.1\"}}}\n",
+        "metadata": {
+          "meta": {
+            "exporter": {
+              "name": "lean4export",
+              "version": "3.1.0"
+            },
+            "format": {
+              "version": "3.1.0"
+            },
+            "lean": {
+              "githash": "",
+              "version": "4.33.1"
+            }
+          }
+        },
+        "payload_bytes": 14298,
+        "payload_sha256": "00029069f8f79998685323e8d78be80fecf4b082ecc679d4aec657b23a250392",
+        "mtime_ns": 1795287406657704000,
+        "inode": 843652
+      }
+    }
+  ],
+  "commands": [
+    {
+      "label": "tree-compile",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--setup",
+        "/tmp/grh-verify/export-reproduction/controls/tree/setup.json",
+        "-o",
+        "/tmp/grh-verify/export-reproduction/controls/tree/Fixture.olean",
+        "/tmp/grh-verify/export-reproduction/controls/tree/Fixture.lean"
+      ],
+      "rc": 0,
+      "seconds": 0.7316387286409736,
+      "log": "/tmp/grh-verify/export-reproduction/controls/tree-compile.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lean_path": null
+    },
+    {
+      "label": "tree-export",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-verify/export-reproduction/lean4export-15f6055e299ad5b89345e533cc2192f4cc00f659/.lake/build/bin/lean4export",
+        "Fixture",
+        "--",
+        "Quot",
+        "Quot.mk",
+        "Quot.lift",
+        "Quot.ind",
+        "sourceExportProof",
+        "sourceExportSentinel"
+      ],
+      "rc": 0,
+      "seconds": 1.1564219631254673,
+      "log": "/tmp/grh-verify/export-reproduction/controls/tree-export.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lean_path": "/tmp/grh-verify/export-reproduction/controls/tree"
+    },
+    {
+      "label": "tree-native",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/export-reproduction/controls/tree/fixture.ndjson"
+      ],
+      "rc": 0,
+      "seconds": 0.14597429521381855,
+      "log": "/tmp/grh-verify/export-reproduction/controls/tree-native.log",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+      "lean_path": null
+    },
+    {
+      "label": "alternate-package-compile",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--setup",
+        "/tmp/grh-verify/export-reproduction/controls/alternate-package/setup.json",
+        "-o",
+        "/tmp/grh-verify/export-reproduction/controls/alternate-package/Fixture.olean",
+        "/tmp/grh-verify/export-reproduction/controls/alternate-package/Fixture.lean"
+      ],
+      "rc": 0,
+      "seconds": 0.6695055030286312,
+      "log": "/tmp/grh-verify/export-reproduction/controls/alternate-package-compile.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lean_path": null
+    },
+    {
+      "label": "alternate-package-export",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-verify/export-reproduction/lean4export-15f6055e299ad5b89345e533cc2192f4cc00f659/.lake/build/bin/lean4export",
+        "Fixture",
+        "--",
+        "Quot",
+        "Quot.mk",
+        "Quot.lift",
+        "Quot.ind",
+        "sourceExportProof",
+        "sourceExportSentinel"
+      ],
+      "rc": 0,
+      "seconds": 1.2974720736965537,
+      "log": "/tmp/grh-verify/export-reproduction/controls/alternate-package-export.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lean_path": "/tmp/grh-verify/export-reproduction/controls/alternate-package"
+    },
+    {
+      "label": "alternate-package-native",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/export-reproduction/controls/alternate-package/fixture.ndjson"
+      ],
+      "rc": 0,
+      "seconds": 0.14160880912095308,
+      "log": "/tmp/grh-verify/export-reproduction/controls/alternate-package-native.log",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+      "lean_path": null
+    },
+    {
+      "label": "changed-definition-compile",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--setup",
+        "/tmp/grh-verify/export-reproduction/controls/changed-definition/setup.json",
+        "-o",
+        "/tmp/grh-verify/export-reproduction/controls/changed-definition/Fixture.olean",
+        "/tmp/grh-verify/export-reproduction/controls/changed-definition/Fixture.lean"
+      ],
+      "rc": 0,
+      "seconds": 0.717154293321073,
+      "log": "/tmp/grh-verify/export-reproduction/controls/changed-definition-compile.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lean_path": null
+    },
+    {
+      "label": "changed-definition-export",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-verify/export-reproduction/lean4export-15f6055e299ad5b89345e533cc2192f4cc00f659/.lake/build/bin/lean4export",
+        "Fixture",
+        "--",
+        "Quot",
+        "Quot.mk",
+        "Quot.lift",
+        "Quot.ind",
+        "sourceExportProof",
+        "sourceExportSentinel"
+      ],
+      "rc": 0,
+      "seconds": 1.4103675000369549,
+      "log": "/tmp/grh-verify/export-reproduction/controls/changed-definition-export.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lean_path": "/tmp/grh-verify/export-reproduction/controls/changed-definition"
+    },
+    {
+      "label": "changed-definition-native",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/export-reproduction/controls/changed-definition/fixture.ndjson"
+      ],
+      "rc": 0,
+      "seconds": 0.14745246525853872,
+      "log": "/tmp/grh-verify/export-reproduction/controls/changed-definition-native.log",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+      "lean_path": null
+    },
+    {
+      "label": "missing-target",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-verify/export-reproduction/lean4export-15f6055e299ad5b89345e533cc2192f4cc00f659/.lake/build/bin/lean4export",
+        "Fixture",
+        "--",
+        "missingExportTarget"
+      ],
+      "rc": -6,
+      "seconds": 1.1193248415365815,
+      "log": "/tmp/grh-verify/export-reproduction/controls/missing-target.log",
+      "log_sha256": "f837f3197362f9387afa24331a02bd6eeff2380655c171d0488d1a2e230ae401",
+      "lean_path": "/tmp/grh-verify/export-reproduction/controls/tree"
+    }
+  ],
+  "missing_target_rc": -6,
+  "metadata_only_fingerprint": {
+    "file": "/tmp/grh-verify/export-reproduction/controls/metadata-only.ndjson",
+    "bytes": 14471,
+    "sha256": "96300948df3de8cf4f10038052f7a78b64304cd76a056f4f6dcbad8c24ca3198",
+    "header_bytes": 173,
+    "header_utf8": "{\"meta\":{\"exporter\":{\"name\":\"lean4export\",\"version\":\"3.1.0\"},\"format\":{\"version\":\"3.1.0\"},\"lean\":{\"githash\":\"819816b2e0a3bf405af45ae5c7af2491d8f5bee6\",\"version\":\"4.33.1\"}}}\n",
+    "metadata": {
+      "meta": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+          "version": "4.33.1"
+        }
+      }
+    },
+    "payload_bytes": 14298,
+    "payload_sha256": "8c1b1526d077217fdb6e50cc40e323a063a106ca520dfac3271d465a1bdf0833",
+    "mtime_ns": 1795287408065772000,
+    "inode": 2243122
+  },
+  "scope": "Small controls: different package metadata preserves identical export bytes; changed definition changes the payload; missing target fails; all three valid exports pass the native kernel. Not a result for the submitted proof."
+}

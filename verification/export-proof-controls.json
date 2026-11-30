@@ -1,0 +1,94 @@
+[
+  {
+    "engine": "lean436",
+    "name": "valid",
+    "command": [
+      "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+      "--from-export",
+      "/tmp/grh-verify/comparator-smoke/Solution.export"
+    ],
+    "rc": 0,
+    "expected_rc": 0,
+    "seconds": 1.410362096503377,
+    "log": "lean436-proof-control-valid.log",
+    "input_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+    "checker_sha256": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a"
+  },
+  {
+    "engine": "lean436",
+    "name": "invalid",
+    "command": [
+      "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+      "--from-export",
+      "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson"
+    ],
+    "rc": 1,
+    "expected_rc": 1,
+    "seconds": 0.635775807313621,
+    "log": "lean436-proof-control-invalid.log",
+    "input_sha256": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+    "checker_sha256": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a"
+  },
+  {
+    "engine": "paranoid",
+    "name": "valid",
+    "command": [
+      "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+      "--from-export",
+      "/tmp/grh-verify/comparator-smoke/Solution.export"
+    ],
+    "rc": 0,
+    "expected_rc": 0,
+    "seconds": 1.4162361891940236,
+    "log": "paranoid-proof-control-valid.log",
+    "input_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+    "checker_sha256": "e467b4f90bc757d8f1cfeea3cd0a6ca588ca6924fa33e936df4c5c9138b2c726"
+  },
+  {
+    "engine": "paranoid",
+    "name": "invalid",
+    "command": [
+      "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+      "--from-export",
+      "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson"
+    ],
+    "rc": 1,
+    "expected_rc": 1,
+    "seconds": 0.13216449040919542,
+    "log": "paranoid-proof-control-invalid.log",
+    "input_sha256": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+    "checker_sha256": "e467b4f90bc757d8f1cfeea3cd0a6ca588ca6924fa33e936df4c5c9138b2c726"
+  },
+  {
+    "engine": "con-leche",
+    "name": "valid",
+    "command": [
+      "/tmp/grh-verify/con-leche-5dc36dc1/.lake/build/bin/con-leche",
+      "--verified",
+      "--jobs=4",
+      "/tmp/grh-verify/comparator-smoke/Solution.export"
+    ],
+    "rc": 0,
+    "expected_rc": 0,
+    "seconds": 1.0646672332659364,
+    "log": "con-leche-proof-control-valid.log",
+    "input_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+    "checker_sha256": "38e0808126b6364fc42ad7706798b04d28b2dda62e2d9582e64fd18c35e9ddfc"
+  },
+  {
+    "engine": "con-leche",
+    "name": "invalid",
+    "command": [
+      "/tmp/grh-verify/con-leche-5dc36dc1/.lake/build/bin/con-leche",
+      "--verified",
+      "--jobs=4",
+      "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson"
+    ],
+    "rc": 1,
+    "expected_rc": 1,
+    "seconds": 0.30587058886885643,
+    "log": "con-leche-proof-control-invalid.log",
+    "input_sha256": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+    "checker_sha256": "38e0808126b6364fc42ad7706798b04d28b2dda62e2d9582e64fd18c35e9ddfc"
+  }
+]

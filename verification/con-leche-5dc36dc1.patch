@@ -1,0 +1,10 @@
+--- a/lakefile.lean
++++ b/lakefile.lean
+@@ -3,6 +3,7 @@
+ open System Lake DSL
+ 
+ package «con-leche» where
++  moreLeanArgs := #["-j1"]
+   testDriver := "ConLecheTests"
+ 
+ -- NO DEPENDENCIES (task #207).  The package requires nothing: the

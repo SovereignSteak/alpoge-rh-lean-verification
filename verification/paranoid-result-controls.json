@@ -1,0 +1,97 @@
+{
+  "checked_at": "2026-11-21T22:28:31.432926+00:00",
+  "accepted": true,
+  "scope": "Evidence-reader controls only; the full paranoid replay remains pending.",
+  "tool_sha256": "5b6e0bec9651f64924db0eb0dd0b89ca5631ba393020525f0f231459fd367d9f",
+  "control_script_sha256": "b8e3f472152ff18ac3f759fd68b488d16fc539d482c0805b14610a2d4ab69179",
+  "controls": [
+    {
+      "control": "synthetic_terminal_receipt_with_actual_small_valid_log",
+      "accepted": true
+    },
+    {
+      "control": "actual_live_receipt",
+      "rejected": true,
+      "reason": "paranoid replay has no successful terminal receipt"
+    },
+    {
+      "control": "nonzero_exit",
+      "rejected": true,
+      "reason": "paranoid replay has no successful terminal receipt"
+    },
+    {
+      "control": "signal_exit",
+      "rejected": true,
+      "reason": "paranoid replay has no successful terminal receipt"
+    },
+    {
+      "control": "changed_input",
+      "rejected": true,
+      "reason": "paranoid wrapper reports changed inputs"
+    },
+    {
+      "control": "changed_checker",
+      "rejected": true,
+      "reason": "paranoid wrapper reports changed inputs"
+    },
+    {
+      "control": "wrong_pid",
+      "rejected": true,
+      "reason": "terminal receipt belongs to a different process"
+    },
+    {
+      "control": "wrong_checker_hash",
+      "rejected": true,
+      "reason": "paranoid checker differs from the controlled executable"
+    },
+    {
+      "control": "wrong_command",
+      "rejected": true,
+      "reason": "unexpected paranoid replay command"
+    },
+    {
+      "control": "terminal_before_runtime_observation",
+      "rejected": true,
+      "reason": "terminal timestamps do not cover the runtime observation"
+    },
+    {
+      "control": "empty_log",
+      "rejected": true,
+      "reason": "missing, repeated, or unexpected paranoid acceptance transcript"
+    },
+    {
+      "control": "invalid_proof_log",
+      "rejected": true,
+      "reason": "missing, repeated, or unexpected paranoid acceptance transcript"
+    },
+    {
+      "control": "duplicate_acceptance",
+      "rejected": true,
+      "reason": "missing, repeated, or unexpected paranoid acceptance transcript"
+    },
+    {
+      "control": "acceptance_then_quotient_rejection",
+      "rejected": true,
+      "reason": "missing, repeated, or unexpected paranoid acceptance transcript"
+    },
+    {
+      "control": "different_export",
+      "rejected": true,
+      "reason": "terminal receipt refers to a different proof export"
+    },
+    {
+      "control": "actual_live_process_without_wait",
+      "rc": 1,
+      "status": {
+        "state": "waiting",
+        "updated": "2026-11-21T22:28:31.278050+00:00",
+        "live_original_pids": [
+          "17670",
+          "17650"
+        ],
+        "accepted": false
+      },
+      "final_receipt_created": false
+    }
+  ]
+}

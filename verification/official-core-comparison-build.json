@@ -1,0 +1,72 @@
+{
+  "built_at": "2026-11-21T18:41:21.512295+00:00",
+  "commands": [
+    [
+      "/usr/bin/proccontrol",
+      "-m",
+      "aslr",
+      "-s",
+      "disable",
+      "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+      "-j1",
+      "-c",
+      "/tmp/grh-verify/official-lean433/comparison-build/CompareCacheDeclarations.c",
+      "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/CompareCacheDeclarations.lean"
+    ],
+    [
+      "cc",
+      "-c",
+      "-O3",
+      "-DNDEBUG",
+      "-DLEAN_EXPORTING",
+      "-fPIC",
+      "-ffp-contract=off",
+      "-fdata-sections",
+      "-ffunction-sections",
+      "-I",
+      "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/include",
+      "-o",
+      "/tmp/grh-verify/official-lean433/comparison-build/compare.o",
+      "/tmp/grh-verify/official-lean433/comparison-build/CompareCacheDeclarations.c"
+    ],
+    [
+      "cc",
+      "-o",
+      "/tmp/grh-verify/official-lean433/comparison-build/compare",
+      "@/tmp/grh-verify/official-lean433/comparison-build/link.rsp"
+    ]
+  ],
+  "frozen_inputs": {
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/CompareCacheDeclarations.lean": "a4d2204fddfac0ae5a4ec669cc449c4513a9daead91de372d215e0f74d56ce23",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/build-core-comparison.py": "413663d9502c057b9ea46d7bf0b9c2db64010d7ea74307f7f527eb7eb2b1f9b4",
+    "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real": "757f84002bf686a6ab761f972cd789406a88c918e01c1cd652210b8289d5bf5b",
+    "/tmp/grh-verify/duplicate-replay/check-duplicates.rsp": "5d67e60ddec28710560854e4ae786d9165c75a2418fa2d8088dc48a1cc03b802"
+  },
+  "link_arguments": [
+    "/tmp/grh-verify/official-lean433/comparison-build/compare.o",
+    "-L",
+    "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/lib/lean",
+    "-Wl,--start-group",
+    "-lleancpp",
+    "-lLean",
+    "-Wl,--end-group",
+    "-lStd",
+    "-Wl,--start-group",
+    "-lInit",
+    "-lleanrt",
+    "-Wl,--end-group",
+    "-lstdc++",
+    "-lLake",
+    "/usr/local/lib/libgmp.so",
+    "-L/tmp/grh-tools/local/lib",
+    "-luv",
+    "/usr/lib/libssl.so",
+    "/usr/lib/libcrypto.so",
+    "-Wl,--gc-sections",
+    "-lm",
+    "-pthread"
+  ],
+  "executable": "/tmp/grh-verify/official-lean433/comparison-build/compare",
+  "executable_sha256": "945628d3ee10e7c140b6f2bc3d14e97dcbec9e83c1e570e46565fc4dd9275fd1",
+  "scope": "Unchanged CompareCacheDeclarations source; no lean4lean/checker objects linked."
+}

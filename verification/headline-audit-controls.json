@@ -1,0 +1,134 @@
+{
+  "checked_at": "2026-11-21T23:56:46.318128+00:00",
+  "passed": true,
+  "driver_sha256": "c8835a05c3011d86ab55be66f9669daad1c1eaf56162c361245896a85999ecf7",
+  "controls": [
+    {
+      "control": "ample-free-memory",
+      "ready": true
+    },
+    {
+      "control": "exact-free-threshold",
+      "ready": true
+    },
+    {
+      "control": "inactive-pages-do-not-satisfy-free-floor",
+      "ready": false
+    },
+    {
+      "control": "available-floor-still-applies",
+      "ready": false
+    },
+    {
+      "control": "negative-observation",
+      "rejected": true
+    },
+    {
+      "control": "nan-observation",
+      "rejected": true
+    },
+    {
+      "control": "infinite-threshold",
+      "rejected": true
+    },
+    {
+      "control": "zero-threshold",
+      "rejected": true
+    },
+    {
+      "control": "statement-axiom-and-build-evidence-functions-unchanged",
+      "accepted": true
+    },
+    {
+      "control": "actual-five-bindings-and-printed-axioms",
+      "accepted": true
+    },
+    {
+      "control": "actual-direct-trace-agrees",
+      "accepted": true
+    },
+    {
+      "control": "actual-wrong-statement-binding",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "control": "missing-printed-target",
+      "rejected": true,
+      "diagnostic": "unexpected or repeated axiom report: otherTarget"
+    },
+    {
+      "control": "repeated-printed-target",
+      "rejected": true,
+      "diagnostic": "unexpected or repeated axiom report: riemannHypothesis"
+    },
+    {
+      "control": "forbidden-printed-axiom",
+      "rejected": true,
+      "diagnostic": "forbidden or duplicate axioms for riemannHypothesis: ['sorryAx']"
+    },
+    {
+      "control": "trace-missing-target",
+      "rejected": true,
+      "diagnostic": "direct trace lacks a unique result for every target"
+    },
+    {
+      "control": "trace-cached-extension-used",
+      "rejected": true,
+      "diagnostic": "direct axiom trace did not accept the required module independently"
+    },
+    {
+      "control": "trace-claims-wrong-module",
+      "rejected": true,
+      "diagnostic": "direct axiom trace did not accept the required module independently"
+    },
+    {
+      "control": "trace-disagrees-with-printed-axioms",
+      "rejected": true,
+      "diagnostic": "axiom traces disagree or fail: riemannHypothesis"
+    },
+    {
+      "control": "trace-forbidden-axiom-under-success-flag",
+      "rejected": true,
+      "diagnostic": "axiom traces disagree or fail: riemannHypothesis"
+    },
+    {
+      "control": "trace-extra-environment-axiom",
+      "rejected": true,
+      "diagnostic": "environment axiom inventory differs from the validated core control"
+    },
+    {
+      "control": "complete-build-evidence-fixture",
+      "accepted": true
+    },
+    {
+      "control": "Main-file-with-incomplete-build-coverage",
+      "rejected": true,
+      "diagnostic": "successful source build receipt missing or inconsistent: Dependency"
+    },
+    {
+      "control": "failed-build-receipt",
+      "rejected": true,
+      "diagnostic": "successful source build receipt missing or inconsistent: Dependency"
+    },
+    {
+      "control": "changed-source-receipt",
+      "rejected": true,
+      "diagnostic": "successful source build receipt missing or inconsistent: Dependency"
+    },
+    {
+      "control": "changed-Main-artifact",
+      "rejected": true,
+      "diagnostic": "fresh Main artifact does not match its build receipt"
+    },
+    {
+      "control": "actual-running-scheduler-identity",
+      "accepted": true
+    },
+    {
+      "control": "actual-incomplete-run-stops-before-audit",
+      "rejected": true
+    }
+  ],
+  "scope": "Control fixtures and orchestration gates only; the submitted Main has not been audited by this test."
+}

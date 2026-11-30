@@ -1,0 +1,27 @@
+{
+  "reviewed_at": "2026-11-24T03:12:01.763293+00:00",
+  "kind": "four_worker_recovery_trial_interim_review",
+  "trial_start": "runs/parallel/guard-trial4-20261124T0254-start.json",
+  "trial_monitor": "runs/parallel/monitor-20261124T0254-trial4.json",
+  "trial_monitor_sha256": "caee9e42e68882cfe192e89b5b233631ccdbcf82de196fd868b19bddd6a83969",
+  "active_policy_sha256": "dd95d2a31fc91b6a606dc64b9df563e72a81305416b0c4dbcaff4155d5c04954",
+  "previous_policy_backup": "runs/parallel/memory-guard-policy-pretrial4-20261124T0254.json",
+  "previous_policy_sha256": "01f7645646d645262a122212097b08fab55ebc40cac1dcf8c8b3922d98b5e70f",
+  "trial_window": {
+    "elapsed_seconds": 1028.941,
+    "independent_pass_delta": 130,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 88.80198669433594,
+    "maximum_sampled_source_worker_rss_gib": 13.031913757324219,
+    "resource_review_requested": false,
+    "original_process_identities_matched": true
+  },
+  "preceding_six_worker_window": {
+    "monitor": "runs/parallel/monitor-20261124T0235.json",
+    "independent_pass_delta": 138,
+    "minimum_sampled_free_gib": 80.30317306518555
+  },
+  "decision": "Continue the four-worker/one-at-a-time setting for a second bounded window; do not infer a causal throughput or headroom benefit from different module mixes. Restore the exact backup if later evidence shows material harm without safety benefit.",
+  "proof_inputs_changed": false,
+  "processes_signaled": false
+}

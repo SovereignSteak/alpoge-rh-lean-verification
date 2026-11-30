@@ -1,0 +1,55 @@
+{
+  "time": "2026-11-21T16:57:48.099812+00:00",
+  "passed": true,
+  "executable_sha256": "1817fe18b4821071745ac85e384b7ad2524b2717d1d6c499c387bdc1d98ac279",
+  "controls": [
+    {
+      "target": "Valid",
+      "rc": 0,
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-verify/duplicate-replay/check-duplicates",
+        "Valid"
+      ],
+      "log": "duplicate-native-Valid.log",
+      "log_sha256": "60648ea900221ecc660b7eb8a81a42cbfabe340a0b129ada37b93bda9bd4b42d",
+      "output": "{\"accepted\":true,\"declarations\":1,\"duplicates\":[],\"engine\":\"lean4lean-duplicates\",\"module\":\"Valid\"}\n"
+    },
+    {
+      "target": "Invalid",
+      "rc": -6,
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-verify/duplicate-replay/check-duplicates",
+        "Invalid"
+      ],
+      "log": "duplicate-native-Invalid.log",
+      "log_sha256": "64bd4cf2c66e5a13ffd4e43739bc28af26b6a3474a0641a5269c6cc169568ca5",
+      "output": "PANIC at _private.Lean.Environment.0.Lean.EnvExtension.getStateImpl Lean.Environment:1375:4: invalid environment extension has been accessed\n"
+    },
+    {
+      "target": "Mathlib.Analysis.Normed.Operator.Mul",
+      "rc": 0,
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-verify/duplicate-replay/check-duplicates",
+        "Mathlib.Analysis.Normed.Operator.Mul"
+      ],
+      "log": "duplicate-native-Mathlib_Analysis_Normed_Operator_Mul.log",
+      "log_sha256": "4727c6b26da117217089ff531039818a0134808eb654cb14fcf33e8acb7dd0e3",
+      "output": "{\"accepted\":true,\"declarations\":86,\"duplicates\":[{\"audit_name\":\"_verificationDuplicateTheorem.0\",\"original\":\"Algebra.lsmul.congr_simp\"}],\"engine\":\"lean4lean-duplicates\",\"module\":\"Mathlib.Analysis.Normed.Operator.Mul\"}\n"
+    }
+  ]
+}

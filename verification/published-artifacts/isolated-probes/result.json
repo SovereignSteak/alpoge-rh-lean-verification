@@ -1,0 +1,127 @@
+{
+  "observed_at": "2026-11-21T18:36:40.376975+00:00",
+  "expected_published_sha256": "eb50e5fcbd54cbab566afc0ae0f38455b7f71b72dbc59e20b950b874a8e8565c",
+  "trials": [
+    {
+      "label": "tree-local",
+      "rc": 0,
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "--setup",
+        "/tmp/grh-verify/published-build-probe/tree-local.json",
+        "-o",
+        "/tmp/grh-verify/published-build-probe/tree-local.olean",
+        "/tmp/grh-verify/lean/src/BuildAid/D1.lean"
+      ],
+      "lean_path": "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/lib/lean",
+      "bytes": 2328,
+      "raw_sha256": "7b79979facf4de655e16ba3c0b81c361a498adf1acf862096c5ea62334252672",
+      "commit_only_sha256": "b38417a0f76829cd554de266bb6b5353dadd873be56af6e2fbd6b77ebba37c56",
+      "matches_published_after_commit_only": false
+    },
+    {
+      "label": "none-local",
+      "rc": 0,
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "--setup",
+        "/tmp/grh-verify/published-build-probe/none-local.json",
+        "-o",
+        "/tmp/grh-verify/published-build-probe/none-local.olean",
+        "/tmp/grh-verify/lean/src/BuildAid/D1.lean"
+      ],
+      "lean_path": "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/lib/lean",
+      "bytes": 2240,
+      "raw_sha256": "e36329d97d8169b50da8ff661b55248e4d9f6116d4903d6be46dbd012f121812",
+      "commit_only_sha256": "2fadc5d63d5279a0bc3fffcbd4307d2cd91c50c52595ecae598217c52f2b1e25",
+      "matches_published_after_commit_only": false
+    },
+    {
+      "label": "lean-local",
+      "rc": 0,
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "--setup",
+        "/tmp/grh-verify/published-build-probe/lean-local.json",
+        "-o",
+        "/tmp/grh-verify/published-build-probe/lean-local.olean",
+        "/tmp/grh-verify/lean/src/BuildAid/D1.lean"
+      ],
+      "lean_path": "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/lib/lean",
+      "bytes": 2328,
+      "raw_sha256": "4a49e62459c5d32e6631b54539814063a31d4f452f61c5e82b0b2525de2c897d",
+      "commit_only_sha256": "ad42872690665b369fb2b7b6f10a3e119e4da161b0e0ca89d4522f096c77e189",
+      "matches_published_after_commit_only": false
+    },
+    {
+      "label": "tree-official",
+      "rc": 0,
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "--setup",
+        "/tmp/grh-verify/published-build-probe/tree-official.json",
+        "-o",
+        "/tmp/grh-verify/published-build-probe/tree-official.olean",
+        "/tmp/grh-verify/lean/src/BuildAid/D1.lean"
+      ],
+      "lean_path": "/tmp/grh-verify/official-lean433/reference",
+      "bytes": 2328,
+      "raw_sha256": "7b79979facf4de655e16ba3c0b81c361a498adf1acf862096c5ea62334252672",
+      "commit_only_sha256": "b38417a0f76829cd554de266bb6b5353dadd873be56af6e2fbd6b77ebba37c56",
+      "matches_published_after_commit_only": false
+    },
+    {
+      "label": "none-official",
+      "rc": 0,
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "--setup",
+        "/tmp/grh-verify/published-build-probe/none-official.json",
+        "-o",
+        "/tmp/grh-verify/published-build-probe/none-official.olean",
+        "/tmp/grh-verify/lean/src/BuildAid/D1.lean"
+      ],
+      "lean_path": "/tmp/grh-verify/official-lean433/reference",
+      "bytes": 2240,
+      "raw_sha256": "e36329d97d8169b50da8ff661b55248e4d9f6116d4903d6be46dbd012f121812",
+      "commit_only_sha256": "2fadc5d63d5279a0bc3fffcbd4307d2cd91c50c52595ecae598217c52f2b1e25",
+      "matches_published_after_commit_only": false
+    }
+  ],
+  "scope": "Isolated rebuilds of unchanged BuildAid.D1 source; all candidate outputs remain outside the active build. Commit substitution is in memory only."
+}

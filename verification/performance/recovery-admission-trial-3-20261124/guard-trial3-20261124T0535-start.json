@@ -1,0 +1,37 @@
+{
+  "started_at": "2026-11-24T05:36:44.387215+00:00",
+  "kind": "temporary_three_worker_recovery_trial",
+  "trigger": {
+    "monitor": "runs/parallel/monitor-20261124T0518.json",
+    "monitor_sha256": "f79ed1b8282e17436e4fdd3bc5dc1e29ce0b9c66cb6f8fa0a99e9a469c5a1ad3",
+    "minimum_sampled_free_gib": 83.39810180664062,
+    "independent_pass_delta": 105,
+    "new_failure_delta": 0,
+    "review_floor_gib": 80
+  },
+  "source_scheduler_pid": 17368,
+  "guard_pid": 65893,
+  "old_policy_backup": "runs/parallel/memory-guard-policy-pretrial3-20261124T0535.json",
+  "old_policy_sha256": "dd95d2a31fc91b6a606dc64b9df563e72a81305416b0c4dbcaff4155d5c04954",
+  "trial_policy": "runs/parallel/memory-guard-policy.json",
+  "trial_policy_sha256": "79147cbe05b58cd35196f87b0b196fa2b22b1d1fd18736a6f8db9fe2a5945d44",
+  "changed_settings": {
+    "recovery_jobs": {"from": 4, "to": 3},
+    "middle_recovery_jobs": {"from": 4, "to": 3}
+  },
+  "unchanged_settings": [
+    "jobs", "check_jobs", "launch_batch", "memory_reserve_gib",
+    "stop_free_gib", "resume_free_gib", "hold", "recovery_free_gib",
+    "small_recovery_jobs", "small_recovery_free_gib", "middle_recovery_free_gib"
+  ],
+  "control_validation": {
+    "at_98_jobs": 2,
+    "at_100_jobs": 3,
+    "at_102_jobs": 3,
+    "at_112_jobs": 20
+  },
+  "guard_loaded_trial_policy": true,
+  "original_process_identities_match": true,
+  "decision_rule": "Run bounded read-only monitoring. Retain the three-worker cap only if it preserves useful progress while improving memory margin; restore the exact four-worker backup if it materially harms progress without headroom improvement. Review immediately on resource threshold or verifier state change.",
+  "scope": "Scheduler admission only; no proof input or process signal."
+}

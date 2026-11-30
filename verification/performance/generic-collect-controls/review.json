@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-11-23T16:09:00.616293+00:00",
+  "controls_passed": true,
+  "controls_sha256": "18c376e6de38bfdc2e6143ce61a6192a513379dbeb151f925e41ebf4cfc578d7",
+  "probe_sha256": "0ab09a8cdeb2e792cd3006a1946a62480ed20d88ddce31302fa9e8d34cc71b9c",
+  "source_files": [
+    {
+      "path": "/tmp/grh-lean-source/lean4-4.36.0/build/release/mimalloc/src/mimalloc/src/options.c",
+      "sha256": "fa4a0069ad78a12403fa4d6b834349b7dbb0d396f3ac74d86a6d714c09714293"
+    },
+    {
+      "path": "/tmp/grh-lean-source/lean4-4.36.0/build/release/mimalloc/src/mimalloc/src/page.c",
+      "sha256": "60fa36b1d56e87a893148ea4b9c9ced25d89d8e06435a285826b39cf648fd1ff"
+    }
+  ],
+  "source_observation": "options.c defines generic_collect as 10000, reads its environment option at initialization, and caches the value. page.c clamps the interval to 1..1000000 and uses it to schedule heap collection.",
+  "controls_scope": "Eight small valid/invalid runs plus four option-recognition probes, using the same native and paranoid binaries. Default and tuned proof-control transcripts were byte-identical. This does not establish full-proof speed or peak memory.",
+  "full_proof_started": false,
+  "live_processes_modified": false,
+  "local_memory_observation": {
+    "time": "2026-11-23T16:07:48.452739+00:00",
+    "free_gib": 103.9207534790039
+  },
+  "decision": "Retain the original live full-proof jobs. Keep the option as a tested candidate for a separately recorded future run if needed, with fresh proof/runtime hashes, controls, memory review, and post-run audit. Current free memory is below the existing 192 GiB full-export preflight floor; no additional full-export job is launched.",
+  "initial_preflight_failure": "The first probe stopped before launching any proof process because its 1 MiB fixture-size guard rejected the unchanged 2,039,029-byte valid fixture. The preserved second attempt uses a 4 MiB guard and fresh output directory."
+}

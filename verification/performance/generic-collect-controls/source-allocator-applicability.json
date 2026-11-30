@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-11-23T17:36:24.871252+00:00",
+  "source_toolchain": "Lean 4.33.1 local FreeBSD build",
+  "checker": {
+    "path": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+    "sha256": "1f05375981d6c0aa991c2587048d894f84f54b43a0296e0f4f8e61d10b209783"
+  },
+  "configuration_files": [
+    {
+      "path": "/tmp/grh-lean-source/lean4-4.33.1/build/release/CMakeCache.txt",
+      "sha256": "3d9dcd02d398e5beff3af583dc6582ce510d250f6a213ea7b2993dae7eddfe41",
+      "configuration": [
+        "USE_MIMALLOC:BOOL=OFF"
+      ]
+    },
+    {
+      "path": "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/CMakeCache.txt",
+      "sha256": "40fe51b50a33741185261b7f0a94a5c3a3792b795b3ee3c0453e678ed7b4965d",
+      "configuration": [
+        "USE_MIMALLOC:BOOL=OFF"
+      ]
+    }
+  ],
+  "dependencies": {
+    "argv": [
+      "ldd",
+      "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact"
+    ],
+    "LD_LIBRARY_PATH": "/tmp/grh-tools/local/lib:/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/lib/lean",
+    "rc": 0,
+    "stdout": "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact:\n\tlibc++.so.1 => /lib/libc++.so.1 (0x2e1236361000)\n\tlibcxxrt.so.1 => /lib/libcxxrt.so.1 (0x2e1236cce000)\n\tlibgmp.so.10 => /usr/local/lib/libgmp.so.10 (0x2e1238450000)\n\tlibuv.so.1 => /tmp/grh-tools/local/lib/libuv.so.1 (0x2e1238f81000)\n\tlibssl.so.35 => /usr/lib/libssl.so.35 (0x2e1239a8b000)\n\tlibcrypto.so.35 => /lib/libcrypto.so.35 (0x2e123ac00000)\n\tlibm.so.5 => /lib/libm.so.5 (0x2e12380a3000)\n\tlibgcc_s.so.1 => /lib/libgcc_s.so.1 (0x2e123a5c8000)\n\tlibthr.so.3 => /lib/libthr.so.3 (0x2e123c0fc000)\n\tlibc.so.7 => /lib/libc.so.7 (0x2e12372b8000)\n\tlibsys.so.7 => /lib/libsys.so.7 (0x2e123d4f2000)\n\t[vdso] (0x2e1235496000)\n",
+    "stderr": ""
+  },
+  "related_prior_evidence": [
+    {
+      "path": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/performance/allocator-api-results.json",
+      "sha256": "83c6c39878dceb7ef42b7acbe37fecc926817a2288167e809c8823f272639233"
+    },
+    {
+      "path": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/performance/allocator-decision.json",
+      "sha256": "a4503994d79e7330c068f6964087a2976b227c7b341256f6ab6d5793e0f7af92"
+    }
+  ],
+  "finding": "The source toolchain is built with USE_MIMALLOC=OFF. The current exact checker has no mimalloc shared-library dependency under its recorded runtime library path. The earlier default allocator probe identified libc as the malloc provider; a separate preload trial was not adopted. The MIMALLOC_GENERIC_COLLECT option tested for the Lean 4.36 export checkers therefore does not apply to this current source setup.",
+  "decision": "Do not restart or change the current source scheduler for this allocator option. Keep any future export-checker use separately controlled and audited.",
+  "source_environment_changed": false,
+  "new_performance_trial": false,
+  "scope": "Read-only allocator applicability assessment; no proof verdict, runtime speedup or performance bound is established. Bare ldd without the runtime library path initially reported libuv missing; the scoped dependency read resolves it and does not indicate a broken live checker."
+}

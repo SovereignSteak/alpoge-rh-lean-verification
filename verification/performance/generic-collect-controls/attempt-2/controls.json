@@ -1,0 +1,210 @@
+{
+  "started": "2026-11-23T16:07:25.253959+00:00",
+  "finished": "2026-11-23T16:07:27.918931+00:00",
+  "controls_passed": true,
+  "scope": "Small valid and invalid fixture controls and option-recognition probes only. No full-proof run, performance improvement, or peak-memory guarantee is established.",
+  "full_proof_started": false,
+  "live_processes_modified": false,
+  "common_environment_overrides": {
+    "LEAN_ABORT_ON_PANIC": "1",
+    "LEAN_NUM_THREADS": "1",
+    "LD_LIBRARY_PATH": "/tmp/grh-tools/local/lib:/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean"
+  },
+  "other_mimalloc_environment_removed_in_controls": true,
+  "candidate_environment": {
+    "MIMALLOC_GENERIC_COLLECT": "1000000"
+  },
+  "baseline_generic_collect": 10000,
+  "byte_identical_control_transcripts": true,
+  "frozen_inputs_unchanged": true,
+  "frozen_sha256": {
+    "/home/jake/codex/grh/runs/parallel/generic-collect-controls-20261123T1607.py": "0ab09a8cdeb2e792cd3006a1946a62480ed20d88ddce31302fa9e8d34cc71b9c",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/export-proof-controls.json": "a1d9e168ef3ea62c9e34d2558828234c834c7dd22aafda47293aac4143ea247d",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a",
+    "/tmp/grh-verify/comparator-smoke/Solution.export": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+    "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid": "e467b4f90bc757d8f1cfeea3cd0a6ca588ca6924fa33e936df4c5c9138b2c726"
+  },
+  "controls": [
+    {
+      "name": "default-lean436-valid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "expected_rc": 0,
+      "seconds": 0.31646849773824215,
+      "input_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+      "checker_sha256": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a",
+      "log": "default-lean436-valid.log",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "name": "default-lean436-invalid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson"
+      ],
+      "rc": 1,
+      "expected_rc": 1,
+      "seconds": 0.07348511274904013,
+      "input_sha256": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+      "checker_sha256": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a",
+      "log": "default-lean436-invalid.log",
+      "log_sha256": "718e9e17b635c2d71154758c9c1373fdbbfc8ca061625bea3adeb5ef761c8830"
+    },
+    {
+      "name": "default-paranoid-valid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "expected_rc": 0,
+      "seconds": 0.301776303909719,
+      "input_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+      "checker_sha256": "e467b4f90bc757d8f1cfeea3cd0a6ca588ca6924fa33e936df4c5c9138b2c726",
+      "log": "default-paranoid-valid.log",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "name": "default-paranoid-invalid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+        "--from-export",
+        "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson"
+      ],
+      "rc": 1,
+      "expected_rc": 1,
+      "seconds": 0.01026925165206194,
+      "input_sha256": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+      "checker_sha256": "e467b4f90bc757d8f1cfeea3cd0a6ca588ca6924fa33e936df4c5c9138b2c726",
+      "log": "default-paranoid-invalid.log",
+      "log_sha256": "718e9e17b635c2d71154758c9c1373fdbbfc8ca061625bea3adeb5ef761c8830"
+    },
+    {
+      "name": "default-lean436-option",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "observed_generic_collect": [
+        10000
+      ],
+      "expected": 10000,
+      "log": "default-lean436-option.log",
+      "log_sha256": "082acdbfae9033fd02f83b1863e2c0fc2b6553fbfd4f0c315cd96456f7431823"
+    },
+    {
+      "name": "default-paranoid-option",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "observed_generic_collect": [
+        10000
+      ],
+      "expected": 10000,
+      "log": "default-paranoid-option.log",
+      "log_sha256": "f9c10c0d1716e7e18fc3b76820c48562f6a97511b3bdb57ba707e6b727151d67"
+    },
+    {
+      "name": "tuned-lean436-valid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "expected_rc": 0,
+      "seconds": 0.31513211596757174,
+      "input_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+      "checker_sha256": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a",
+      "log": "tuned-lean436-valid.log",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "name": "tuned-lean436-invalid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson"
+      ],
+      "rc": 1,
+      "expected_rc": 1,
+      "seconds": 0.07430235855281353,
+      "input_sha256": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+      "checker_sha256": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a",
+      "log": "tuned-lean436-invalid.log",
+      "log_sha256": "718e9e17b635c2d71154758c9c1373fdbbfc8ca061625bea3adeb5ef761c8830"
+    },
+    {
+      "name": "tuned-paranoid-valid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "expected_rc": 0,
+      "seconds": 0.30255039874464273,
+      "input_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+      "checker_sha256": "e467b4f90bc757d8f1cfeea3cd0a6ca588ca6924fa33e936df4c5c9138b2c726",
+      "log": "tuned-paranoid-valid.log",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "name": "tuned-paranoid-invalid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+        "--from-export",
+        "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson"
+      ],
+      "rc": 1,
+      "expected_rc": 1,
+      "seconds": 0.009949949570000172,
+      "input_sha256": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+      "checker_sha256": "e467b4f90bc757d8f1cfeea3cd0a6ca588ca6924fa33e936df4c5c9138b2c726",
+      "log": "tuned-paranoid-invalid.log",
+      "log_sha256": "718e9e17b635c2d71154758c9c1373fdbbfc8ca061625bea3adeb5ef761c8830"
+    },
+    {
+      "name": "tuned-lean436-option",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "observed_generic_collect": [
+        1000000
+      ],
+      "expected": 1000000,
+      "log": "tuned-lean436-option.log",
+      "log_sha256": "a760c7a884ed64ae0facb924600df4b6e9c39374b75da214052d2de965ddc6f6"
+    },
+    {
+      "name": "tuned-paranoid-option",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "observed_generic_collect": [
+        1000000
+      ],
+      "expected": 1000000,
+      "log": "tuned-paranoid-option.log",
+      "log_sha256": "91cdd1f593f7b63ce3c584620b94bf766bfc0c50301cf9d7e6419d1c0f1caedb"
+    }
+  ]
+}

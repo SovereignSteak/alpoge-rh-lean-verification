@@ -1,0 +1,199 @@
+{
+  "checked_at": "2026-11-21T07:28:43.185201+00:00",
+  "command_prefix": [
+    "/usr/bin/proccontrol",
+    "-m",
+    "aslr",
+    "-s",
+    "disable",
+    "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+    "-j1",
+    "--run",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/CompareCacheDeclarations.lean"
+  ],
+  "comparison_source_sha256": "a4d2204fddfac0ae5a4ec669cc449c4513a9daead91de372d215e0f74d56ce23",
+  "controls": [
+    {
+      "module": "control-identical",
+      "left": "/tmp/grh-verify/cache-audit/declaration-controls/left/Fixture.olean",
+      "right": "/tmp/grh-verify/cache-audit/declaration-controls/left/Fixture.olean",
+      "rc": 0,
+      "seconds": 13.355996435508132,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 1,
+        "differences": [],
+        "parts": 1
+      },
+      "log_sha256": "9f7a9a99f69f199c7085b6963a07b0ed133426df9ce9fe3b16e64fcff3624477"
+    },
+    {
+      "module": "control-changed",
+      "left": "/tmp/grh-verify/cache-audit/declaration-controls/left/Fixture.olean",
+      "right": "/tmp/grh-verify/cache-audit/declaration-controls/right/Fixture.olean",
+      "rc": 1,
+      "seconds": 14.709313622675836,
+      "result": {
+        "accepted": false,
+        "declaration_entries_checked": 1,
+        "differences": [
+          {
+            "name": "cacheAuditFixture",
+            "part": 0,
+            "reason": "constant information differs",
+            "type_equal": true,
+            "unsafe_left": false,
+            "unsafe_right": false,
+            "value_equal": false
+          }
+        ],
+        "parts": 1
+      },
+      "log_sha256": "e4cd4f88184b79bfafadf694667db281cf9935e6897ed0cc9632fcf839861d85"
+    }
+  ],
+  "modules": [
+    {
+      "module": "Aesop.Forward.Match",
+      "left": "/tmp/grh-verify/lean/.lake/packages/aesop/.lake/build/lib/lean/Aesop/Forward/Match.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/aesop/.lake/build/lib/lean/Aesop/Forward/Match.olean",
+      "rc": 0,
+      "seconds": 12.82348439283669,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 70,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "2ef6cc6d00ef083259eaa936ddc789f643445130b9c0d24f79030c14d9d7195f"
+    },
+    {
+      "module": "Batteries.CodeAction.Deprecated",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/CodeAction/Deprecated.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/CodeAction/Deprecated.olean",
+      "rc": 0,
+      "seconds": 24.80853100400418,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 16,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "b3a832f6a1586940af3ccc8009696d66397e7342e4c7ecb90d9570059f0ab5ad"
+    },
+    {
+      "module": "Batteries.Data.List.Basic",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Data/List/Basic.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Data/List/Basic.olean",
+      "rc": 0,
+      "seconds": 30.898626033216715,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 1819,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "1a9f275e549339d28732340320d44b056de1cbc4088bfe3198e996a84d741708"
+    },
+    {
+      "module": "Batteries.Data.UnionFind.Basic",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Data/UnionFind/Basic.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Data/UnionFind/Basic.olean",
+      "rc": 0,
+      "seconds": 15.483855656348169,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 616,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "aa4f13994b42681d7c04cca9a021118f817740e526eac4c72081219fffbf1131"
+    },
+    {
+      "module": "Batteries.Tactic.Alias",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/Alias.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/Alias.olean",
+      "rc": 0,
+      "seconds": 24.22483355458826,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 158,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "9f806bf7c63d9ef87799c4d77a2559a6c840afd364dcd4de5757af74840178de"
+    },
+    {
+      "module": "Batteries.Tactic.Lint.Basic",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/Lint/Basic.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/Lint/Basic.olean",
+      "rc": 0,
+      "seconds": 13.000713175162673,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 170,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "cdaa2fad3277b75b4f80228b5ec9be6adacd41c7e98afd6728ccc6092990c381"
+    },
+    {
+      "module": "Batteries.Tactic.Lint.Misc",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/Lint/Misc.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/Lint/Misc.olean",
+      "rc": 0,
+      "seconds": 16.485561880283058,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 42,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "f2c153c1a1d3c86ee672795135582dbf70b335778f572915e9e9bd1b27bd8afa"
+    },
+    {
+      "module": "Batteries.Tactic.OpenPrivate",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/OpenPrivate.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/OpenPrivate.olean",
+      "rc": 0,
+      "seconds": 8.769349639303982,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 45,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "2c53cf1b543acaee44cdcebafbc67752f066e9947fa6c4fa4b95562f2a3758fc"
+    },
+    {
+      "module": "Batteries.Tactic.SeqFocus",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/SeqFocus.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/SeqFocus.olean",
+      "rc": 0,
+      "seconds": 22.447964383289218,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 13,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "d8f58830ff68889636fe606b353026f11ddea80c1876ec96fd7dd9516b275f53"
+    },
+    {
+      "module": "Batteries.Util.Panic",
+      "left": "/tmp/grh-verify/lean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Util/Panic.olean",
+      "right": "/tmp/grh-verify/cache-audit/restored/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Util/Panic.olean",
+      "rc": 0,
+      "seconds": 9.483055079355836,
+      "result": {
+        "accepted": true,
+        "declaration_entries_checked": 6,
+        "differences": [],
+        "parts": 3
+      },
+      "log_sha256": "f7d3d90edcde3c03176bdf0d8087254207d6eb81ab4dcc62200a87f110d692fa"
+    }
+  ],
+  "accepted": true,
+  "scope": "All stored ConstantInfo fields and module imports across public/server/private parts; expression comparison uses Lean Expr.eqv. Opaque environment extension entries and compiler IR are not compared."
+}

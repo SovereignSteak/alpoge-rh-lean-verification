@@ -1,0 +1,55 @@
+{
+  "reviewed_at": "2026-11-24T00:56:49.955276+00:00",
+  "kind": "recovery_admission_trial_review",
+  "trigger": {
+    "file": "monitor-20261124T0015.json",
+    "minimum_sampled_free_gib": 78.7284927368164,
+    "source_workers_at_alert": 8,
+    "largest_worker_rss_gib": 12.940692901611328,
+    "following_live_free_gib": 96.34761047363281,
+    "new_failure_delta": 0
+  },
+  "policy": {
+    "active_file": "memory-guard-policy.json",
+    "active_sha256": "01f7645646d645262a122212097b08fab55ebc40cac1dcf8c8b3922d98b5e70f",
+    "previous_file": "memory-guard-policy-pretrial-20261124T0020.json",
+    "previous_sha256": "ed6d7243b3d51277c67b72b8fd3f7bc34ef2ab277c4df30b3e3670a2a2b20caf",
+    "changes": {
+      "recovery_jobs": "8 to 6",
+      "launch_batch": "4 to 2"
+    },
+    "other_thresholds_and_caps_unchanged": true
+  },
+  "trial_windows": [
+    {
+      "file": "monitor-20261124T0020-trial.json",
+      "sha256": "d3807dfa94a65656fdaa74eb8fea5d4ec7788a8897456a79605e9322e4a6f147",
+      "seconds": 1024.718,
+      "independent_pass_delta": 168,
+      "minimum_sampled_free_gib": 84.14102172851562,
+      "new_failure_delta": 0
+    },
+    {
+      "file": "monitor-20261124T0038-followup.json",
+      "sha256": "099a7c41abbfc8ac29ae0e257212ca9232b48ebeeda53ca21ef4eb80c4614a0a",
+      "seconds": 1025.014,
+      "independent_pass_delta": 178,
+      "minimum_sampled_free_gib": 88.516845703125,
+      "new_failure_delta": 0
+    }
+  ],
+  "aggregate": {
+    "independent_pass_delta": 346,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 84.14102172851562,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "decision": "Retain the six-worker/two-at-a-time recovery setting for the current memory-heavy source section; re-evaluate when memory headroom or the full-export checker state changes. Original policy is preserved for exact restoration.",
+  "limitations": [
+    "Different module mixes and sampled memory observations do not prove a causal throughput or headroom effect.",
+    "The guard controls new source launches; it does not stop or constrain memory growth of already running workers.",
+    "No local full-export acceptance or final source coverage is implied."
+  ],
+  "process_actions": "No source worker, proof checker, or scheduler was signaled for this trial."
+}

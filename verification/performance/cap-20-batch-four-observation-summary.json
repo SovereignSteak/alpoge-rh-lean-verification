@@ -1,0 +1,22 @@
+{
+  "scope": "Three-minute observation with cap 20, 12 replay slots, batch four and unchanged memory thresholds. Operational evidence only.",
+  "raw_sha256": "df24d9cbb178ded8999c4c4a6c4ad9ca78def542f14c5a17137d8e8b8453ae28",
+  "first_time": "2026-11-22T00:59:02.348130+00:00",
+  "last_time": "2026-11-22T01:02:02.348165+00:00",
+  "memory_samples": 181,
+  "progress_samples": 19,
+  "minimum_free_gib": 98.50765991210938,
+  "maximum_sampled_workers": 20,
+  "new_hold_events": 0,
+  "held_seconds_from_events": 0,
+  "count_deltas": {
+    "lean_pass": 229,
+    "lean4lean_pass": 230,
+    "build_pass": 145,
+    "lean4lean_fail": 0
+  },
+  "completed_stages_per_second": 3.3555549030865466,
+  "first_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86887596     78:50.86 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.1 71338680   1061:26.81 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23064      0:01.60 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "last_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86880988     81:50.30 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.1 71338680   1064:26.25 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23096      0:01.98 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "decision": "Retain cap 20 with 12 replay slots, batch four, reserve 200 GiB, and free-page thresholds 96/120 GiB. This window sustained work without memory holds or new failure counters. It recorded more source builds and fewer replay completions than the earlier batch-two window; differing module mixes prevent a causal speedup claim. Do not tune again absent a material resource change or a new stall. Full proof verdicts remain pending."
+}

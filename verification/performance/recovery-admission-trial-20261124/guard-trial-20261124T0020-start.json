@@ -1,0 +1,46 @@
+{
+  "started_at": "2026-11-24T00:20:23.847957+00:00",
+  "kind": "temporary_recovery_admission_trial",
+  "reason": "Repeated source-worker batches brought sampled free memory near 80 GiB; a 2026-11-24T00:18:47 sample reached 78.728 GiB while eight children were present. Preserve headroom for long-running full-export checkers while measuring source throughput.",
+  "source_scheduler_pid": 17368,
+  "guard_pid": 65893,
+  "old_policy_backup": "runs/parallel/memory-guard-policy-pretrial-20261124T0020.json",
+  "old_policy_sha256": "ed6d7243b3d51277c67b72b8fd3f7bc34ef2ab277c4df30b3e3670a2a2b20caf",
+  "trial_policy": "runs/parallel/memory-guard-policy.json",
+  "trial_policy_sha256": "01f7645646d645262a122212097b08fab55ebc40cac1dcf8c8b3922d98b5e70f",
+  "changed_settings": {
+    "recovery_jobs": {
+      "from": 8,
+      "to": 6
+    },
+    "launch_batch": {
+      "from": 4,
+      "to": 2
+    }
+  },
+  "unchanged_settings": [
+    "stop_free_gib",
+    "resume_free_gib",
+    "small_recovery_jobs",
+    "middle_recovery_jobs",
+    "memory_reserve_gib",
+    "check_jobs",
+    "jobs"
+  ],
+  "control_validation": {
+    "at_98_jobs": 2,
+    "at_100_jobs": 4,
+    "at_102_jobs": 6,
+    "at_112_jobs": 20
+  },
+  "live_guard_control_after_change": {
+    "jobs": 6,
+    "check_jobs": 6,
+    "launch_batch": 2
+  },
+  "source_independent_pass_at_start": 119487,
+  "free_gib_at_start": 106.22748565673828,
+  "original_process_identities_match": true,
+  "decision_rule": "Run a bounded read-only observation; compare sampled minimum free memory and independent pass rate with recent windows. Restore the exact backed-up policy if the trial worsens headroom or causes a material throughput loss without safety benefit. Any threshold alert requires immediate review.",
+  "scope": "Scheduling only. No proof source, verifier input, or checker process changed."
+}

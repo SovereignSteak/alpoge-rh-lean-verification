@@ -1,0 +1,2616 @@
+{
+  "reviewed_at": "2026-11-25T21:48:09.264765+00:00",
+  "kind": "temporary_guard_policy_for_heavy_source_modules",
+  "trigger": "Original 20-worker admission sampled free memory as low as 70.288 GiB, below the 80 GiB review floor, while several source workers used roughly 15-20 GiB RSS. The guard paused admissions automatically.",
+  "policy_trials": "The 20-worker threshold trial sampled 71.589 GiB free; 12-worker one-launch trial sampled 108.271 GiB and cycled through paused/recovery/full; the eight-worker one-launch short trial sampled at least 138.481 GiB free. These short samples had different module mixes and do not establish a causal throughput ranking.",
+  "followup": {
+    "monitor_file": "monitor-20261124T1824-trial8.json",
+    "seconds": 1038.756,
+    "independent_pass_delta": 147,
+    "build_pass_delta": 188,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 134.6470832824707,
+    "maximum_sampled_source_worker_rss_gib": 21.1392822265625,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "decision": "Two total workers and two check slots under the fresh final-tail guard PID 47542. The invalid-policy old guard exit was resolved while source admissions remained zero, then the corrected policy was validated and released at 21:47:32 UTC with 247.623 GiB free. Continue final source work; no proof process was signaled.",
+  "scope": "Scheduling only. No proof process was signaled and no proof source or checker input was changed. A free-page guard is not a proof verdict or an OOM guarantee.",
+  "files": [
+    {
+      "file": "guard-trial120-20261124T1817-samples.jsonl",
+      "source": "runs/parallel/guard-trial120-20261124T1817-samples.jsonl",
+      "sha256": "30e810db052585bc5b7a44896c1f7d083ba0a53210452199304db573b81a086e"
+    },
+    {
+      "file": "guard-trial8-20261124T1821-samples.jsonl",
+      "source": "runs/parallel/guard-trial8-20261124T1821-samples.jsonl",
+      "sha256": "10449c4b6d5714adb4fafbdfee7f9842b032fb2085f8345c50ba87efa361fa09"
+    },
+    {
+      "file": "monitor-20261124T1824-trial8.json",
+      "source": "runs/parallel/monitor-20261124T1824-trial8.json",
+      "sha256": "85f272525ab52d16531210c16a368f578a91be17f151a0020641867fae6a2d47"
+    },
+    {
+      "file": "memory-guard-policy-pretrial120-20261124T1816.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial120-20261124T1816.json",
+      "sha256": "27d36e51556772d8a2e35a1fc97cf6cdbc5a3a372c6dd7769cd8c9ebcb49b03a"
+    },
+    {
+      "file": "memory-guard-policy-pretrial12-20261124T1818.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial12-20261124T1818.json",
+      "sha256": "5395b93c58f469c97ce1d3be511a3ffa16b812653a40ed8c15eff4cbea54d5f2"
+    },
+    {
+      "file": "memory-guard-policy-pretrial8-20261124T1820.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial8-20261124T1820.json",
+      "sha256": "098f4b1a1dace3fba17a221271280d2f3bfd94f10833e3c13096718829f461dd"
+    },
+    {
+      "file": "memory-guard-policy.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "c79fcaefbc785e4799d702af292edf7a0d922a752864d83d41fbd43b907d432d"
+    },
+    {
+      "file": "memory-guard-trial120-20261124T1816-start.json",
+      "source": "runs/parallel/memory-guard-trial120-20261124T1816-start.json",
+      "sha256": "127ca0debd3b389e069be5c9463f050493d258608de5b636783ef17de931e4e9"
+    },
+    {
+      "file": "memory-guard-trial12-20261124T1818-start.json",
+      "source": "runs/parallel/memory-guard-trial12-20261124T1818-start.json",
+      "sha256": "c5aac0b6ef21583cc98094addd5e4104ccf909d099b541f517de6e2c52311906"
+    },
+    {
+      "file": "memory-guard-trial8-20261124T1820-start.json",
+      "source": "runs/parallel/memory-guard-trial8-20261124T1820-start.json",
+      "sha256": "07375a018af8a98577f84e90ac68e2445dec6ebbfc402e298367767c5f9b1c69"
+    },
+    {
+      "file": "guard-trials-20261124T1824-review.json",
+      "source": "runs/parallel/guard-trials-20261124T1824-review.json",
+      "sha256": "03db0036edcfa55f981becdb1ab5c818516440756cc12a9cc55f67cf7f5f9821"
+    },
+    {
+      "file": "guard-events-20261124T1813-to-1843.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "080a88ed43005baec3f901ff20b54f23676601cba4a7000bc88aed4ac08ee42c",
+      "event_count": 72
+    },
+    {
+      "file": "monitor-20261124T1851-cap8.json",
+      "source": "runs/parallel/monitor-20261124T1851-cap8.json",
+      "sha256": "c4cc2315330cee986b280113c28f844bc67a3ad1a05c24456b9b088fb563ed97"
+    },
+    {
+      "file": "monitor-20261124T1916-cap8.json",
+      "source": "runs/parallel/monitor-20261124T1916-cap8.json",
+      "sha256": "4d0fdefdb541f32d01d7783f365752b595a94acbc7d4f6d5eed66e1577a81a60"
+    },
+    {
+      "file": "monitor-20261124T1942-cap8.json",
+      "source": "runs/parallel/monitor-20261124T1942-cap8.json",
+      "sha256": "e39a8a8c68321011cb9ad45e761ebe89d828fb98a44a12841152611b740ee279"
+    },
+    {
+      "file": "monitor-20261124T2000-check6.json",
+      "source": "runs/parallel/monitor-20261124T2000-check6.json",
+      "sha256": "9fd5be513ed18088a22c50bcc8f1be2734ebfd69d16655036e67f1ea38b0125b"
+    },
+    {
+      "file": "memory-guard-policy-pretrial8check6-20261124T2000.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial8check6-20261124T2000.json",
+      "sha256": "c79fcaefbc785e4799d702af292edf7a0d922a752864d83d41fbd43b907d432d"
+    },
+    {
+      "file": "memory-guard-trial8check6-20261124T2000-start.json",
+      "source": "runs/parallel/memory-guard-trial8check6-20261124T2000-start.json",
+      "sha256": "888407261032fbd9de920b03b598bc6df44fb9bf7c3d616ab5bcf32bfa400c5b"
+    },
+    {
+      "file": "monitor-20261124T2026-check6.json",
+      "source": "runs/parallel/monitor-20261124T2026-check6.json",
+      "sha256": "41ef005383e0887c38df5e295cfd8d5176744cc62de07aeaab716f5c7eb8f259"
+    },
+    {
+      "file": "monitor-20261124T2052-check6.json",
+      "source": "runs/parallel/monitor-20261124T2052-check6.json",
+      "sha256": "1d99e77dc131e0c269fbfa4e7a04a7d47189f43933fefd5d87bb38689ba9736d"
+    },
+    {
+      "file": "monitor-20261124T2113-check6.json",
+      "source": "runs/parallel/monitor-20261124T2113-check6.json",
+      "sha256": "d2cdcf85774e287efad6d3a525f819cc0e1d5d36902e02e48987b0cf4b97c620"
+    },
+    {
+      "file": "guard-events-20261124T2119-to-2134.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "dd73f8fde39201cb6a042bced973fcf167f0ca17941901cd5534775d20a0a19a",
+      "event_count": 5
+    },
+    {
+      "file": "monitor-20261124T2131-check6.json",
+      "source": "runs/parallel/monitor-20261124T2131-check6.json",
+      "sha256": "d11f4a3a4d5a8031ab85002e5ec5c86a2806e7688598bc9520d5c8642f8428db"
+    },
+    {
+      "file": "guard-events-20261124T2131-to-2145.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "d15598741dc2e31306edb0adcdfb98950030f0674a0b747455b470b9cf362e4e",
+      "event_count": 3
+    },
+    {
+      "file": "monitor-20261124T2149-check6.json",
+      "source": "runs/parallel/monitor-20261124T2149-check6.json",
+      "sha256": "bc63112564c41bcb47d748c213616090baa62fe51d0420722f3109d1717ae2b1"
+    },
+    {
+      "file": "monitor-20261124T2207-check6.json",
+      "source": "runs/parallel/monitor-20261124T2207-check6.json",
+      "sha256": "b8775e1164ab9b64e56289a90226da2f0bb67e0456c44fac84d0adbdd43ce5ce"
+    },
+    {
+      "file": "monitor-20261124T2226-check6.json",
+      "source": "runs/parallel/monitor-20261124T2226-check6.json",
+      "sha256": "978fb5d964cac2428a9dc5d78805992e1c496a4b3bd1b4b6d502bb06fa3f2b30"
+    },
+    {
+      "file": "monitor-20261124T2244-check6.json",
+      "source": "runs/parallel/monitor-20261124T2244-check6.json",
+      "sha256": "e8fcb7a1f9e8bc0c190283fa798ac8365526373a089352743041425439acd893"
+    },
+    {
+      "file": "memory-guard-policy-pretrial9-20261124T2320.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial9-20261124T2320.json",
+      "sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c"
+    },
+    {
+      "file": "memory-guard-trial9-20261124T2320-start.json",
+      "source": "runs/parallel/memory-guard-trial9-20261124T2320-start.json",
+      "sha256": "d77e0fc14516d7ffc165bb890dfadb6976bbf73f31e64c0b8191935a8869431e"
+    },
+    {
+      "file": "trial9-watchdog-20261124T2320.py",
+      "source": "runs/parallel/trial9-watchdog-20261124T2320.py",
+      "sha256": "1f186eda42c1b988e81d7b1594ec7e190ac1f69d5bf9aa98d2f7f318f13b6951"
+    },
+    {
+      "file": "trial9-watchdog-20261124T2320.jsonl",
+      "source": "runs/parallel/trial9-watchdog-20261124T2320.jsonl",
+      "sha256": "3b72fc7e8bb76ccba5c9be306c9481913cca902a9f0f04074ec09ed19afa9784"
+    },
+    {
+      "file": "trial9-watchdog-20261124T2320-result.json",
+      "source": "runs/parallel/trial9-watchdog-20261124T2320-result.json",
+      "sha256": "790cf24146b07eae2ddad4ced2c8b5b610addd3e0609f7e6e4531dc7fcd0b1eb"
+    },
+    {
+      "file": "trial9-followup-watchdog-20261124T2328.py",
+      "source": "runs/parallel/trial9-followup-watchdog-20261124T2328.py",
+      "sha256": "a85636b617a76151363c159e0a7fa14b244a11f42c39ced95940923bbe22b950"
+    },
+    {
+      "file": "trial9-followup-watchdog-20261124T2328.jsonl",
+      "source": "runs/parallel/trial9-followup-watchdog-20261124T2328.jsonl",
+      "sha256": "cb23e5353525ada50764b3395c08fac9d734a5eb1109f1c4cc0cb9ccf73e9313"
+    },
+    {
+      "file": "trial9-followup-watchdog-20261124T2328-result.json",
+      "source": "runs/parallel/trial9-followup-watchdog-20261124T2328-result.json",
+      "sha256": "edb373de9d41d86c90abae7afd50d2d8075734353475fba87f1ad9a41d72875b"
+    },
+    {
+      "file": "monitor-20261124T2328-trial9.json",
+      "source": "runs/parallel/monitor-20261124T2328-trial9.json",
+      "sha256": "08ea93572a65510ad615216565dd5b6a92d7642ab6f686b7a43d6021d93f5533"
+    },
+    {
+      "file": "trial9-followup2-watchdog-20261124T2346.py",
+      "source": "runs/parallel/trial9-followup2-watchdog-20261124T2346.py",
+      "sha256": "5858e82f36a5947e59565a7b8992dcb4bdd5d05489bcad9d149b36e50933af25"
+    },
+    {
+      "file": "trial9-followup2-watchdog-20261124T2346.jsonl",
+      "source": "runs/parallel/trial9-followup2-watchdog-20261124T2346.jsonl",
+      "sha256": "c172a387e277692f296a738bb5677d1d41155a88d65708bf5472b6329095e3c0"
+    },
+    {
+      "file": "trial9-followup2-watchdog-20261124T2346-result.json",
+      "source": "runs/parallel/trial9-followup2-watchdog-20261124T2346-result.json",
+      "sha256": "56625059f9e40abfd416ccf46a5dac878e149ba2521854d349409532ca90448a"
+    },
+    {
+      "file": "guard-events-20261124T2320-to-2347.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "f988eb75ab356909b51c0e0f9bacb4d6fe17201fdabbb953b8b82e84ee1c7573",
+      "event_count": 2
+    },
+    {
+      "file": "monitor-20261124T2346-trial9.json",
+      "source": "runs/parallel/monitor-20261124T2346-trial9.json",
+      "sha256": "5c25e8ac7b7b2fa6579afc1a0be81692fac22a9fd3f27005c5e0a08d60ece8f9"
+    },
+    {
+      "file": "monitor-20261125T0005-cap8.json",
+      "source": "runs/parallel/monitor-20261125T0005-cap8.json",
+      "sha256": "77622a494e270baa1023fff120df252b681a42028cd0ce2f4593137fac053443"
+    },
+    {
+      "file": "monitor-20261125T0023-cap8.json",
+      "source": "runs/parallel/monitor-20261125T0023-cap8.json",
+      "sha256": "4887d31bb6cc3020a1d00285590f5b14b0c7a685a3c87ed847b32d63ea303d06"
+    },
+    {
+      "file": "monitor-20261125T0042-cap8.json",
+      "source": "runs/parallel/monitor-20261125T0042-cap8.json",
+      "sha256": "9427b56f3487558f876a1bcd33ca44a00160e8f3049aab111f1f3a8729b79fbe"
+    },
+    {
+      "file": "monitor-20261125T0100-cap8.json",
+      "source": "runs/parallel/monitor-20261125T0100-cap8.json",
+      "sha256": "64bdf9b99aeec5fae50159cf84e4604599b7e54ce5f87d9745d5ff4ece7ddcf2"
+    },
+    {
+      "file": "monitor-20261125T0118-cap8.json",
+      "source": "runs/parallel/monitor-20261125T0118-cap8.json",
+      "sha256": "d3cb52f79acc598efa2118dc96c12e5e6f74d85f43da0564fe0f9bb4724f9d13"
+    },
+    {
+      "file": "monitor-20261125T0137-cap8.json",
+      "source": "runs/parallel/monitor-20261125T0137-cap8.json",
+      "sha256": "2f77541022475823365eba8d2f5f2b20f6597a02ddba86bfac0c316099c433e8"
+    },
+    {
+      "file": "monitor-20261125T0155-cap8.json",
+      "source": "runs/parallel/monitor-20261125T0155-cap8.json",
+      "sha256": "b2028565d64c1bb868de66e5fd431d816a9b18878a4b3dcbf7b18db74e6e1785"
+    },
+    {
+      "file": "guard-events-20261125T0155-to-0157.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "ae66975f250278753b66cf1d9364ec1d255c96bef2d0aba18281366401218257",
+      "event_count": 12
+    },
+    {
+      "file": "monitor-20261125T0214-cap8.json",
+      "source": "runs/parallel/monitor-20261125T0214-cap8.json",
+      "sha256": "2eee44043a0a6ebb234c79dbe302c66376158db348d7a50ccc5a60253d57d126"
+    },
+    {
+      "file": "memory-guard-policy-pretrial7-20261125T0215.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial7-20261125T0215.json",
+      "sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c"
+    },
+    {
+      "file": "memory-guard-trial7-20261125T0215-start.json",
+      "source": "runs/parallel/memory-guard-trial7-20261125T0215-start.json",
+      "sha256": "e682ee3bebdc40271d0dbe27c82fd3daa22f57a4f97c61e052b4ed0a648e0ea7"
+    },
+    {
+      "file": "guard-events-20261125T0214-to-0216.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "e0905f374f4ae7c01e01c3829a270339db730c664ccfa028cbe1137485c16467",
+      "event_count": 13
+    },
+    {
+      "file": "monitor-20261125T0233-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0233-cap7.json",
+      "sha256": "1bd78a591aa620c6deff80c446c3b0452b9c838b8cb5cac0624409c32a436b93"
+    },
+    {
+      "file": "monitor-20261125T0300-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0300-cap7.json",
+      "sha256": "ffa5616b70ffa32302d397a466f5c504d18e5e790ff7a8f388356818400777d9"
+    },
+    {
+      "file": "monitor-20261125T0311-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0311-cap7.json",
+      "sha256": "bf3083915c655ca323ffbbfd7fca4df652e8f02a306af890da532a63e13bdefc"
+    },
+    {
+      "file": "monitor-20261125T0336-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0336-cap7.json",
+      "sha256": "e153238103d6ac1b1e79350caa3a2b265e227582fbba5859af2136726e5ea81a"
+    },
+    {
+      "file": "monitor-20261125T0355-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0355-cap7.json",
+      "sha256": "2ff381c5ab887d006b0f835303693df41dd725ddded33a51e727f004c5a14f4c"
+    },
+    {
+      "file": "monitor-20261125T0420-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0420-cap7.json",
+      "sha256": "7f665f133a13992c3bb50880068e4346b488ee1becc688a0fea0597b81ef717d"
+    },
+    {
+      "file": "monitor-20261125T0438-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0438-cap7.json",
+      "sha256": "fb7e04fd78e0f3a4035bd12f9ccdea549acaa068d56a7b8fed51cdded48bb3dd"
+    },
+    {
+      "file": "guard-events-20261125T0459-packaging.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "88fe78a79503d29ceaf41b9cc20936906e15322fc7fee7b50685d25dc5e73e86",
+      "event_count": 4
+    },
+    {
+      "file": "monitor-20261125T0504-postpack.json",
+      "source": "runs/parallel/monitor-20261125T0504-postpack.json",
+      "sha256": "eba7aa823c4bfbc7d9abd1b582560abbaa24a6cd04e1e73db5b3783643f3f11c"
+    },
+    {
+      "file": "monitor-20261125T0515-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0515-cap7.json",
+      "sha256": "47b88ab44718656cdd3caad1c728f1b8b7d4aa20f506205a4cead7d951357b86"
+    },
+    {
+      "file": "monitor-20261125T0534-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0534-cap7.json",
+      "sha256": "a33c0016a10ce2daf7de140119468be8f2a50b5184b2255bd8f5999ffe3598d4"
+    },
+    {
+      "file": "monitor-20261125T0552-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0552-cap7.json",
+      "sha256": "9833474a6f5b6943322911a11fd74c0f89824bc24bb7ecedc49be72bc4e01ca3"
+    },
+    {
+      "file": "monitor-20261125T0611-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0611-cap7.json",
+      "sha256": "5b164399e23ce22e7c4e05ce956ec2ab43c64dee54f8c4500540cf93756106ae"
+    },
+    {
+      "file": "monitor-20261125T0630-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0630-cap7.json",
+      "sha256": "451a7574b4f56a7d154c14b8fde07e374fcf8cfda0caa41c16568c04fbe36750"
+    },
+    {
+      "file": "monitor-20261125T0649-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0649-cap7.json",
+      "sha256": "56a40997665851ca301f4939a094f49dd82a6acdd8de5ee02c4d9146dd3a231d"
+    },
+    {
+      "file": "monitor-20261125T0707-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0707-cap7.json",
+      "sha256": "fc9d7dd8214f3b33a04dc5463943513ff9b5136492f8d505a4faad8f023fbbf8"
+    },
+    {
+      "file": "monitor-20261125T0726-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0726-cap7.json",
+      "sha256": "860916995bbef5c472576b3f1ddb85537170672718d6f2cb6e9bab9b1ce41d90"
+    },
+    {
+      "file": "monitor-20261125T0745-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0745-cap7.json",
+      "sha256": "7fff483453d8e453b2ef36d0d95940ff982756d87bdfc13b0553b70aa3347f2a"
+    },
+    {
+      "file": "monitor-20261125T0804-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0804-cap7.json",
+      "sha256": "333e13ed6e326f16321e30614b08b9f03e5062c0ad023edce55d1c278e6bca72"
+    },
+    {
+      "file": "monitor-20261125T0823-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0823-cap7.json",
+      "sha256": "548d9bb23177da37734f6223a25ba71b2129b1a1ede1203640b4f634c939cd38"
+    },
+    {
+      "file": "monitor-20261125T0842-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0842-cap7.json",
+      "sha256": "ae92cd3cb18e5bb737f0be5f283b8d2dd13e5b23852fb49f75b06d96b4ace945"
+    },
+    {
+      "file": "monitor-20261125T0900-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0900-cap7.json",
+      "sha256": "cb11fcfbdbfcbb76dc19448549baa6cf55e6c3d7eb5fa2131cc6e9099fe77f4b"
+    },
+    {
+      "file": "guard-events-20261125T0923-no-package.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "0e1244121a5b22087736500b43bc04a198a766648e411112b0dc61f537a5bac3",
+      "event_count": 4
+    },
+    {
+      "file": "monitor-20261125T0919-cap7.json",
+      "source": "runs/parallel/monitor-20261125T0919-cap7.json",
+      "sha256": "9c4134fbd6c7c4b535551415978d591bc6581c17b60d936b7f7981e2d016628b"
+    },
+    {
+      "file": "monitor-20261125T0938-poststop.json",
+      "source": "runs/parallel/monitor-20261125T0938-poststop.json",
+      "sha256": "926156929075ba3363d64ac6e6d0d5c59b9e65da59eb8a91e025d4e32ac5969c"
+    },
+    {
+      "file": "monitor-20261125T0950-poststop.json",
+      "source": "runs/parallel/monitor-20261125T0950-poststop.json",
+      "sha256": "f18581d97220ee298116b80c66f5db9afa067ab1bad382af2c28a0957493c392"
+    },
+    {
+      "file": "monitor-20261125T1009-poststop.json",
+      "source": "runs/parallel/monitor-20261125T1009-poststop.json",
+      "sha256": "3d074c3f6b72ab5f93af9d84cd4ba1df87bdb39472568e00fff788f7ec788521"
+    },
+    {
+      "file": "monitor-20261125T1027-poststop.json",
+      "source": "runs/parallel/monitor-20261125T1027-poststop.json",
+      "sha256": "3360633346b53ffb8296cfd39e05685e624c4aae3333785bafecd41c230eefa2"
+    },
+    {
+      "file": "monitor-20261125T1045-poststop.json",
+      "source": "runs/parallel/monitor-20261125T1045-poststop.json",
+      "sha256": "2569e5934ff2ba4c2d3c3266642c5cfdfe73f693867710eb46748c21d412a211"
+    },
+    {
+      "file": "monitor-20261125T1104-poststop.json",
+      "source": "runs/parallel/monitor-20261125T1104-poststop.json",
+      "sha256": "35383c6eef4ac008071d4f0b9baf1494ca5e10ef3632a8534f7ea6370ce7dfb3"
+    },
+    {
+      "file": "monitor-20261125T1122-poststop.json",
+      "source": "runs/parallel/monitor-20261125T1122-poststop.json",
+      "sha256": "a2d8a82ccfeefe981e0e3b7ab78be410b029f99e703e418d2c5baa713a1a93c7"
+    },
+    {
+      "file": "monitor-20261125T1140-poststop.json",
+      "source": "runs/parallel/monitor-20261125T1140-poststop.json",
+      "sha256": "9366bcead9325b03749f06d58aec0dd4eb38d4c2fb3f6859808768b2cb9c1f1d"
+    },
+    {
+      "file": "monitor-20261125T1158-poststop.json",
+      "source": "runs/parallel/monitor-20261125T1158-poststop.json",
+      "sha256": "4dafc4ad365293a14cbc74078d97d9d3d54c4fcbcd6d6ae12be1976ab7ba4242"
+    },
+    {
+      "file": "monitor-20261125T1217-poststop.json",
+      "source": "runs/parallel/monitor-20261125T1217-poststop.json",
+      "sha256": "d13989e74de18b227131c1819e9a42664275045a58b22bc60ae384a5c406992b"
+    },
+    {
+      "file": "monitor-20261125T1238-postparanoid.json",
+      "source": "runs/parallel/monitor-20261125T1238-postparanoid.json",
+      "sha256": "67e81b92b2e906723175f687d931ef26f8954af4f79507fe9896c0f1d86c2273"
+    },
+    {
+      "file": "monitor-20261125T1257-cap8.json",
+      "source": "runs/parallel/monitor-20261125T1257-cap8.json",
+      "sha256": "d0079e8b2fe1a206d2c088de76ca888dc6352c4046e25a2ec15af571d1a75e80"
+    },
+    {
+      "file": "trial8-postparanoid-20261125T1256-start.json",
+      "source": "runs/parallel/trial8-postparanoid-20261125T1256-start.json",
+      "sha256": "3add9bd4cf37996f4d22686ebab0caff88338efd6762d5f7aa48b03ee5b5df22"
+    },
+    {
+      "file": "trial8-postparanoid-20261125T1256-watchdog.jsonl",
+      "source": "runs/parallel/trial8-postparanoid-20261125T1256-watchdog.jsonl",
+      "sha256": "e7b00dedab736f77bb580b4e4d783e19def6ee31fe3244e4ad48b656e37447e0"
+    },
+    {
+      "file": "trial8-postparanoid-20261125T1256-watchdog-result.json",
+      "source": "runs/parallel/trial8-postparanoid-20261125T1256-watchdog-result.json",
+      "sha256": "e7734da3f1f224a212816eaeff6e549a1ca3c10a59c3cef90a61feb6d7ea5557"
+    },
+    {
+      "file": "memory-guard-policy-pretrial8-postparanoid-20261125T1256.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial8-postparanoid-20261125T1256.json",
+      "sha256": "dc8ef7a277ea36e1e8abb24fe90a5cbe3c0fff67ccb8c33f3fc56a090bdc23c4"
+    },
+    {
+      "file": "memory-guard-policy-postparanoid-cap8.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c"
+    },
+    {
+      "file": "guard-events-20261125T1256-cap8.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "2b6877088c9e47ed96fe8dc97b320636ebae2f89952065c475b6d3c408737851",
+      "event_count": 1
+    },
+    {
+      "file": "monitor-20261125T1305-cap8-followup.json",
+      "source": "runs/parallel/monitor-20261125T1305-cap8-followup.json",
+      "sha256": "823ad724e666bcc998a3a6a4c8a0c71b9bfeac60be8e1495ad254f8bf9db6e2b"
+    },
+    {
+      "file": "trial8-postparanoid-watchdog.py",
+      "source": "runs/parallel/trial8-postparanoid-watchdog.py",
+      "sha256": "56051f2db5d165fa02972afda65e5807d7b1c3a4c833b42cf92911d5a41323c9"
+    },
+    {
+      "file": "monitor-20261125T1325-cap9.json",
+      "source": "runs/parallel/monitor-20261125T1325-cap9.json",
+      "sha256": "3582099af5d28394571d46f75f6d7900b0834f0617153b7e98b00d9d4f7b0432"
+    },
+    {
+      "file": "trial9-postparanoid-20261125T1324-start.json",
+      "source": "runs/parallel/trial9-postparanoid-20261125T1324-start.json",
+      "sha256": "82cacfa9470fd664544b79388f865cdf8bfad75e7355cb0311b9be3dfc266b29"
+    },
+    {
+      "file": "trial9-postparanoid-20261125T1324-watchdog.jsonl",
+      "source": "runs/parallel/trial9-postparanoid-20261125T1324-watchdog.jsonl",
+      "sha256": "08537db08fdef6e43a6a4a685c5cf2a0641e713b4d729c6a7d5f9c5cf2f3628e"
+    },
+    {
+      "file": "trial9-postparanoid-20261125T1324-watchdog-result.json",
+      "source": "runs/parallel/trial9-postparanoid-20261125T1324-watchdog-result.json",
+      "sha256": "4aa523cf7ceb344959d6139f645184ee065b238c2b1d967e12f81d57da245d1e"
+    },
+    {
+      "file": "memory-guard-policy-pretrial9-postparanoid-20261125T1324.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial9-postparanoid-20261125T1324.json",
+      "sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c"
+    },
+    {
+      "file": "trial9-postparanoid-watchdog.py",
+      "source": "runs/parallel/trial9-postparanoid-watchdog.py",
+      "sha256": "21e9b64d52f440925f5dccf98d302a7435eca55e3fcd5b2ba36d113657df593e"
+    },
+    {
+      "file": "memory-guard-policy-postparanoid-cap9.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "47bfeda1b8f0ba712f53560adf5bd543b2dfe04c26f21f828f6bff5b196f694b"
+    },
+    {
+      "file": "guard-events-20261125T1324-cap9.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "5cf1b0ec8e1a7dfe268ebfe43e23b76f683940f798672160674b3072592f95cf",
+      "event_count": 1
+    },
+    {
+      "file": "monitor-20261125T1333-cap9-followup.json",
+      "source": "runs/parallel/monitor-20261125T1333-cap9-followup.json",
+      "sha256": "6c3ee12897df850e230ce896612e746c1f8d9f13943fc7cde0a09ad84bc8dcbe"
+    },
+    {
+      "file": "monitor-20261125T1352-cap9.json",
+      "source": "runs/parallel/monitor-20261125T1352-cap9.json",
+      "sha256": "1f2683f61dc28f4b042e3aac65523cd294cb97ed5fe0362770b533c8ab97d2e7"
+    },
+    {
+      "file": "monitor-20261125T1412-cap10.json",
+      "source": "runs/parallel/monitor-20261125T1412-cap10.json",
+      "sha256": "ab94552133800e3ca68937f947dc3af6d39e88fea73deff57ce9448de70b160a"
+    },
+    {
+      "file": "trial10-postparanoid-20261125T1412-start.json",
+      "source": "runs/parallel/trial10-postparanoid-20261125T1412-start.json",
+      "sha256": "89bae0284a2dfc7df615c64c719830a5404a4e5d722da969d76cd5f4719ea43c"
+    },
+    {
+      "file": "trial10-postparanoid-20261125T1412-watchdog.jsonl",
+      "source": "runs/parallel/trial10-postparanoid-20261125T1412-watchdog.jsonl",
+      "sha256": "7fc01b452eaaf4b54399b879dc970a5718bc1836f23306ce005db990a7c473b3"
+    },
+    {
+      "file": "trial10-postparanoid-20261125T1412-watchdog-result.json",
+      "source": "runs/parallel/trial10-postparanoid-20261125T1412-watchdog-result.json",
+      "sha256": "dbab5a45a1da346021a44cfdbfe08119857c7122798397ccf95db9c3ab04ec8a"
+    },
+    {
+      "file": "memory-guard-policy-pretrial10-postparanoid-20261125T1412.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial10-postparanoid-20261125T1412.json",
+      "sha256": "47bfeda1b8f0ba712f53560adf5bd543b2dfe04c26f21f828f6bff5b196f694b"
+    },
+    {
+      "file": "trial10-postparanoid-watchdog.py",
+      "source": "runs/parallel/trial10-postparanoid-watchdog.py",
+      "sha256": "beb3430bfa1d6309ea500f3587a8863d0639af39f5966ba63d0e5f67975e8d51"
+    },
+    {
+      "file": "memory-guard-policy-postparanoid-cap10.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "2a041012b54fe8bcaa88d677c071f926681910052ec4b7bf2f60fbd59779c5f4"
+    },
+    {
+      "file": "guard-events-20261125T1411-cap10.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "01fb35def5b6fd4f1aada524b1b4f561ecfcb6787235732ff81255e8386c33bc",
+      "event_count": 1
+    },
+    {
+      "file": "monitor-20261125T1419-cap10-followup.json",
+      "source": "runs/parallel/monitor-20261125T1419-cap10-followup.json",
+      "sha256": "90152bba7ff7435b1540ce3beafd9a13912823f243d618850f5bb02b5ba86865"
+    },
+    {
+      "file": "monitor-20261125T1438-cap10.json",
+      "source": "runs/parallel/monitor-20261125T1438-cap10.json",
+      "sha256": "10cfc5fa71ff2e4ef8a7ca208436910cfb54d2e9f51baf5f814ce03cf377423d"
+    },
+    {
+      "file": "monitor-20261125T1458-cap11.json",
+      "source": "runs/parallel/monitor-20261125T1458-cap11.json",
+      "sha256": "c67fc5132b5c9c8323dc83b98019a4070a8a71944505a78df92539297b2653a2"
+    },
+    {
+      "file": "trial11-postparanoid-20261125T1458-start.json",
+      "source": "runs/parallel/trial11-postparanoid-20261125T1458-start.json",
+      "sha256": "511d79b1fb282fac9cd463e62da16d1e7f3163fc22ca1d16ab3370fee6e52b77"
+    },
+    {
+      "file": "trial11-postparanoid-20261125T1458-watchdog.jsonl",
+      "source": "runs/parallel/trial11-postparanoid-20261125T1458-watchdog.jsonl",
+      "sha256": "fc3104bc6f5714e5ecaa2290549ff501a66571d6e7039cef37b88156c20c8b46"
+    },
+    {
+      "file": "trial11-postparanoid-20261125T1458-watchdog-result.json",
+      "source": "runs/parallel/trial11-postparanoid-20261125T1458-watchdog-result.json",
+      "sha256": "dd4756ace4b2492bce928709b5ac8cab1bd8e4a3e3da4e9771a04f47f4287953"
+    },
+    {
+      "file": "memory-guard-policy-pretrial11-postparanoid-20261125T1458.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial11-postparanoid-20261125T1458.json",
+      "sha256": "2a041012b54fe8bcaa88d677c071f926681910052ec4b7bf2f60fbd59779c5f4"
+    },
+    {
+      "file": "trial11-postparanoid-watchdog.py",
+      "source": "runs/parallel/trial11-postparanoid-watchdog.py",
+      "sha256": "58bf14e522efd4f1485b27183cd67b71d3782cf8dea4fcbfa0d917e318218648"
+    },
+    {
+      "file": "memory-guard-policy-postparanoid-cap11.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "295e57f2df53859c94bbb5861270d4a6821204479f0483973a77630ed7d59d2a"
+    },
+    {
+      "file": "guard-events-20261125T1458-cap11.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "0f20905b0d9973b427a388d090f4470a818bc8b48e355f61bf510f33aa4330d8",
+      "event_count": 1
+    },
+    {
+      "file": "monitor-20261125T1506-cap11-followup.json",
+      "source": "runs/parallel/monitor-20261125T1506-cap11-followup.json",
+      "sha256": "f2126d6924f64ad5abc2e455926f22e7f85a70b8fcd50274f660aa60e06f8a0f"
+    },
+    {
+      "file": "monitor-20261125T1526-cap11.json",
+      "source": "runs/parallel/monitor-20261125T1526-cap11.json",
+      "sha256": "041619996c21b720e9567786192a424919fe450cc3ac6ab2702cb8e726c9b0d3"
+    },
+    {
+      "file": "monitor-20261125T1548-cap12.json",
+      "source": "runs/parallel/monitor-20261125T1548-cap12.json",
+      "sha256": "147b67ea5f4c660c8af1094cd212a1816b02b36f31d24911c5c20590c2713784"
+    },
+    {
+      "file": "trial12-postparanoid-20261125T1547-start.json",
+      "source": "runs/parallel/trial12-postparanoid-20261125T1547-start.json",
+      "sha256": "4fb97f894e4287a413a8dc8b5560e836fb90a86e93738fb7eb2e35f243661a14"
+    },
+    {
+      "file": "trial12-postparanoid-20261125T1547-watchdog.jsonl",
+      "source": "runs/parallel/trial12-postparanoid-20261125T1547-watchdog.jsonl",
+      "sha256": "788e109406b286909c02fe079fc43cadcf9c9252656f5ee1377b4c5db1145ac3"
+    },
+    {
+      "file": "trial12-postparanoid-20261125T1547-watchdog-result.json",
+      "source": "runs/parallel/trial12-postparanoid-20261125T1547-watchdog-result.json",
+      "sha256": "6f559996c7d7ca7d8260606a93862e643cbfdec27a445b44f611f51e2a80a48e"
+    },
+    {
+      "file": "memory-guard-policy-pretrial12-postparanoid-20261125T1547.json",
+      "source": "runs/parallel/memory-guard-policy-pretrial12-postparanoid-20261125T1547.json",
+      "sha256": "295e57f2df53859c94bbb5861270d4a6821204479f0483973a77630ed7d59d2a"
+    },
+    {
+      "file": "trial12-postparanoid-watchdog.py",
+      "source": "runs/parallel/trial12-postparanoid-watchdog.py",
+      "sha256": "9eba479e192ea5204a7b420cd20319484b5ba8f8322f8a6cad9ef063b0fc5fe2"
+    },
+    {
+      "file": "memory-guard-policy-postparanoid-cap12.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "098f4b1a1dace3fba17a221271280d2f3bfd94f10833e3c13096718829f461dd"
+    },
+    {
+      "file": "guard-events-20261125T1547-cap12.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "4253c1b894b217a504123c63becb54ef4348b84af674a116eefa05cf4d65b542",
+      "event_count": 1
+    },
+    {
+      "file": "monitor-20261125T1554-cap12-followup.json",
+      "source": "runs/parallel/monitor-20261125T1554-cap12-followup.json",
+      "sha256": "c320e0d0af261d2728fe1b91f9254998f36f4d795cea8ea24137675cdb9e103c"
+    },
+    {
+      "file": "trial12-followup-watchdog-20261125T1601.jsonl",
+      "source": "runs/parallel/trial12-followup-watchdog-20261125T1601.jsonl",
+      "sha256": "d0b6ec95f37550a8ed764db8f6dfc07a7940023235fbafd8c0a2936334f9099a"
+    },
+    {
+      "file": "trial12-followup-watchdog-20261125T1601-result.json",
+      "source": "runs/parallel/trial12-followup-watchdog-20261125T1601-result.json",
+      "sha256": "09c35112db6d02975f111215c5a70cb8734b313a0de1588fd5eb98e1bb5d6f1a"
+    },
+    {
+      "file": "trial12-postparanoid-20261125T1619-decision.json",
+      "source": "runs/parallel/trial12-postparanoid-20261125T1619-decision.json",
+      "sha256": "0dfacaef40e275f33ddf0c96bde432908865bc6fb8086965c8bd26a9f3fdd31c"
+    },
+    {
+      "file": "memory-guard-policy-pre-retain11-20261125T1619.json",
+      "source": "runs/parallel/memory-guard-policy-pre-retain11-20261125T1619.json",
+      "sha256": "098f4b1a1dace3fba17a221271280d2f3bfd94f10833e3c13096718829f461dd"
+    },
+    {
+      "file": "guard-events-20261125T1619-restore11.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "0bf6cae38e6e8a6d26be03429fd70ee2edefe33bf29257321907cdfb78a69d62",
+      "event_count": 1
+    },
+    {
+      "file": "monitor-20261125T1636-cap10-heavy.json",
+      "source": "runs/parallel/monitor-20261125T1636-cap10-heavy.json",
+      "sha256": "8e9df05d64a4d5c4ecd0a0ac3ec064e3b5ee88ff69bc859dcb155a072c3d51f1"
+    },
+    {
+      "file": "guard-cap10-heavy-20261125T1635.json",
+      "source": "runs/parallel/guard-cap10-heavy-20261125T1635.json",
+      "sha256": "8ba7e71a6e4820d7a346f6395f78f729865e02a5aa2316514502b05901515332"
+    },
+    {
+      "file": "memory-guard-policy-precap10-heavy-20261125T1635.json",
+      "source": "runs/parallel/memory-guard-policy-precap10-heavy-20261125T1635.json",
+      "sha256": "295e57f2df53859c94bbb5861270d4a6821204479f0483973a77630ed7d59d2a"
+    },
+    {
+      "file": "memory-guard-policy-heavy-cap10-20261125T1635.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "2a041012b54fe8bcaa88d677c071f926681910052ec4b7bf2f60fbd59779c5f4"
+    },
+    {
+      "file": "guard-events-20261125T1635-cap10-heavy.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "ec265c71c8819148025506cf8b14cf2f7b76e0d35bf983cd41a64be4957b5181",
+      "event_count": 1
+    },
+    {
+      "file": "monitor-20261125T1643-cap10.json",
+      "source": "runs/parallel/monitor-20261125T1643-cap10.json",
+      "sha256": "0962716d3e6ee5e1f047d2c8ed5df8a9eb60c3f679c5d489e320fa33e2f2dd55"
+    },
+    {
+      "file": "monitor-20261125T1702-cap10.json",
+      "source": "runs/parallel/monitor-20261125T1702-cap10.json",
+      "sha256": "7bd4c0e476be946f67aa2680faed377ff9451f8da4c24a31674dbdba06fbdaf7"
+    },
+    {
+      "file": "monitor-20261125T1721-cap10.json",
+      "source": "runs/parallel/monitor-20261125T1721-cap10.json",
+      "sha256": "6fc497b804aaa6db8de84fedc9eea594d270479e73c1784493cf390f3f385207"
+    },
+    {
+      "file": "monitor-20261125T1740-cap10.json",
+      "source": "runs/parallel/monitor-20261125T1740-cap10.json",
+      "sha256": "ca4543250770c991f8311c16acb547872a4735d787201c90854112c58eadf74c"
+    },
+    {
+      "file": "monitor-20261125T1813-cap9-heavy.json",
+      "source": "runs/parallel/monitor-20261125T1813-cap9-heavy.json",
+      "sha256": "6e502e0ab13d5635f7ee997cb310c89e36b0b0d27911f18485b727d0bca45e1d"
+    },
+    {
+      "file": "guard-cap9-heavy-20261125T1812.json",
+      "source": "runs/parallel/guard-cap9-heavy-20261125T1812.json",
+      "sha256": "329771f7c2831ba307bf0a013e89631810956b5b54da5f788d5dcf3685e752e9"
+    },
+    {
+      "file": "memory-guard-policy-precap9-heavy-20261125T1812.json",
+      "source": "runs/parallel/memory-guard-policy-precap9-heavy-20261125T1812.json",
+      "sha256": "2a041012b54fe8bcaa88d677c071f926681910052ec4b7bf2f60fbd59779c5f4"
+    },
+    {
+      "file": "memory-guard-policy-heavy-cap9-20261125T1812.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "47bfeda1b8f0ba712f53560adf5bd543b2dfe04c26f21f828f6bff5b196f694b"
+    },
+    {
+      "file": "guard-events-20261125T1812-cap9-heavy.jsonl",
+      "source": "filtered from verification/performance/free-page-guard-v5/events.jsonl",
+      "sha256": "c5a9fed5b54eedf4d3772b35513118943f89f33c455423bc7ecf16598919f290",
+      "event_count": 1
+    },
+    {
+      "file": "monitor-20261125T1820-cap9.json",
+      "source": "runs/parallel/monitor-20261125T1820-cap9.json",
+      "sha256": "7404af11612976e9092698416e3c6a65efefc9ffe45e0de1478b24e94d6199b8"
+    },
+    {
+      "file": "monitor-20261125T1839-cap9.json",
+      "source": "runs/parallel/monitor-20261125T1839-cap9.json",
+      "sha256": "ebea6dd48c22d1b89c120206ba71c60b1b77bda2f4550e95e40a9ab93779c164"
+    },
+    {
+      "file": "monitor-20261125T1858-cap9.json",
+      "source": "runs/parallel/monitor-20261125T1858-cap9.json",
+      "sha256": "498126f3560949e19fbbf73f2b409025b3860ce546138a432e73e17bf21ec5bd"
+    },
+    {
+      "file": "monitor-20261125T1917-cap9.json",
+      "source": "runs/parallel/monitor-20261125T1917-cap9.json",
+      "sha256": "28b717630226f0cbea48844a3205e752d68ff198a92d8221a38f05ff26398718"
+    },
+    {
+      "file": "monitor-20261125T1937-cap9.json",
+      "source": "runs/parallel/monitor-20261125T1937-cap9.json",
+      "sha256": "3e36cf254254f5dc36b3546babb650dae0923506bdfffc02b27ff2d8f1768050"
+    },
+    {
+      "file": "monitor-20261125T1946-cap9.json",
+      "source": "runs/parallel/monitor-20261125T1946-cap9.json",
+      "sha256": "bb41b282aa51a64fd5910b1345cbac2cbcedda30ad850db49e4393db94032b82"
+    },
+    {
+      "file": "monitor-20261125T2005-cap9.json",
+      "source": "runs/parallel/monitor-20261125T2005-cap9.json",
+      "sha256": "4822284863f35f6d8a215a22df5cc35cd33fbe7de42fd8113124371c3035731f"
+    },
+    {
+      "file": "monitor-20261125T2015-cap9.json",
+      "source": "runs/parallel/monitor-20261125T2015-cap9.json",
+      "sha256": "ac077c91bb520d04a70885782f2e5f31bd6428f52adf92ad2e2c590e717b443e"
+    },
+    {
+      "file": "monitor-20261125T2025-cap9.json",
+      "source": "runs/parallel/monitor-20261125T2025-cap9.json",
+      "sha256": "0c9eb966ee4d79b1e31fa9a1cb911c1d484eff5ffeb18e91de0d5cd6b25531df"
+    },
+    {
+      "file": "monitor-20261125T2035-cap9.json",
+      "source": "runs/parallel/monitor-20261125T2035-cap9.json",
+      "sha256": "1cad6709e32cd6d01f3f3a1a426e35bf3a3ea429dab5ca3d022e69d0d6e07fd3"
+    },
+    {
+      "file": "memory-guard-policy-before8-20261125T210613.json",
+      "source": "runs/parallel/memory-guard-policy-before8-20261125T210613.json",
+      "sha256": "47bfeda1b8f0ba712f53560adf5bd543b2dfe04c26f21f828f6bff5b196f694b"
+    },
+    {
+      "file": "memory-guard-policy-cap8-20261125T2106.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c"
+    },
+    {
+      "file": "monitor-20261125T2054-cap9.json",
+      "source": "runs/parallel/monitor-20261125T2054-cap9.json",
+      "sha256": "959237c50007d6c1e40073f79f538e576a8e7d68b0d78b024ba2c24487cbbb5c"
+    },
+    {
+      "file": "monitor-20261125T2113-cap8.json",
+      "source": "runs/parallel/monitor-20261125T2113-cap8.json",
+      "sha256": "18664ed242b70308cd0cadb3bc86ebfc4a6fa9cdf894071cc8650771b7fd6074"
+    },
+    {
+      "file": "monitor-20261125T2132-cap8.json",
+      "source": "runs/parallel/monitor-20261125T2132-cap8.json",
+      "sha256": "e0d2c35936a0ea2472910b8eb496586029b9a146adc62930755f080cf8a86fd4"
+    },
+    {
+      "file": "monitor-20261125T2138-cap8.json",
+      "source": "runs/parallel/monitor-20261125T2138-cap8.json",
+      "sha256": "b5d35f473923016374622a7c18af336c9eb4ffb83b4bac964a8ec9e781590183"
+    },
+    {
+      "file": "memory-guard-policy-before-final-hold-20261125T214447.json",
+      "source": "runs/parallel/memory-guard-policy-before-final-hold-20261125T214447.json",
+      "sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c"
+    },
+    {
+      "file": "memory-guard-policy-final-hold-20261125T2144.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "969f779489834205c0cd8678a3c362d4fcb3959a03eea2e6983fc77baaed8ae4"
+    },
+    {
+      "file": "memory-guard-policy-before-final-two-20261125T214540.json",
+      "source": "runs/parallel/memory-guard-policy-before-final-two-20261125T214540.json",
+      "sha256": "969f779489834205c0cd8678a3c362d4fcb3959a03eea2e6983fc77baaed8ae4"
+    },
+    {
+      "file": "memory-guard-policy-invalid-two-20261125T214642.json",
+      "source": "runs/parallel/memory-guard-policy-invalid-two-20261125T214642.json",
+      "sha256": "74cfdf6be2f59a2ea191f388de5f165211e04540d8a13902687b8a966794c1f6"
+    },
+    {
+      "file": "memory-guard-policy-before-final-release-20261125T214732.json",
+      "source": "runs/parallel/memory-guard-policy-before-final-release-20261125T214732.json",
+      "sha256": "47bc44fa8c26a6f79f1db05dd84a437f5672eb960ceae6884a958ea05f3e2f0f"
+    },
+    {
+      "file": "memory-guard-policy-final-two-20261125T2147.json",
+      "source": "runs/parallel/memory-guard-policy.json",
+      "sha256": "7b236603eedc73c685fa1ae502d306123f35611e4e91f6bf5fadc540658e153b"
+    },
+    {
+      "file": "original-guard-terminal-status-20261125T2145.json",
+      "source": "alpoge-rh-lean-verification/verification/performance/free-page-guard-v5/status.json",
+      "sha256": "05da8df2bd2f9bc5a8901f1e61eb6a28ce5bc95cd83ad6a31ed76f0cc9559fdb"
+    },
+    {
+      "file": "final-tail-guard-identity-20261125T2147.json",
+      "source": "alpoge-rh-lean-verification/verification/performance/free-page-guard-final-tail/identity.json",
+      "sha256": "1b3f40db12a901da498942619cc9b70bed7632036e7498631a18417772bb5bec"
+    },
+    {
+      "file": "final-tail-guard-events-20261125T2147.jsonl",
+      "source": "alpoge-rh-lean-verification/verification/performance/free-page-guard-final-tail/events.jsonl",
+      "sha256": "31f80c9ed63d81e3d25ce4c5c89d2d68c14de21edf99f4a3499bf24aab81e891"
+    }
+  ],
+  "second_followup": {
+    "monitor_file": "monitor-20261124T1851-cap8.json",
+    "seconds": 1039.131,
+    "independent_pass_delta": 146,
+    "build_pass_delta": 148,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 138.06958389282227,
+    "maximum_sampled_source_worker_rss_gib": 20.854785919189453,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "third_followup": {
+    "monitor_file": "monitor-20261124T1916-cap8.json",
+    "seconds": 1038.123,
+    "independent_pass_delta": 141,
+    "build_pass_delta": 142,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 135.63761520385742,
+    "maximum_sampled_source_worker_rss_gib": 20.566410064697266,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "check_slot_trial": {
+    "four_check_slots": {
+      "monitor_file": "monitor-20261124T1942-cap8.json",
+      "seconds": 1046.145,
+      "build_pass_delta": 197,
+      "independent_pass_delta": 150,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 133.79682159423828,
+      "maximum_sampled_source_worker_rss_gib": 20.893630981445312
+    },
+    "six_check_slots": {
+      "monitor_file": "monitor-20261124T2000-check6.json",
+      "seconds": 1039.014,
+      "build_pass_delta": 110,
+      "independent_pass_delta": 217,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 133.53435897827148,
+      "maximum_sampled_source_worker_rss_gib": 20.612674713134766
+    },
+    "context": "At eight total workers, pending checks reached 346 and the build-to-independent gap was growing. Raising check_jobs from four to six retained the same total worker cap, memory thresholds, and launch rate. Pending checks fell to 128 by 20:18:39 UTC. Different module mixes prevent attributing all throughput change to the policy.",
+    "decision": "Retain eight total workers, six check slots, and one launch per scheduler iteration provisionally while memory-heavy workers persist; re-evaluate when the pending-check backlog drains or worker sizes fall.",
+    "six_check_slots_followup": {
+      "monitor_file": "monitor-20261124T2026-check6.json",
+      "seconds": 1054.019,
+      "build_pass_delta": 173,
+      "independent_pass_delta": 184,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 135.21134185791016,
+      "maximum_sampled_source_worker_rss_gib": 20.37982940673828,
+      "original_process_identities_matched": true,
+      "resource_review_requested": false
+    },
+    "followup_context": "At 20:39 UTC pending checks reached zero, and the 20:26\u201320:44 UTC followup added 173 builds and 184 independent passes while all eight worker slots remained active. No policy change is warranted from this observation; module mix continues to limit causal throughput comparison.",
+    "second_six_check_followup": {
+      "monitor_file": "monitor-20261124T2052-check6.json",
+      "seconds": 1042.244,
+      "build_pass_delta": 177,
+      "independent_pass_delta": 176,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 139.68523788452148,
+      "maximum_sampled_source_worker_rss_gib": 17.805736541748047,
+      "original_process_identities_matched": true,
+      "resource_review_requested": false
+    },
+    "third_six_check_followup": {
+      "monitor_file": "monitor-20261124T2113-check6.json",
+      "seconds": 1042.173,
+      "build_pass_delta": 114,
+      "independent_pass_delta": 112,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 125.88383483886719,
+      "maximum_sampled_source_worker_rss_gib": 23.741962432861328,
+      "original_process_identities_matched": true,
+      "resource_review_requested": false
+    },
+    "fourth_six_check_followup": {
+      "monitor_file": "monitor-20261124T2131-check6.json",
+      "seconds": 1038.81,
+      "build_pass_delta": 45,
+      "independent_pass_delta": 47,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 135.16068267822266,
+      "maximum_sampled_source_worker_rss_gib": 27.10824966430664,
+      "original_process_identities_matched": true,
+      "resource_review_requested": false
+    },
+    "fifth_six_check_followup": {
+      "monitor_file": "monitor-20261124T2149-check6.json",
+      "seconds": 1039.09,
+      "build_pass_delta": 211,
+      "independent_pass_delta": 209,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 137.96467971801758,
+      "maximum_sampled_source_worker_rss_gib": 20.726593017578125,
+      "original_process_identities_matched": true,
+      "resource_review_requested": false
+    },
+    "sixth_six_check_followup": {
+      "monitor_file": "monitor-20261124T2207-check6.json",
+      "seconds": 1040.796,
+      "build_pass_delta": 221,
+      "independent_pass_delta": 223,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 146.59417724609375,
+      "maximum_sampled_source_worker_rss_gib": 21.054553985595703,
+      "original_process_identities_matched": true,
+      "resource_review_requested": false
+    },
+    "seventh_six_check_followup": {
+      "monitor_file": "monitor-20261124T2226-check6.json",
+      "seconds": 1039.581,
+      "build_pass_delta": 210,
+      "independent_pass_delta": 210,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 133.20920944213867,
+      "maximum_sampled_source_worker_rss_gib": 22.5675048828125,
+      "original_process_identities_matched": true,
+      "resource_review_requested": false
+    },
+    "eighth_six_check_followup": {
+      "monitor_file": "monitor-20261124T2244-check6.json",
+      "seconds": 1039.852,
+      "build_pass_delta": 257,
+      "independent_pass_delta": 254,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 144.60993576049805,
+      "maximum_sampled_source_worker_rss_gib": 22.238155364990234,
+      "original_process_identities_matched": true,
+      "resource_review_requested": false
+    }
+  },
+  "later_guard_transitions": {
+    "event_file": "guard-events-20261124T2119-to-2134.jsonl",
+    "event_count": 5,
+    "finding": "The guard paused source admissions at 21:19:47 UTC on 119.274 GiB free, recovered to eight jobs at 21:20:20 UTC, then paused again at 21:31:28 UTC on 119.689 GiB free and entered three-job recovery at 21:31:34 UTC. The 52-second monitor samples did not capture the sub-120 GiB dips; no new proof failure was observed. Recovery remained active at the 21:33:48 UTC status observation.",
+    "resolution": "At 21:45:05 UTC the guard restored eight jobs when free memory reached 168.161 GiB. The second recovery lasted about 13.5 minutes from the 21:31:34 transition. The full 21:31\u201321:45 event slice is preserved separately."
+  },
+  "nine_worker_trial": {
+    "started": "2026-11-24T23:20:49.506336+00:00",
+    "elapsed_seconds": 361.31762911286205,
+    "watchdog_samples": 180,
+    "minimum_observed_free_gib": 141.15887832641602,
+    "build_pass_delta": 102,
+    "independent_pass_delta": 103,
+    "new_failure_delta": 0,
+    "revert_reason": null,
+    "source_identity_matched": true,
+    "guard_identity_matched": true,
+    "qualification": "Six-minute scheduling trial with nine total workers, six check slots, one launch per iteration, unchanged 120/160 GiB stop/resume thresholds. Module mix differs from eight-worker windows; no causal throughput claim. A longer followup watchdog is active.",
+    "long_followup": {
+      "monitor_file": "monitor-20261124T2328-trial9.json",
+      "elapsed_seconds": 1040.251,
+      "build_pass_delta": 300,
+      "independent_pass_delta": 297,
+      "new_failure_delta": 0,
+      "minimum_coarse_sampled_free_gib": 141.0661506652832,
+      "minimum_two_second_sampled_free_gib": 131.70111465454102,
+      "two_second_samples": 519,
+      "maximum_sampled_source_worker_rss_gib": 19.721885681152344,
+      "revert_reason": null,
+      "source_identity_matched": true,
+      "guard_identity_matched": true
+    },
+    "rollback": {
+      "time": "2026-11-24T23:46:52.983173+00:00",
+      "seconds_into_second_followup": 6.017711444757879,
+      "minimum_observed_free_gib": 123.54106521606445,
+      "reason": "free_below_125",
+      "restored_policy_sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c",
+      "source_identity_matched": true,
+      "guard_identity_matched": true,
+      "guard_event_file": "guard-events-20261124T2320-to-2347.jsonl",
+      "guard_applied_eight_at": "2026-11-24T23:46:53.104889+00:00",
+      "qualification": "The 17-minute nine-worker followup was clean, but a later heavy-module mix crossed the trial rollback floor. The eight-worker policy is restored. The guard itself did not enter hold; rollback was triggered by the separate two-second watchdog."
+    },
+    "post_rollback_mixed_window": {
+      "monitor_file": "monitor-20261124T2346-trial9.json",
+      "started": "2026-11-24T23:46:53.320835+00:00",
+      "finished": "2026-11-25T00:04:27.263117+00:00",
+      "elapsed_seconds": 1053.943,
+      "build_pass_delta": 237,
+      "independent_pass_delta": 236,
+      "new_failure_delta": 0,
+      "minimum_coarse_sampled_free_gib": 125.76559829711914,
+      "maximum_sampled_source_worker_rss_gib": 22.351486206054688,
+      "qualification": "The window began just after the watchdog restored the eight-worker policy; it is not a nine-worker throughput window. The two-second watchdog separately measured 123.541 GiB free just before this monitor baseline."
+    }
+  },
+  "post_rollback_eight_worker_window": {
+    "monitor_file": "monitor-20261125T0005-cap8.json",
+    "started": "2026-11-25T00:05:11.053580+00:00",
+    "finished": "2026-11-25T00:22:30.767867+00:00",
+    "elapsed_seconds": 1039.714,
+    "build_pass_delta": 271,
+    "independent_pass_delta": 268,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 146.07253646850586,
+    "maximum_sampled_source_worker_rss_gib": 18.105796813964844,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "post_rollback_second_eight_worker_window": {
+    "monitor_file": "monitor-20261125T0023-cap8.json",
+    "started": "2026-11-25T00:23:43.603167+00:00",
+    "finished": "2026-11-25T00:41:04.976500+00:00",
+    "elapsed_seconds": 1041.373,
+    "build_pass_delta": 275,
+    "independent_pass_delta": 273,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 153.73975372314453,
+    "maximum_sampled_source_worker_rss_gib": 18.087295532226562,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "post_rollback_third_eight_worker_window": {
+    "monitor_file": "monitor-20261125T0042-cap8.json",
+    "started": "2026-11-25T00:42:02.914231+00:00",
+    "finished": "2026-11-25T00:59:26.546634+00:00",
+    "elapsed_seconds": 1043.632,
+    "build_pass_delta": 258,
+    "independent_pass_delta": 258,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 138.50634765625,
+    "maximum_sampled_source_worker_rss_gib": 19.104228973388672,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "post_rollback_fourth_eight_worker_window": {
+    "monitor_file": "monitor-20261125T0100-cap8.json",
+    "started": "2026-11-25T01:00:37.793280+00:00",
+    "finished": "2026-11-25T01:17:58.645179+00:00",
+    "elapsed_seconds": 1040.852,
+    "build_pass_delta": 180,
+    "independent_pass_delta": 181,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 137.7762336730957,
+    "maximum_sampled_source_worker_rss_gib": 19.4930419921875,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "post_rollback_fifth_eight_worker_window": {
+    "monitor_file": "monitor-20261125T0118-cap8.json",
+    "started": "2026-11-25T01:18:54.309448+00:00",
+    "finished": "2026-11-25T01:36:17.996434+00:00",
+    "elapsed_seconds": 1043.687,
+    "build_pass_delta": 174,
+    "independent_pass_delta": 177,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 123.57461166381836,
+    "maximum_sampled_source_worker_rss_gib": 21.41655731201172,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "post_rollback_sixth_eight_worker_window": {
+    "monitor_file": "monitor-20261125T0137-cap8.json",
+    "started": "2026-11-25T01:37:33.076331+00:00",
+    "finished": "2026-11-25T01:54:57.644173+00:00",
+    "elapsed_seconds": 1044.568,
+    "build_pass_delta": 170,
+    "independent_pass_delta": 172,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 129.926513671875,
+    "maximum_sampled_source_worker_rss_gib": 21.497303009033203,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "post_rollback_seventh_eight_worker_window": {
+    "monitor_file": "monitor-20261125T0155-cap8.json",
+    "guard_event_file": "guard-events-20261125T0155-to-0157.jsonl",
+    "started": "2026-11-25T01:55:56.931765+00:00",
+    "finished": "2026-11-25T02:13:17.079376+00:00",
+    "elapsed_seconds": 1040.148,
+    "build_pass_delta": 165,
+    "independent_pass_delta": 167,
+    "new_failure_delta": 0,
+    "minimum_coarse_sampled_free_gib": 128.9958267211914,
+    "minimum_guard_observed_free_gib": 119.42449569702148,
+    "maximum_sampled_source_worker_rss_gib": 20.863651275634766,
+    "guard_pauses": 3,
+    "qualification": "The 52-second monitor missed three short guard pauses at 01:55:08, 01:56:20, and 01:56:55 UTC. The guard recovered to eight jobs each time by 01:55:20, 01:56:31, and 01:57:02 UTC. Its 119.424 GiB low is the relevant free-memory minimum; the monitor 128.996 GiB low alone is incomplete."
+  },
+  "seven_worker_trial": {
+    "start_file": "memory-guard-trial7-20261125T0215-start.json",
+    "mixed_monitor_file": "monitor-20261125T0214-cap8.json",
+    "guard_event_file": "guard-events-20261125T0214-to-0216.jsonl",
+    "policy_sha256": "dc8ef7a277ea36e1e8abb24fe90a5cbe3c0fff67ccb8c33f3fc56a090bdc23c4",
+    "mixed_window_independent_pass_delta": 142,
+    "mixed_window_build_pass_delta": 139,
+    "mixed_window_new_failure_delta": 0,
+    "mixed_window_minimum_coarse_sampled_free_gib": 120.70808029174805,
+    "pretrial_guard_pauses": 4,
+    "pretrial_minimum_guard_observed_free_gib": 118.34838485717773,
+    "post_apply_guard_transitions": 0,
+    "qualification": "The 02:14\u201302:32 monitor spans eight and seven workers, so it is not a throughput comparison. The clean 02:33\u201302:50 seven-worker window added 139 builds and 139 independent passes, with no new proof failure or source process identity change. Its 52-second samples saw at least 127.199 GiB free and up to 21.220 GiB source-worker RSS. The guard event log shows no transition after the seven-job policy was applied at 02:16:03 UTC, including through the clean window. Different module mixes prevent a causal throughput comparison with eight workers.",
+    "clean_monitor_file": "monitor-20261125T0233-cap7.json",
+    "clean_window": {
+      "started": "2026-11-25T02:33:06.219938+00:00",
+      "finished": "2026-11-25T02:50:44.603082+00:00",
+      "elapsed_seconds": 1058.384,
+      "samples": 21,
+      "count_deltas": {
+        "lean_pass": 138,
+        "lean4lean_pass": 139,
+        "build_pass": 139,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 127.19889068603516,
+      "original_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 20,
+      "maximum_sampled_source_worker_rss_gib": 21.22028350830078,
+      "source_worker_observation_errors": [],
+      "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "post_apply_guard_transitions_through_clean_window": 0,
+    "second_clean_monitor_file": "monitor-20261125T0300-cap7.json",
+    "second_clean_window": {
+      "started": "2026-11-25T02:59:18.491496+00:00",
+      "finished": "2026-11-25T03:09:42.660293+00:00",
+      "elapsed_seconds": 624.169,
+      "samples": 13,
+      "count_deltas": {
+        "lean_pass": 89,
+        "lean4lean_pass": 88,
+        "build_pass": 88,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 124.28951644897461,
+      "original_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 12,
+      "maximum_sampled_source_worker_rss_gib": 20.47128677368164,
+      "source_worker_observation_errors": [],
+      "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "post_apply_guard_transitions_through_second_clean_window": 0,
+    "third_clean_monitor_file": "monitor-20261125T0311-cap7.json",
+    "third_clean_window": {
+      "started": "2026-11-25T03:10:52.551032+00:00",
+      "finished": "2026-11-25T03:28:13.297108+00:00",
+      "elapsed_seconds": 1040.746,
+      "samples": 21,
+      "count_deltas": {
+        "lean_pass": 179,
+        "lean4lean_pass": 181,
+        "build_pass": 180,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 136.36336517333984,
+      "original_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 20,
+      "maximum_sampled_source_worker_rss_gib": 21.812820434570312,
+      "source_worker_observation_errors": [],
+      "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "post_apply_guard_transitions_through_third_clean_window": 0,
+    "fourth_clean_monitor_file": "monitor-20261125T0336-cap7.json",
+    "fourth_clean_window": {
+      "started": "2026-11-25T03:35:54.029389+00:00",
+      "finished": "2026-11-25T03:53:14.592833+00:00",
+      "elapsed_seconds": 1040.563,
+      "samples": 21,
+      "count_deltas": {
+        "lean_pass": 144,
+        "lean4lean_pass": 143,
+        "build_pass": 144,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 126.81045913696289,
+      "original_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 20,
+      "maximum_sampled_source_worker_rss_gib": 21.829410552978516,
+      "source_worker_observation_errors": [],
+      "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "post_apply_guard_transitions_through_fourth_clean_window": 0,
+    "fifth_clean_monitor_file": "monitor-20261125T0355-cap7.json",
+    "fifth_clean_window": {
+      "started": "2026-11-25T03:54:37.411974+00:00",
+      "finished": "2026-11-25T04:11:57.677045+00:00",
+      "elapsed_seconds": 1040.266,
+      "samples": 21,
+      "count_deltas": {
+        "lean_pass": 137,
+        "lean4lean_pass": 136,
+        "build_pass": 136,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 131.939453125,
+      "original_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 20,
+      "maximum_sampled_source_worker_rss_gib": 22.19500732421875,
+      "source_worker_observation_errors": [],
+      "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "post_apply_guard_transitions_through_fifth_clean_window": 0,
+    "sixth_clean_monitor_file": "monitor-20261125T0420-cap7.json",
+    "sixth_clean_window": {
+      "started": "2026-11-25T04:19:34.115647+00:00",
+      "finished": "2026-11-25T04:36:55.174051+00:00",
+      "elapsed_seconds": 1041.059,
+      "samples": 21,
+      "count_deltas": {
+        "lean_pass": 162,
+        "lean4lean_pass": 162,
+        "build_pass": 161,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 125.52392196655273,
+      "original_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 20,
+      "maximum_sampled_source_worker_rss_gib": 21.604686737060547,
+      "source_worker_observation_errors": [],
+      "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "post_apply_guard_transitions_through_sixth_clean_window": 0,
+    "seventh_clean_monitor_file": "monitor-20261125T0438-cap7.json",
+    "seventh_clean_window": {
+      "started": "2026-11-25T04:38:23.173667+00:00",
+      "finished": "2026-11-25T04:55:44.499745+00:00",
+      "elapsed_seconds": 1041.326,
+      "samples": 21,
+      "count_deltas": {
+        "lean_pass": 144,
+        "lean4lean_pass": 144,
+        "build_pass": 144,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 126.31166076660156,
+      "original_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 20,
+      "maximum_sampled_source_worker_rss_gib": 21.08747100830078,
+      "source_worker_observation_errors": [],
+      "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "post_apply_guard_transitions_through_seventh_clean_window": 0
+  },
+  "post_seventh_window_packaging_guard_event": {
+    "event_file": "guard-events-20261125T0459-packaging.jsonl",
+    "first_stop": "2026-11-25T04:59:07.264951+00:00",
+    "minimum_guard_observed_free_gib": 119.62203216552734,
+    "returned_full": "2026-11-25T04:59:39.399277+00:00",
+    "event_count": 4,
+    "qualification": "This short guard pause coincided with archive packaging, which was running at the time. The event log alone does not establish that packaging caused the dip. No proof process was signaled; the original scheduler and checker remained live with matching identities. A clean post-packaging window is needed before changing the seven-worker policy."
+  },
+  "post_packaging_seven_worker_window": {
+    "started": "2026-11-25T05:03:54.602394+00:00",
+    "finished": "2026-11-25T05:14:18.592038+00:00",
+    "elapsed_seconds": 623.99,
+    "samples": 13,
+    "count_deltas": {
+      "lean_pass": 69,
+      "lean4lean_pass": 68,
+      "build_pass": 67,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 122.81829833984375,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 12,
+    "maximum_sampled_source_worker_rss_gib": 21.766151428222656,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0504-postpack.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_second_seven_worker_window": {
+    "started": "2026-11-25T05:15:06.497485+00:00",
+    "finished": "2026-11-25T05:32:27.608331+00:00",
+    "elapsed_seconds": 1041.111,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 143,
+      "lean4lean_pass": 145,
+      "build_pass": 147,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 123.74235153198242,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 23.145858764648438,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0515-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_third_seven_worker_window": {
+    "started": "2026-11-25T05:33:59.748421+00:00",
+    "finished": "2026-11-25T05:51:20.587784+00:00",
+    "elapsed_seconds": 1040.839,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 176,
+      "lean4lean_pass": 176,
+      "build_pass": 177,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 134.8025131225586,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 20.03183364868164,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0534-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_fourth_seven_worker_window": {
+    "started": "2026-11-25T05:52:34.635442+00:00",
+    "finished": "2026-11-25T06:09:57.314966+00:00",
+    "elapsed_seconds": 1042.679,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 161,
+      "lean4lean_pass": 167,
+      "build_pass": 163,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 130.7503890991211,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 22.274429321289062,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0552-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_fifth_seven_worker_window": {
+    "started": "2026-11-25T06:11:20.360713+00:00",
+    "finished": "2026-11-25T06:28:43.029766+00:00",
+    "elapsed_seconds": 1042.669,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 150,
+      "lean4lean_pass": 150,
+      "build_pass": 152,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 128.41043090820312,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 23.77590560913086,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0611-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_sixth_seven_worker_window": {
+    "started": "2026-11-25T06:30:01.379409+00:00",
+    "finished": "2026-11-25T06:47:24.367153+00:00",
+    "elapsed_seconds": 1042.988,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 138,
+      "lean4lean_pass": 139,
+      "build_pass": 135,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 131.60676193237305,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 22.114849090576172,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0630-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_seventh_seven_worker_window": {
+    "started": "2026-11-25T06:48:52.091063+00:00",
+    "finished": "2026-11-25T07:06:15.994966+00:00",
+    "elapsed_seconds": 1043.903,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 275,
+      "lean4lean_pass": 275,
+      "build_pass": 274,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 128.02261352539062,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 21.22274398803711,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0649-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_eighth_seven_worker_window": {
+    "started": "2026-11-25T07:07:31.874522+00:00",
+    "finished": "2026-11-25T07:24:57.055517+00:00",
+    "elapsed_seconds": 1045.181,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 308,
+      "lean4lean_pass": 308,
+      "build_pass": 310,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 153.53457641601562,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 12.058769226074219,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0707-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_ninth_seven_worker_window": {
+    "started": "2026-11-25T07:26:28.700424+00:00",
+    "finished": "2026-11-25T07:43:52.522682+00:00",
+    "elapsed_seconds": 1043.822,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 271,
+      "lean4lean_pass": 271,
+      "build_pass": 268,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 146.78597259521484,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 16.410381317138672,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0726-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_tenth_seven_worker_window": {
+    "started": "2026-11-25T07:45:01.604626+00:00",
+    "finished": "2026-11-25T08:02:25.113130+00:00",
+    "elapsed_seconds": 1043.509,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 243,
+      "lean4lean_pass": 243,
+      "build_pass": 247,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 129.0143699645996,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 22.543323516845703,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0745-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_eleventh_seven_worker_window": {
+    "started": "2026-11-25T08:03:50.284548+00:00",
+    "finished": "2026-11-25T08:21:14.001889+00:00",
+    "elapsed_seconds": 1043.717,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 221,
+      "lean4lean_pass": 221,
+      "build_pass": 221,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 123.89899444580078,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 23.13532257080078,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0804-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_twelfth_seven_worker_window": {
+    "started": "2026-11-25T08:22:38.482278+00:00",
+    "finished": "2026-11-25T08:40:04.701343+00:00",
+    "elapsed_seconds": 1046.219,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 262,
+      "lean4lean_pass": 261,
+      "build_pass": 261,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 146.93290328979492,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 16.712581634521484,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0823-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_thirteenth_seven_worker_window": {
+    "started": "2026-11-25T08:41:39.673318+00:00",
+    "finished": "2026-11-25T08:59:04.076210+00:00",
+    "elapsed_seconds": 1044.403,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 201,
+      "lean4lean_pass": 201,
+      "build_pass": 203,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 138.83713912963867,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 21.793643951416016,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0842-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "post_packaging_fourteenth_seven_worker_window": {
+    "started": "2026-11-25T09:00:24.461499+00:00",
+    "finished": "2026-11-25T09:17:49.877630+00:00",
+    "elapsed_seconds": 1045.416,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 155,
+      "lean4lean_pass": 154,
+      "build_pass": 154,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 124.7104377746582,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 21.598682403564453,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0900-cap7.json",
+    "guard_transitions_after_0459_recovery": 0
+  },
+  "second_seven_worker_guard_stop": {
+    "event_file": "guard-events-20261125T0923-no-package.jsonl",
+    "monitor_file": "monitor-20261125T0919-cap7.json",
+    "stop": "2026-11-25T09:23:43.033429+00:00",
+    "minimum_guard_observed_free_gib": 119.72137451171875,
+    "minimum_coarse_sampled_free_gib": 118.80877685546875,
+    "returned_full": "2026-11-25T09:23:55.085855+00:00",
+    "event_count": 4,
+    "qualification": "This short stop occurred without archive packaging. The guard stopped new admissions and recovered automatically; no proof process was signaled. The monitor added 181 independent passes and no new failure. No further guard transition occurred through 09:36:49 UTC. One isolated stop does not yet establish repeated cycling, but the seven-worker cap has a narrow memory margin."
+  },
+  "after_0923_stop_clean_window": {
+    "started": "2026-11-25T09:37:51.003352+00:00",
+    "finished": "2026-11-25T09:48:18.124647+00:00",
+    "elapsed_seconds": 627.121,
+    "samples": 13,
+    "count_deltas": {
+      "lean_pass": 153,
+      "lean4lean_pass": 152,
+      "build_pass": 152,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 147.9593162536621,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 12,
+    "maximum_sampled_source_worker_rss_gib": 15.341346740722656,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0938-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_second_clean_window": {
+    "started": "2026-11-25T09:49:34.083603+00:00",
+    "finished": "2026-11-25T10:07:53.314906+00:00",
+    "elapsed_seconds": 1099.231,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 240,
+      "lean4lean_pass": 239,
+      "build_pass": 242,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 145.38529586791992,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 16.645545959472656,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T0950-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_third_clean_window": {
+    "started": "2026-11-25T10:09:06.614879+00:00",
+    "finished": "2026-11-25T10:26:33.200693+00:00",
+    "elapsed_seconds": 1046.586,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 245,
+      "lean4lean_pass": 245,
+      "build_pass": 244,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 142.90155410766602,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 21.396286010742188,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1009-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_fourth_clean_window": {
+    "started": "2026-11-25T10:27:12.523147+00:00",
+    "finished": "2026-11-25T10:44:38.603007+00:00",
+    "elapsed_seconds": 1046.08,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 179,
+      "lean4lean_pass": 178,
+      "build_pass": 179,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 120.78953170776367,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 24.37110137939453,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1027-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_fifth_clean_window": {
+    "started": "2026-11-25T10:45:34.645814+00:00",
+    "finished": "2026-11-25T11:03:00.180450+00:00",
+    "elapsed_seconds": 1045.535,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 241,
+      "lean4lean_pass": 241,
+      "build_pass": 246,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 136.3148078918457,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 24.550148010253906,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1045-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_sixth_clean_window": {
+    "started": "2026-11-25T11:03:43.980625+00:00",
+    "finished": "2026-11-25T11:21:09.899739+00:00",
+    "elapsed_seconds": 1045.919,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 276,
+      "lean4lean_pass": 275,
+      "build_pass": 274,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 151.49570083618164,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 13.167243957519531,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1104-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_seventh_clean_window": {
+    "started": "2026-11-25T11:22:06.540139+00:00",
+    "finished": "2026-11-25T11:39:33.085826+00:00",
+    "elapsed_seconds": 1046.545,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 256,
+      "lean4lean_pass": 255,
+      "build_pass": 260,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 136.2767448425293,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 19.206764221191406,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1122-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_eighth_clean_window": {
+    "started": "2026-11-25T11:40:15.317413+00:00",
+    "finished": "2026-11-25T11:57:41.553020+00:00",
+    "elapsed_seconds": 1046.236,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 249,
+      "lean4lean_pass": 250,
+      "build_pass": 249,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 143.52868270874023,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 14.69736099243164,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1140-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_ninth_clean_window": {
+    "started": "2026-11-25T11:58:34.316425+00:00",
+    "finished": "2026-11-25T12:16:00.435251+00:00",
+    "elapsed_seconds": 1046.119,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 246,
+      "lean4lean_pass": 245,
+      "build_pass": 247,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 143.42339706420898,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 16.251922607421875,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1158-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "after_0923_stop_tenth_clean_window": {
+    "started": "2026-11-25T12:16:41.906727+00:00",
+    "finished": "2026-11-25T12:34:08.687624+00:00",
+    "elapsed_seconds": 1046.781,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 247,
+      "lean4lean_pass": 250,
+      "build_pass": 249,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 144.8368263244629,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 13.731796264648438,
+    "source_worker_observation_errors": [],
+    "next_action": "Inspect any flagged resource concern without treating it as a proof verdict. Continue original live verification jobs when resource conditions allow. The deferred Encard replay still requires an actual successful retry. Full source coverage, headline/axiom audits, paranoid verdict with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1217-poststop.json",
+    "guard_transitions_after_0923_recovery": 0
+  },
+  "post_paranoid_seven_worker_baseline": {
+    "started": "2026-11-25T12:37:44.704067+00:00",
+    "finished": "2026-11-25T12:55:51.320046+00:00",
+    "elapsed_seconds": 1086.616,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 261,
+      "lean4lean_pass": 262,
+      "build_pass": 259,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 223.92781829833984,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 20.347209930419922,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Require the paranoid post-exit audit verdict, deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume.",
+    "monitor_file": "monitor-20261125T1238-postparanoid.json",
+    "guard_transitions_after_0923_recovery": 0,
+    "qualification": "The paranoid checker had exited and its post-exit audit accepted before this baseline. This window still used seven workers. The original full-export checker identity is intentionally absent from V5 monitoring; source, guard, headline watcher, and suspended xmrig identities remain pinned."
+  },
+  "post_paranoid_eight_worker_trial": {
+    "start_file": "trial8-postparanoid-20261125T1256-start.json",
+    "monitor_file": "monitor-20261125T1257-cap8.json",
+    "watchdog_file": "trial8-postparanoid-20261125T1256-watchdog.jsonl",
+    "watchdog_result_file": "trial8-postparanoid-20261125T1256-watchdog-result.json",
+    "guard_event_file": "guard-events-20261125T1256-cap8.jsonl",
+    "policy_sha256": "e6e33784e0eb4ade36362f60e7fd03d195af2ec847d4f67fea97c7b70e09006c",
+    "elapsed_seconds": 361.34443246386945,
+    "watchdog_samples": 180,
+    "minimum_two_second_sampled_free_gib": 228.36341094970703,
+    "independent_pass_delta": 112,
+    "build_pass_delta": 111,
+    "new_failure_delta": 0,
+    "revert_reason": null,
+    "pinned_process_identities_matched": true,
+    "qualification": "Six-minute scheduling trial after the paranoid checker exited. Eight total workers, six check slots, one launch per iteration, unchanged 120/160 GiB guard. The 7-to-8 policy application is the only guard event. Module mix differs from the seven-worker baseline, so this is not a causal throughput comparison. A longer followup is still required."
+  },
+  "post_paranoid_eight_worker_long_followup": {
+    "started": "2026-11-25T13:04:50.987057+00:00",
+    "finished": "2026-11-25T13:22:58.103783+00:00",
+    "elapsed_seconds": 1087.116,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 301,
+      "lean4lean_pass": 301,
+      "build_pass": 301,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 230.06796646118164,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 12.99905014038086,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1305-cap8-followup.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "17.4-minute followup after the six-minute trial, at eight workers/six checks/one launch. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_nine_worker_trial": {
+    "start_file": "trial9-postparanoid-20261125T1324-start.json",
+    "monitor_file": "monitor-20261125T1325-cap9.json",
+    "watchdog_file": "trial9-postparanoid-20261125T1324-watchdog.jsonl",
+    "watchdog_result_file": "trial9-postparanoid-20261125T1324-watchdog-result.json",
+    "guard_event_file": "guard-events-20261125T1324-cap9.jsonl",
+    "policy_sha256": "47bfeda1b8f0ba712f53560adf5bd543b2dfe04c26f21f828f6bff5b196f694b",
+    "elapsed_seconds": 361.40156289283186,
+    "watchdog_samples": 180,
+    "minimum_two_second_sampled_free_gib": 224.32028579711914,
+    "independent_pass_delta": 128,
+    "build_pass_delta": 128,
+    "new_failure_delta": 0,
+    "revert_reason": null,
+    "pinned_process_identities_matched": true,
+    "qualification": "Six-minute scheduling trial after the paranoid checker exited and a clean eight-worker followup. Nine total workers, six check slots, one launch per iteration, unchanged 120/160 GiB guard. The 8-to-9 policy application is the only guard event. Module mix differs from prior windows, so this is not a causal throughput comparison. A longer followup is still required."
+  },
+  "post_paranoid_nine_worker_long_followup": {
+    "started": "2026-11-25T13:32:50.480311+00:00",
+    "finished": "2026-11-25T13:50:58.475550+00:00",
+    "elapsed_seconds": 1087.995,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 296,
+      "lean4lean_pass": 296,
+      "build_pass": 296,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 219.60025024414062,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 15.610702514648438,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1333-cap9-followup.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute followup after the six-minute trial, at nine workers/six checks/one launch. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_nine_worker_second_followup": {
+    "started": "2026-11-25T13:52:09.822774+00:00",
+    "finished": "2026-11-25T14:10:17.080015+00:00",
+    "elapsed_seconds": 1087.258,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 313,
+      "lean4lean_pass": 313,
+      "build_pass": 314,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 221.95874404907227,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 17.17165756225586,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1352-cap9.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute second followup at nine workers/six checks/one launch. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_ten_worker_trial": {
+    "start_file": "trial10-postparanoid-20261125T1412-start.json",
+    "monitor_file": "monitor-20261125T1412-cap10.json",
+    "watchdog_file": "trial10-postparanoid-20261125T1412-watchdog.jsonl",
+    "watchdog_result_file": "trial10-postparanoid-20261125T1412-watchdog-result.json",
+    "guard_event_file": "guard-events-20261125T1411-cap10.jsonl",
+    "policy_sha256": "2a041012b54fe8bcaa88d677c071f926681910052ec4b7bf2f60fbd59779c5f4",
+    "elapsed_seconds": 361.38414662797004,
+    "watchdog_samples": 180,
+    "minimum_two_second_sampled_free_gib": 219.8901710510254,
+    "independent_pass_delta": 126,
+    "build_pass_delta": 125,
+    "new_failure_delta": 0,
+    "revert_reason": null,
+    "pinned_process_identities_matched": true,
+    "qualification": "Six-minute scheduling trial after two clean nine-worker followups. Ten total workers, six check slots, one launch per iteration, unchanged 120/160 GiB guard. The 9-to-10 policy application is the only guard event. Module mix differs from prior windows, so this is not a causal throughput comparison. A longer followup is still required."
+  },
+  "post_paranoid_ten_worker_long_followup": {
+    "started": "2026-11-25T14:19:29.855707+00:00",
+    "finished": "2026-11-25T14:37:36.774262+00:00",
+    "elapsed_seconds": 1086.919,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 368,
+      "lean4lean_pass": 370,
+      "build_pass": 368,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 218.47885513305664,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 13.705429077148438,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1419-cap10-followup.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute followup after the six-minute trial, at ten workers/six checks/one launch. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_ten_worker_second_followup": {
+    "started": "2026-11-25T14:38:39.584597+00:00",
+    "finished": "2026-11-25T14:56:46.662983+00:00",
+    "elapsed_seconds": 1087.078,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 364,
+      "lean4lean_pass": 364,
+      "build_pass": 363,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 220.19017791748047,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 16.355117797851562,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1438-cap10.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute second followup at ten workers/six checks/one launch. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_eleven_worker_trial": {
+    "start_file": "trial11-postparanoid-20261125T1458-start.json",
+    "monitor_file": "monitor-20261125T1458-cap11.json",
+    "watchdog_file": "trial11-postparanoid-20261125T1458-watchdog.jsonl",
+    "watchdog_result_file": "trial11-postparanoid-20261125T1458-watchdog-result.json",
+    "guard_event_file": "guard-events-20261125T1458-cap11.jsonl",
+    "policy_sha256": "295e57f2df53859c94bbb5861270d4a6821204479f0483973a77630ed7d59d2a",
+    "elapsed_seconds": 361.3726629661396,
+    "watchdog_samples": 180,
+    "minimum_two_second_sampled_free_gib": 213.73079681396484,
+    "independent_pass_delta": 130,
+    "build_pass_delta": 141,
+    "new_failure_delta": 0,
+    "revert_reason": null,
+    "pinned_process_identities_matched": true,
+    "qualification": "Six-minute scheduling trial after two clean ten-worker followups. Eleven total workers, six check slots, one launch per iteration, unchanged 120/160 GiB guard. The 10-to-11 policy application is the only guard event. Module mix differs from prior windows, so this is not a causal throughput comparison. A longer followup is still required."
+  },
+  "post_paranoid_eleven_worker_long_followup": {
+    "started": "2026-11-25T15:06:11.801448+00:00",
+    "finished": "2026-11-25T15:24:28.721034+00:00",
+    "elapsed_seconds": 1096.92,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 386,
+      "lean4lean_pass": 386,
+      "build_pass": 421,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 217.26825714111328,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 17.221607208251953,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1506-cap11-followup.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.3-minute followup after the six-minute trial, at eleven workers/six checks/one launch. The full guard event log has no transition after the 10-to-11 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_eleven_worker_second_followup": {
+    "started": "2026-11-25T15:25:28.560192+00:00",
+    "finished": "2026-11-25T15:43:39.917316+00:00",
+    "elapsed_seconds": 1091.357,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 387,
+      "lean4lean_pass": 387,
+      "build_pass": 357,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 216.9342918395996,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 14.701000213623047,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1526-cap11.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.2-minute second followup at eleven workers/six checks/one launch. The full guard event log has no transition after the 10-to-11 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_twelve_worker_trial": {
+    "start_file": "trial12-postparanoid-20261125T1547-start.json",
+    "monitor_file": "monitor-20261125T1548-cap12.json",
+    "watchdog_file": "trial12-postparanoid-20261125T1547-watchdog.jsonl",
+    "watchdog_result_file": "trial12-postparanoid-20261125T1547-watchdog-result.json",
+    "guard_event_file": "guard-events-20261125T1547-cap12.jsonl",
+    "policy_sha256": "098f4b1a1dace3fba17a221271280d2f3bfd94f10833e3c13096718829f461dd",
+    "elapsed_seconds": 361.3937657652423,
+    "watchdog_samples": 180,
+    "minimum_two_second_sampled_free_gib": 206.70309448242188,
+    "independent_pass_delta": 117,
+    "build_pass_delta": 142,
+    "new_failure_delta": 0,
+    "revert_reason": null,
+    "pinned_process_identities_matched": true,
+    "qualification": "Six-minute scheduling trial after two clean eleven-worker followups. Twelve total workers, six check slots, one launch per iteration, unchanged 120/160 GiB guard. The 11-to-12 policy application is the only guard event. Module mix differs from prior windows, so this is not a causal throughput comparison. A longer followup is still required."
+  },
+  "post_paranoid_twelve_worker_long_followup": {
+    "started": "2026-11-25T15:54:47.091390+00:00",
+    "finished": "2026-11-25T16:12:58.183478+00:00",
+    "elapsed_seconds": 1091.092,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 360,
+      "lean4lean_pass": 360,
+      "build_pass": 388,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 200.14545822143555,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 16.944698333740234,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1554-cap12-followup.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.2-minute followup after the six-minute trial, at twelve workers/six checks/one launch. The full guard event log has no transition after the 11-to-12 policy application. A separate two-second watchdog remains live through about 16:19 UTC; its final minimum and rollback result are pending."
+  },
+  "post_paranoid_twelve_worker_followup_watchdog": {
+    "log_file": "trial12-followup-watchdog-20261125T1601.jsonl",
+    "result_file": "trial12-followup-watchdog-20261125T1601-result.json",
+    "decision_file": "trial12-postparanoid-20261125T1619-decision.json",
+    "restore_event_file": "guard-events-20261125T1619-restore11.jsonl",
+    "seconds": 1080.2493192460388,
+    "samples": 538,
+    "minimum_two_second_sampled_free_gib": 191.64341354370117,
+    "revert_reason": null,
+    "source_identity_matched": true,
+    "guard_identity_matched": true,
+    "qualification": "The 18-minute watchdog completed without automatic rollback, but its minimum was only 1.643 GiB above the 190 GiB review floor. Eleven workers were restored separately at 16:19:55 UTC under matched source/guard identities. No proof process was signaled."
+  },
+  "post_paranoid_heavy_mix_ten_worker_reduction": {
+    "decision_file": "guard-cap10-heavy-20261125T1635.json",
+    "monitor_file": "monitor-20261125T1636-cap10-heavy.json",
+    "guard_event_file": "guard-events-20261125T1635-cap10-heavy.jsonl",
+    "policy_sha256": "2a041012b54fe8bcaa88d677c071f926681910052ec4b7bf2f60fbd59779c5f4",
+    "trigger_minimum_transcribed_free_gib": 179.22,
+    "trigger_observation_qualification": "The read-only 11-worker monitor cell was ended early before it wrote its JSON file; 179.22 GiB is transcribed from its last tool output, not a preserved raw monitor artifact. The independently preserved guard event sampled 191.043 GiB at application.",
+    "followup": {
+      "started": "2026-11-25T16:36:02.603559+00:00",
+      "finished": "2026-11-25T16:41:27.975302+00:00",
+      "elapsed_seconds": 325.372,
+      "samples": 7,
+      "count_deltas": {
+        "lean_pass": 72,
+        "lean4lean_pass": 72,
+        "build_pass": 59,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 193.6628532409668,
+      "pinned_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 6,
+      "maximum_sampled_source_worker_rss_gib": 23.538333892822266,
+      "source_worker_observation_errors": [],
+      "paranoid_final_state": "finished",
+      "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "new_failure_delta": 0,
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "Scheduling reduction only; ten total workers, six check slots, one launch per iteration. No proof process signaled. Five-minute periodic followup minimum was 193.663 GiB. A longer followup is still required."
+  },
+  "post_paranoid_heavy_mix_ten_worker_long_followup": {
+    "started": "2026-11-25T16:42:35.919151+00:00",
+    "finished": "2026-11-25T17:00:44.033128+00:00",
+    "elapsed_seconds": 1088.114,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 344,
+      "lean4lean_pass": 343,
+      "build_pass": 325,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 211.66427993774414,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 21.64739227294922,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1643-cap10.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute followup after the heavy-mix reduction, at ten workers/six checks/one launch. The full guard event log has no transition after the 11-to-10 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_heavy_mix_ten_worker_second_followup": {
+    "started": "2026-11-25T17:01:42.796695+00:00",
+    "finished": "2026-11-25T17:19:50.701109+00:00",
+    "elapsed_seconds": 1087.905,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 331,
+      "lean4lean_pass": 332,
+      "build_pass": 328,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 204.16760635375977,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 19.124996185302734,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1702-cap10.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute second followup after the heavy-mix reduction, at ten workers/six checks/one launch. The full guard event log has no transition after the 11-to-10 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_heavy_mix_ten_worker_third_followup": {
+    "started": "2026-11-25T17:20:32.486174+00:00",
+    "finished": "2026-11-25T17:38:40.419460+00:00",
+    "elapsed_seconds": 1087.933,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 335,
+      "lean4lean_pass": 335,
+      "build_pass": 334,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 207.52036666870117,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 26.279239654541016,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1721-cap10.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute third followup after the heavy-mix reduction, at ten workers/six checks/one launch. The full guard event log has no transition after the 11-to-10 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_heavy_mix_ten_worker_fourth_followup": {
+    "started": "2026-11-25T17:39:39.271370+00:00",
+    "finished": "2026-11-25T17:57:47.689171+00:00",
+    "elapsed_seconds": 1088.418,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 339,
+      "lean4lean_pass": 338,
+      "build_pass": 337,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 206.8399887084961,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 18.444110870361328,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1740-cap10.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute fourth followup after the heavy-mix reduction, at ten workers/six checks/one launch. The full guard event log has no transition after the 11-to-10 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_heavy_mix_nine_worker_reduction": {
+    "decision_file": "guard-cap9-heavy-20261125T1812.json",
+    "monitor_file": "monitor-20261125T1813-cap9-heavy.json",
+    "guard_event_file": "guard-events-20261125T1812-cap9-heavy.jsonl",
+    "policy_sha256": "47bfeda1b8f0ba712f53560adf5bd543b2dfe04c26f21f828f6bff5b196f694b",
+    "trigger_minimum_transcribed_free_gib": 186.25,
+    "trigger_observation_qualification": "The read-only 10-worker monitor cell was ended early before it wrote its JSON file; 186.25 GiB is transcribed from its tool output, not a preserved raw monitor artifact. The next sample recovered above 214 GiB. The independently preserved guard event sampled 201.365 GiB at policy application.",
+    "followup": {
+      "started": "2026-11-25T18:12:47.570276+00:00",
+      "finished": "2026-11-25T18:18:13.083217+00:00",
+      "elapsed_seconds": 325.513,
+      "samples": 7,
+      "count_deltas": {
+        "lean_pass": 62,
+        "lean4lean_pass": 62,
+        "build_pass": 61,
+        "lean4lean_fail": 0,
+        "lean4lean-high_pass": 0
+      },
+      "minimum_sampled_free_gib": 191.48814392089844,
+      "pinned_process_identities_matched": true,
+      "state_changed": false,
+      "resource_review_requested": false,
+      "source_worker_rss_samples_with_observations": 6,
+      "maximum_sampled_source_worker_rss_gib": 31.845741271972656,
+      "source_worker_observation_errors": [],
+      "paranoid_final_state": "finished",
+      "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+    },
+    "new_failure_delta": 0,
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "Precautionary scheduling reduction only; nine total workers, six check slots, one launch per iteration. No proof process signaled. Five-minute periodic followup minimum was 191.488 GiB. A longer followup is still required."
+  },
+  "post_paranoid_heavy_mix_nine_worker_long_followup": {
+    "started": "2026-11-25T18:19:22.191788+00:00",
+    "finished": "2026-11-25T18:37:30.814852+00:00",
+    "elapsed_seconds": 1088.623,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 267,
+      "lean4lean_pass": 267,
+      "build_pass": 266,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 193.82574081420898,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 32.08409881591797,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1820-cap9.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute followup after the heavy-mix reduction, at nine workers/six checks/one launch. The full guard event log has no transition after the 10-to-9 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_heavy_mix_nine_worker_second_followup": {
+    "started": "2026-11-25T18:38:29.044131+00:00",
+    "finished": "2026-11-25T18:56:37.959402+00:00",
+    "elapsed_seconds": 1088.915,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 225,
+      "lean4lean_pass": 225,
+      "build_pass": 227,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 183.21941375732422,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 25.737098693847656,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1839-cap9.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute second followup after the heavy-mix reduction, at nine workers/six checks/one launch. The full guard event log has no transition after the 10-to-9 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_heavy_mix_nine_worker_third_followup": {
+    "started": "2026-11-25T18:57:24.964217+00:00",
+    "finished": "2026-11-25T19:15:33.426543+00:00",
+    "elapsed_seconds": 1088.462,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 156,
+      "lean4lean_pass": 155,
+      "build_pass": 159,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 181.2000732421875,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 25.847049713134766,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1858-cap9.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute third followup after the heavy-mix reduction, at nine workers/six checks/one launch. The full guard event log has no transition after the 10-to-9 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "post_paranoid_heavy_mix_nine_worker_fourth_followup": {
+    "started": "2026-11-25T19:17:28.822672+00:00",
+    "finished": "2026-11-25T19:35:37.742751+00:00",
+    "elapsed_seconds": 1088.92,
+    "samples": 21,
+    "count_deltas": {
+      "lean_pass": 239,
+      "lean4lean_pass": 239,
+      "build_pass": 238,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 200.9066162109375,
+    "pinned_process_identities_matched": true,
+    "state_changed": false,
+    "resource_review_requested": false,
+    "source_worker_rss_samples_with_observations": 20,
+    "maximum_sampled_source_worker_rss_gib": 18.953811645507812,
+    "source_worker_observation_errors": [],
+    "paranoid_final_state": "finished",
+    "next_action": "Continue source verification while original scheduler and guard stay live. Preserve the accepted paranoid post-exit audit; deferred Encard retry, complete source and headline audits, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required.",
+    "monitor_file": "monitor-20261125T1917-cap9.json",
+    "guard_transitions_after_policy_application": 0,
+    "qualification": "18.1-minute fourth followup after the heavy-mix reduction, at nine workers/six checks/one launch. The full guard event log has no transition after the 10-to-9 policy application. Module mix differs from prior windows; no causal speedup claim."
+  },
+  "latest_resource_review": {
+    "monitor_file": "monitor-20261125T2138-cap8.json",
+    "monitor_resource_review_requested": true,
+    "peak_worker_rss_gib": 52.12623977661133,
+    "peak_worker_pid": 47146,
+    "peak_worker_module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.TemperedProductOfSquareIntegrable",
+    "monitor_free_gib": 195.12362670898438,
+    "subsequent_free_gib_low": 133.139,
+    "no_new_proof_failure": true,
+    "manual_admission_hold_at": "2026-11-25T21:44:48.194916+00:00",
+    "guard_mode": "manual_hold",
+    "guard_control_jobs": 0,
+    "proof_process_signaled": false,
+    "interpretation": "Two heavy source builds and their replay workers overlapped near the final source tail. Admission hold prevents new launches while existing workers complete."
+  },
+  "latest_followup": {
+    "monitor_file": "monitor-20261125T2113-cap8.json",
+    "elapsed_seconds": 1090.135,
+    "independent_pass_delta": 180,
+    "build_pass_delta": 178,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 174.26702880859375,
+    "maximum_sampled_source_worker_rss_gib": 35.775726318359375,
+    "original_process_identities_matched": true,
+    "resource_review_requested": false
+  },
+  "latest_policy_adjustment": {
+    "time": "2026-11-25T21:06:14.291378+00:00",
+    "before_jobs": 9,
+    "after_jobs": 8,
+    "check_jobs": 6,
+    "launch_batch": 1,
+    "trigger": "At nine workers, free-page samples declined from 189.70 to 178.72 to 170.20 GiB across the 20:58\u201321:05 UTC heavier module mix. Lower admission cap to preserve memory headroom for remaining builds.",
+    "guard_event_observed": true,
+    "guard_mode": "full",
+    "guard_event_free_gib": 193.91926193237305,
+    "source_worker_signaled": false,
+    "original_source_guard_identities_checked": true
+  },
+  "final_tail_guard_handover": {
+    "original_guard_pid": 65893,
+    "original_guard_terminal_error": "invalid recovery worker cap",
+    "invalid_policy_sha256": "74cfdf6be2f59a2ea191f388de5f165211e04540d8a13902687b8a966794c1f6",
+    "source_scheduler_pid": 17368,
+    "source_scheduler_remained_live": true,
+    "control_held_at_zero": true,
+    "corrected_policy_validated": true,
+    "new_guard_pid": 47542,
+    "new_guard_started": "2026-11-25T21:47:05.757037+00:00",
+    "new_guard_source_identity_matched": true,
+    "released_at": "2026-11-25T21:47:32.848968+00:00",
+    "released_jobs": 2,
+    "released_check_jobs": 2,
+    "free_gib_at_release": 247.6233901977539,
+    "proof_process_signaled": false,
+    "note": "The first two-worker policy was invalid because recovery_jobs=3 exceeded jobs=2. The old guard exited and left source admissions held at zero. Policy recovery caps were corrected to two, validated, and a fresh guard was started while held. Two slots were released only after new guard identity and free memory checks."
+  }
+}

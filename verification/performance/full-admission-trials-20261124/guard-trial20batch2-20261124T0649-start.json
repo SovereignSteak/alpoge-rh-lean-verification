@@ -1,0 +1,40 @@
+{
+  "started_at": "2026-11-24T06:49:42.992399+00:00",
+  "kind": "temporary_twenty_worker_two_launch_trial",
+  "trigger": {
+    "preceding_monitor": "runs/parallel/monitor-20261124T0630-trial24.json",
+    "preceding_monitor_sha256": "749d154ffd186b8a07cade5891ecacae49df29ef54e7ba2d4b88f96f1e037469",
+    "preceding_seconds": 1032.017,
+    "preceding_independent_pass_delta": 668,
+    "preceding_minimum_sampled_free_gib": 178.60455703735352,
+    "preceding_new_failure_delta": 0,
+    "observation": "The 24-worker cap was rarely reached despite a queue of roughly 1,440 ready builds; one job per 0.5-second scheduler iteration limited dispatch for short jobs.",
+    "ready_builds_at_trial_start": 1438
+  },
+  "source_scheduler_pid": 17368,
+  "guard_pid": 65893,
+  "paranoid_checker_pid": 12259,
+  "old_policy_backup": "runs/parallel/memory-guard-policy-pretrial20batch2-20261124T0649.json",
+  "old_policy_sha256": "5550ec4c3f0a20a249ae8b1ed5044a724ff77586967360e684a012ebf8545866",
+  "trial_policy": "runs/parallel/memory-guard-policy.json",
+  "trial_policy_sha256": "27d36e51556772d8a2e35a1fc97cf6cdbc5a3a372c6dd7769cd8c9ebcb49b03a",
+  "changed_settings": {
+    "jobs": {"from": 24, "to": 20},
+    "launch_batch": {"from": 1, "to": 2}
+  },
+  "unchanged_settings": [
+    "check_jobs", "memory_reserve_gib", "stop_free_gib", "resume_free_gib",
+    "hold", "recovery_jobs", "recovery_free_gib", "small_recovery_jobs",
+    "small_recovery_free_gib", "middle_recovery_jobs", "middle_recovery_free_gib"
+  ],
+  "control_validation": {
+    "at_98": {"jobs": 2, "launch_batch": 1},
+    "at_100": {"jobs": 3, "launch_batch": 1},
+    "at_102": {"jobs": 3, "launch_batch": 2},
+    "at_112": {"jobs": 20, "launch_batch": 2}
+  },
+  "guard_loaded_trial_policy": true,
+  "remaining_original_process_identities_match": true,
+  "decision_rule": "Run bounded read-only monitoring. Retain only if useful source progress and memory headroom persist without new failures. Restore the exact backup or a reviewed safer policy on resource concern, checker state change, or sustained holds.",
+  "scope": "Only scheduler admission control changes. No proof process is signaled and no proof or verifier input changes."
+}

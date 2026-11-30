@@ -1,0 +1,364 @@
+{
+  "scope": "Five-minute live observation of bounded recovery admission. Scheduling evidence only; not proof acceptance or an OOM guarantee.",
+  "raw_sha256": "028fb06814cf57c0b90050d94f158356be23abc6fb113e26a3fa88544487a06f",
+  "source_events_sha256": "3a5afd67c9f14b4af970120e05802e7ca4a603db4a5080b38e043312bad6a63b",
+  "guard_events_snapshot_sha256": "746650abdd4d18ce6b63dd40e064906678fd44e62a14902ffc57149c0857a3c9",
+  "policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 104
+  },
+  "first_time": "2026-11-22T02:32:03.779073+00:00",
+  "last_time": "2026-11-22T02:37:03.779093+00:00",
+  "memory_samples": 301,
+  "progress_samples": 31,
+  "minimum_free_gib": 91.51032257080078,
+  "maximum_sampled_workers": 20,
+  "count_deltas": {
+    "lean_pass": 346,
+    "lean4lean_pass": 347,
+    "build_pass": 211,
+    "lean4lean_fail": 0
+  },
+  "guard_mode_seconds_from_events": {
+    "full": 228.21703900000003,
+    "paused": 46.666877,
+    "recovery": 25.116104000000004
+  },
+  "source_starts_by_guard_mode_at_event_time": {
+    "full": 822,
+    "recovery": 46,
+    "paused": 1
+  },
+  "recovery_starts_at_least_two_seconds_after_control_change": [
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T02:34:30.232029+00:00",
+        "pid": 77766,
+        "stage": "lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.DiscOneScaleRatioIdealRingAlgebraicUnit",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.DiscOneScaleRatioIdealRingAlgebraicUnit"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T02:34:27.649580+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 8,
+          "check_jobs": 8,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "mode": "recovery",
+        "memory": {
+          "free_gib": 105.43374633789062,
+          "inactive_gib": 107.6130599975586,
+          "laundry_gib": 72.91038131713867
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104
+        }
+      },
+      "seconds_since_control_change": 2.582449
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T02:34:30.239449+00:00",
+        "pid": 77767,
+        "stage": "lean4lean",
+        "module": "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.DiscOneScaleRatioIdealRingAlgebraicUnit",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.DiscOneScaleRatioIdealRingAlgebraicUnit"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T02:34:27.649580+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 8,
+          "check_jobs": 8,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "mode": "recovery",
+        "memory": {
+          "free_gib": 105.43374633789062,
+          "inactive_gib": 107.6130599975586,
+          "laundry_gib": 72.91038131713867
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104
+        }
+      },
+      "seconds_since_control_change": 2.589869
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T02:34:51.763257+00:00",
+        "pid": 77915,
+        "stage": "lean",
+        "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.ClosedLocalOrbits.GaugeLatticeShifts.ScalarFramePfA",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Formalism.LocalToGlobal.SiegelLatticeTheory.ClosedLocalOrbits.GaugeLatticeShifts.ScalarFramePfA"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T02:34:49.743224+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 8,
+          "check_jobs": 8,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "mode": "recovery",
+        "memory": {
+          "free_gib": 105.05598831176758,
+          "inactive_gib": 109.06087112426758,
+          "laundry_gib": 72.91302490234375
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104
+        }
+      },
+      "seconds_since_control_change": 2.020033
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T02:34:52.274286+00:00",
+        "pid": 77917,
+        "stage": "lean4lean",
+        "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.ClosedLocalOrbits.GaugeLatticeShifts.ScalarFramePfA",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Formalism.LocalToGlobal.SiegelLatticeTheory.ClosedLocalOrbits.GaugeLatticeShifts.ScalarFramePfA"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T02:34:49.743224+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 8,
+          "check_jobs": 8,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "mode": "recovery",
+        "memory": {
+          "free_gib": 105.05598831176758,
+          "inactive_gib": 109.06087112426758,
+          "laundry_gib": 72.91302490234375
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104
+        }
+      },
+      "seconds_since_control_change": 2.531062
+    },
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T02:34:52.280581+00:00",
+        "pid": 77918,
+        "stage": "lean",
+        "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.LatticeIndices.ReductionImageEveryPlace",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean",
+          "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.LatticeIndices.ReductionImageEveryPlace"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T02:34:49.743224+00:00",
+        "before": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 8,
+          "check_jobs": 8,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "mode": "recovery",
+        "memory": {
+          "free_gib": 105.05598831176758,
+          "inactive_gib": 109.06087112426758,
+          "laundry_gib": 72.91302490234375
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104
+        }
+      },
+      "seconds_since_control_change": 2.537357
+    }
+  ],
+  "starts_timestamped_during_pause": [
+    {
+      "source_event": {
+        "event": "start",
+        "time": "2026-11-22T02:33:44.468225+00:00",
+        "pid": 77448,
+        "stage": "lean4lean",
+        "module": "Formalism.LocalRingCardinality.SpanPowerMembership.RelDet",
+        "command": [
+          "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+          "lean4lean",
+          "Formalism.LocalRingCardinality.SpanPowerMembership.RelDet"
+        ]
+      },
+      "guard_event": {
+        "time": "2026-11-22T02:33:44.463418+00:00",
+        "before": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "after": {
+          "jobs": 0,
+          "check_jobs": 12,
+          "memory_reserve_gib": 200,
+          "launch_batch": 4
+        },
+        "mode": "paused",
+        "memory": {
+          "free_gib": 95.10616302490234,
+          "inactive_gib": 107.16832733154297,
+          "laundry_gib": 72.91038131713867
+        },
+        "policy": {
+          "jobs": 20,
+          "check_jobs": 12,
+          "launch_batch": 4,
+          "memory_reserve_gib": 200,
+          "stop_free_gib": 96,
+          "resume_free_gib": 112,
+          "hold": false,
+          "recovery_jobs": 8,
+          "recovery_free_gib": 104
+        }
+      },
+      "seconds_since_control_change": 0.004807
+    }
+  ],
+  "source_status_with_recovery_cap": [
+    {
+      "sample_time": "2026-11-22T02:34:33.779091+00:00",
+      "source_updated": "2026-11-22T02:34:29.222556+00:00",
+      "workers": 8,
+      "control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "sample_time": "2026-11-22T02:36:03.779105+00:00",
+      "source_updated": "2026-11-22T02:36:01.624273+00:00",
+      "workers": 8,
+      "control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    },
+    {
+      "sample_time": "2026-11-22T02:36:13.779102+00:00",
+      "source_updated": "2026-11-22T02:36:11.895388+00:00",
+      "workers": 8,
+      "control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      }
+    }
+  ],
+  "timing_qualification": "Source status and guard status are sampled independently and may lag by about ten seconds. Mode durations and start associations use event timestamps instead. The guard writes controls asynchronously with the scheduler, which reads them each iteration; a start timestamp after a pause write does not prove the scheduler read the new control. Five starts occurred more than two seconds after recovery control writes, and three scheduler status snapshots record the cap of eight. These are observations, not a causal throughput comparison.",
+  "first_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86899640    171:42.59 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.5   675324     17:56.73 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1154:18.51 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    23860      0:01.01 python3.12\n75980 Sat Nov 21 20:28:44 2026 Ss    0.0    23108      0:00.57 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "last_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 87267268    176:42.13 leanchecker-paranoi\n17368 Sat Nov 21 11:42:50 2026 Ss    0.9   675780     18:00.29 python3.12\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1159:18.05 leanchecker\n20601 Sat Nov 21 17:57:24 2026 Ss    0.0    23860      0:01.03 python3.12\n75980 Sat Nov 21 20:28:44 2026 Ss    0.0    23176      0:01.22 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "decision": "Retain V3 recovery cap eight at 104 GiB while hysteresis is held, full cap twenty at 112 GiB, stop threshold 96 GiB, combined reserve 200 GiB and batches of four. The window recorded actual recovery-cap use and continued progress without new failure counters. Set recovery_jobs to zero to disable recovery admission. No checker acceptance or guarantee of future memory safety is claimed."
+}

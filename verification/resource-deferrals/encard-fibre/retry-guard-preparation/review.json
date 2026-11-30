@@ -1,0 +1,75 @@
+{
+  "recorded_at": "2026-11-23T10:33:25.723389+00:00",
+  "retry_started": false,
+  "ready_to_launch": false,
+  "reason": "The original source scheduler is still live. The retry must wait for its terminal state, no remaining workers, sufficient memory, and the guard handover.",
+  "source_observation": {
+    "pid": 17368,
+    "state": "running",
+    "identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "updated": "2026-11-23T10:33:16.070471+00:00"
+  },
+  "memory_observation": {
+    "free_gib": 102.35466384887695,
+    "inactive_gib": 197.59076690673828,
+    "laundry_gib": 74.01041793823242
+  },
+  "guard_code_findings": [
+    "The guard binds to one source PID/start identity and exits when that identity disappears.",
+    "Normal source exit does not reset the last control to zero workers.",
+    "Guard startup requires the new scheduler status to be running; indexing is rejected.",
+    "The guard lock is per output directory. A new directory alone does not prove an old guard has stopped.",
+    "The scheduler retains an existing control.json. With jobs zero, it can index and report running without launching workers.",
+    "The unchanged runner identity does not require the old --previous-runner argument."
+  ],
+  "required_handover": [
+    "Confirm the original scheduler is terminal and no source workers remain. Confirm its guard has exited and no other guard owns this run.",
+    "Preserve the terminal config, status, completion, identity, manifests, journal and reusable failure/high-retry logs before startup rewrites or reuses them.",
+    "Recheck unchanged proof/checker/runtime inputs, available memory, and live headline/export activity. Use at least 192 GiB immediately free as an initial review floor, with more if concurrent work or prior growth requires it.",
+    "Only after the old guard is confirmed stopped, copy the prepared initial-control.json atomically to run/control.json. Copy policy.json to a separate working policy path, retaining hold true.",
+    "Start the unchanged scheduler with --retry-failed using the recorded argument template. Wait for its new PID/start identity and running state while jobs remains zero.",
+    "Start the unchanged V5 guard in a fresh output directory using the working held policy. Verify it owns the new scheduler and reports manual_hold with zero workers.",
+    "Update monitor identities for the new source/guard PIDs and for any already terminal whole-proof checks. Recheck memory and other heavy jobs before releasing the working policy hold.",
+    "Run at most one retry worker at a time. Preserve interruption history and validate actual acceptance, unchanged inputs and final per-module coverage. Do not infer completion from the five high-pass counter if later retries overlap normal and high receipts."
+  ],
+  "runner_argv_template": [
+    "/usr/local/bin/python3.12",
+    "-B",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/verify_parallel.py",
+    "--source",
+    "/tmp/grh-verify/lean",
+    "--toolchain",
+    "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1",
+    "--checker",
+    "/tmp/grh-verify/lean4lean-67f63b0c/.lake/build/bin/check-exact",
+    "--run-dir",
+    "/home/jake/codex/grh/runs/parallel/full",
+    "--jobs",
+    "1",
+    "--check-jobs",
+    "1",
+    "--memory-reserve-gib",
+    "200",
+    "--launcher",
+    "posix_spawn",
+    "--retry-failed"
+  ],
+  "guard_argv_template": [
+    "/usr/local/bin/python3.12",
+    "-B",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v5.py",
+    "--run-dir",
+    "/home/jake/codex/grh/runs/parallel/full",
+    "--policy",
+    "/home/jake/codex/grh/runs/parallel/retry-encard-1-policy.json",
+    "--output-dir",
+    "/home/jake/codex/grh/runs/parallel/retry-encard-1-guard"
+  ],
+  "templates_executed": false,
+  "prepared_policy_must_be_copied_not_edited_in_place": true,
+  "policy_is_not_a_192_gib_admission_gate": true,
+  "memory_qualification": "The initial memory review floor is not a bound on the replay peak and does not guarantee OOM prevention. The guard retains its existing 94/112 GiB hysteresis; all recovery tiers are disabled in this prepared policy.",
+  "controls_sha256": "914a81cf8eee21f77d87573079a96ba6d3700d20c196599eb7cdcd7e671a201d",
+  "active_policy_sha256_before_and_after": "ed6d7243b3d51277c67b72b8fd3f7bc34ef2ab277c4df30b3e3670a2a2b20caf",
+  "scope": "Prepared, unapplied retry scheduling policy and handover review. No proof engine, source, scheduler, live guard, live policy, or live control was modified."
+}

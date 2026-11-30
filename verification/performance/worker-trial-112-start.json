@@ -1,0 +1,33 @@
+{
+  "started": "2026-11-21T19:31:10.766276+00:00",
+  "before": {
+    "jobs": 96,
+    "check_jobs": 48,
+    "memory_reserve_gib": 160,
+    "launch_batch": 8
+  },
+  "after": {
+    "jobs": 112,
+    "check_jobs": 64,
+    "memory_reserve_gib": 160,
+    "launch_batch": 8
+  },
+  "before_counts": {
+    "lean_pass": 25074,
+    "lean4lean_pass": 25033,
+    "build_pass": 37596,
+    "lean4lean_fail": 42
+  },
+  "available_gib": 192.18505477905273,
+  "runner_pid": 17368,
+  "run_identity": {
+    "compiler": "Lean (version 4.33.1, x86_64-unknown-freebsd15.1, Release)",
+    "source_manifest": "b38f4cfbb133b3d610f90e526b8377e31dd4e2249cfa32f9c1ed8f9c927ee502",
+    "dependency_manifest": "27cd1e0daada38c609668da7daa7d019e8cf94ce79d5dfe0e53a31a5785a2fd8",
+    "checker": "1f05375981d6c0aa991c2587048d894f84f54b43a0296e0f4f8e61d10b209783",
+    "runner": "46d6b96e77c2dc0ff7a37dbe108e44a5266cae65559ef3bc1e661b3b735986e1",
+    "source_modules": 175187,
+    "dependency_modules": 11185
+  },
+  "reason": "Increase concurrent replays to use idle logical CPUs while retaining the existing 160 GiB launch reserve. Compiler/checker commands are unchanged."
+}

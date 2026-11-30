@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-11-24T02:54:08.798693+00:00",
+  "kind": "temporary_four_worker_recovery_trial",
+  "trigger": {
+    "monitor": "runs/parallel/monitor-20261124T0235.json",
+    "monitor_sha256": "8a67827bd343e9bb66f358134389a66030a9c20d8c5c1f3e7aa407052ebbf122",
+    "minimum_sampled_free_gib": 80.30317306518555,
+    "independent_pass_delta": 138,
+    "new_failure_delta": 0,
+    "review_floor_gib": 80
+  },
+  "source_scheduler_pid": 17368,
+  "guard_pid": 65893,
+  "old_policy_backup": "runs/parallel/memory-guard-policy-pretrial4-20261124T0254.json",
+  "old_policy_sha256": "01f7645646d645262a122212097b08fab55ebc40cac1dcf8c8b3922d98b5e70f",
+  "trial_policy": "runs/parallel/memory-guard-policy.json",
+  "trial_policy_sha256": "dd95d2a31fc91b6a606dc64b9df563e72a81305416b0c4dbcaff4155d5c04954",
+  "changed_settings": {
+    "recovery_jobs": {
+      "from": 6,
+      "to": 4
+    },
+    "launch_batch": {
+      "from": 2,
+      "to": 1
+    }
+  },
+  "unchanged_settings": [
+    "jobs",
+    "check_jobs",
+    "memory_reserve_gib",
+    "stop_free_gib",
+    "resume_free_gib",
+    "small_recovery_jobs",
+    "middle_recovery_jobs"
+  ],
+  "control_validation": {
+    "at_98_jobs": 2,
+    "at_100_jobs": 4,
+    "at_102_jobs": 4,
+    "at_112_jobs": 20
+  },
+  "guard_loaded_trial_policy": true,
+  "original_process_identities_match": true,
+  "decision_rule": "Run bounded read-only monitoring. Keep the stricter cap if it preserves a useful pass rate with greater memory margin; restore the exact backup if it materially harms progress without improving headroom. Review immediately on any resource threshold or verifier state change.",
+  "scope": "Scheduler admission only; no proof input or process signal."
+}

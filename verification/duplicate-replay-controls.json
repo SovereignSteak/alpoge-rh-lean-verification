@@ -1,0 +1,98 @@
+{
+  "checked_at": "2026-11-21T16:57:30.013468+00:00",
+  "passed": true,
+  "driver_sha256": "a9a2d68159e93480dce2e23b70eca79e37d3606be148b74c5a8a9205cb3bc99c",
+  "controls": [
+    {
+      "control": "valid",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/DuplicateReplayControls.lean"
+      ],
+      "rc": 0,
+      "log": "duplicate-valid.log",
+      "log_sha256": "aeb4a79a80f41f64045017731638ffb87fe47b57289f6a4126dce9426d6e6823",
+      "output": "{\"accepted\":true,\"control\":\"valid\",\"declarations\":1,\"duplicates\":[{\"audit_name\":\"_verificationDuplicateTheorem.0\",\"original\":\"controlValid\"}]}\n"
+    },
+    {
+      "control": "collision",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/DuplicateReplayControls.lean"
+      ],
+      "rc": 0,
+      "log": "duplicate-collision.log",
+      "log_sha256": "0916da513aeaf68997d6cfe21b949361b0b84202e3eb9fb2e1768cef6d40d74b",
+      "output": "{\"accepted\":true,\"control\":\"collision\",\"declarations\":2,\"duplicates\":[{\"audit_name\":\"_verificationDuplicateTheorem.1\",\"original\":\"controlValid\"}]}\n"
+    },
+    {
+      "control": "bad-header",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/DuplicateReplayControls.lean"
+      ],
+      "rc": 1,
+      "log": "duplicate-bad-header.log",
+      "log_sha256": "b3c31fe51e0347b2255b65adc8186671088b4384225f3e10871c0adcd2041881",
+      "output": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/DuplicateReplayControls.lean:5:0: error: duplicate theorem header differs: controlValid\n"
+    },
+    {
+      "control": "non-theorem",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/DuplicateReplayControls.lean"
+      ],
+      "rc": 1,
+      "log": "duplicate-non-theorem.log",
+      "log_sha256": "dbcc560adb888cf5cf2e5e08c787b98adbd7c0ee59c2bf97b24df915f83b9f55",
+      "output": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/DuplicateReplayControls.lean:5:0: error: non-theorem duplicate: controlValid\n"
+    },
+    {
+      "control": "bad-body",
+      "command": [
+        "/usr/bin/proccontrol",
+        "-m",
+        "aslr",
+        "-s",
+        "disable",
+        "/tmp/grh-lean-source/lean4-4.33.1/build/release/stage1/bin/lean.real",
+        "-j1",
+        "--tstack=400000",
+        "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/DuplicateReplayControls.lean"
+      ],
+      "rc": 1,
+      "log": "duplicate-bad-body.log",
+      "log_sha256": "8557ec008b7d60fafa0125a1aa74574dced0d9bc8c7cd04db14d403e307ebc0a",
+      "output": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/DuplicateReplayControls.lean:5:0: error: at _verificationDuplicateTheorem.0: (kernel) declaration type mismatch, '_verificationDuplicateTheorem.0' has type\n  Nat\nbut it is expected to have type\n  True\n"
+    }
+  ],
+  "initial_attempt": "duplicate-initial-syntax.log and duplicate-initial-inference.log record control-fixture elaboration errors corrected before the passing tests; those attempts did not check proofs."
+}

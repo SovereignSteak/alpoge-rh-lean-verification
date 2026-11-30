@@ -1,0 +1,127 @@
+{
+  "checked_at": "2026-11-22T21:09:56.956846+00:00",
+  "scope": "Scheduling trial and restoration evidence; not a proof verdict or a causal throughput comparison.",
+  "trial_started": "2026-11-22T21:05:35.706129+00:00",
+  "trial_restored_at": "2026-11-22T21:09:00.726028+00:00",
+  "trial_seconds": 205.019899,
+  "counts_before": {
+    "lean_pass": 96147,
+    "lean4lean_pass": 96100,
+    "build_pass": 84964,
+    "lean4lean_fail": 47,
+    "lean4lean-high_pass": 5
+  },
+  "counts_before_restore": {
+    "lean_pass": 96149,
+    "lean4lean_pass": 96102,
+    "build_pass": 84964,
+    "lean4lean_fail": 47,
+    "lean4lean-high_pass": 5
+  },
+  "source_events_selected": 2,
+  "source_starts_during_trial": 0,
+  "source_finish_events": 2,
+  "source_event_selection_sha256": "2c11e8ce2efa19801597629c64fd77dd5da6fb8803c7e566fa9dac3880739bc0",
+  "source_journal_start_offset": 221323019,
+  "source_journal_bytes_read": 12442,
+  "source_journal_suffix_sha256": "4f5686ab72180e09679bc00c8148eefdf8fcd14b51a279f6fb70d9114d67d988",
+  "guard_event_selection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "transcribed_monitor_fields": [
+    {
+      "time": "2026-11-22T21:05:46.682477+00:00",
+      "build_pass": 84964,
+      "lean_pass": 96149,
+      "lean4lean_pass": 96102,
+      "workers": 0,
+      "free_gib": 102.36681365966797
+    },
+    {
+      "time": "2026-11-22T21:06:37.010418+00:00",
+      "build_pass": 84964,
+      "lean_pass": 96149,
+      "lean4lean_pass": 96102,
+      "workers": 0,
+      "free_gib": 102.43903350830078
+    },
+    {
+      "time": "2026-11-22T21:07:27.343953+00:00",
+      "build_pass": 84964,
+      "lean_pass": 96149,
+      "lean4lean_pass": 96102,
+      "workers": 0,
+      "free_gib": 102.50104904174805
+    }
+  ],
+  "monitor_capture_limit": "Read-only monitor cell 2463 was stopped early. Its in-memory sample store was unavailable after termination, so no complete raw-monitor record is claimed. The displayed observations will be preserved as explicitly transcribed fields; this fresh source/guard snapshot independently confirms the idle condition. No proof process was terminated.",
+  "source_status_after_restore": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T21:09:53.861860+00:00",
+    "elapsed_seconds": 98738.80949564278,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 96153,
+      "lean4lean_pass": 96106,
+      "build_pass": 84968,
+      "lean4lean_fail": 47,
+      "lean4lean-high_pass": 5
+    },
+    "ready_builds": 1659,
+    "pending_checks": 0,
+    "available_gib": 238.3,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "running": [
+      {
+        "pid": 45806,
+        "stage": "build",
+        "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CuspidalOfLocalLanglands",
+        "seconds": 5.0
+      },
+      {
+        "pid": 45808,
+        "stage": "build",
+        "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.EqOfIsLocCompGL",
+        "seconds": 4.0
+      }
+    ]
+  },
+  "guard_status_after_restore": {
+    "state": "guarding",
+    "updated": "2026-11-22T21:09:53.716862+00:00",
+    "pid": 41512,
+    "mode": "paused",
+    "held": true,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 12,
+      "memory_reserve_gib": 200,
+      "launch_batch": 4
+    },
+    "memory": {
+      "free_gib": 98.97875213623047,
+      "inactive_gib": 139.28271865844727,
+      "laundry_gib": 74.02737426757812
+    },
+    "policy": {
+      "jobs": 20,
+      "check_jobs": 12,
+      "launch_batch": 4,
+      "memory_reserve_gib": 200,
+      "stop_free_gib": 96,
+      "resume_free_gib": 112,
+      "hold": false,
+      "recovery_jobs": 8,
+      "recovery_free_gib": 104,
+      "small_recovery_jobs": 2,
+      "small_recovery_free_gib": 100
+    }
+  },
+  "restored_source_progress": true,
+  "decision": "End the disabled-tier trial early: all source workers became idle, memory remained below the 104 GiB normal recovery threshold, and no source builds advanced. Restore the optional two-worker tier to permit progress under this workload. This does not establish a general throughput advantage."
+}

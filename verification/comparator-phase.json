@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-11-21T06:59:53.622005+00:00",
+  "overall": "pending",
+  "statement_and_permitted_axiom_checks": "completed before kernel launch",
+  "kernel": "running",
+  "parent_pid": 9673,
+  "kernel_pid": 20061,
+  "process_evidence": "  PID PPID  ELAPSED COMMAND\n 9673 9672 07:16:50 lake comparator --config /tmp/grh-verify/comparator-local.json --challenge-from-export /tmp/grh-verify/challenge.ndjson --solution-from-export /tmp/grh-verify/solution.ndjson --inadvisably-no-sandbox\n20061 9673    07:45 /tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker --silent --from-export /tmp/grh-verify/solution.ndjson\n",
+  "stdout": "WARNING: Sandbox disabled, this run is not trustworthy.\nRunning Lean default kernel on solution\n",
+  "config_sha256": "033f6e8c6307a157847b7de02023f92abd351c0fadcf658fcf3a4d661b35205c",
+  "basis": "Lean v4.36.0 Lake/CLI/Check.lean verifyMatch calls verifyCompare (compareAt and checkAxioms) before runKernels. The live default-kernel child and launch log establish that the earlier guards returned successfully.",
+  "sandboxed": false,
+  "last_observed_at": "2026-11-21T18:16:21.121708+00:00",
+  "latest_process_evidence": "  PID PPID  ELAPSED      TIME %CPU      RSS COMMAND\n 9673 9672 18:33:18 427:26.16  0.0 70349088 lake comparator --config /tmp/grh-verify/comparator-local.json --challenge-from-export /tmp/grh-verify/challenge.ndjson --solution-from-export /tmp/grh-verify/solution.ndjson --inadvisably-no-sandbox\n20061 9673 11:24:13 664:29.48 99.1 71338628 /tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker --silent --from-export /tmp/grh-verify/solution.ndjson\n",
+  "input_reader_observation": "Both native and paranoid kernel processes have closed the solution export descriptor; they remain CPU-active. This does not establish a completed replay.",
+  "terminal_result_observer": "comparator-result/status.json; final accepted result will require terminal success and post-exit export rehash"
+}

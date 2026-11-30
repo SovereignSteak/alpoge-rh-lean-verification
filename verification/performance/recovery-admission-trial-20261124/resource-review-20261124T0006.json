@@ -1,0 +1,33 @@
+{
+  "reviewed_at": "2026-11-24T00:06:00+00:00",
+  "kind": "source_memory_dip_review",
+  "evidence_monitor": "runs/parallel/monitor-20261123T2347.json",
+  "evidence_sha256": "1e8a03e8132ccd7f3730c4122cb426d46b4ebb9bf0fa47261cd38d37a944d89b",
+  "minimum_sample": {
+    "time": "2026-11-23T23:48:13.916740+00:00",
+    "free_gib": 81.55520248413086,
+    "guard_mode": "paused",
+    "source_children_observed": 8,
+    "source_children_rss_sum_gib": 86.06036758422852,
+    "largest_child_rss_gib": 11.698421478271484,
+    "source_children_rss_caveat": "RSS can include shared pages and the child census was not simultaneous with the memory sample."
+  },
+  "following_sample": {
+    "time": "2026-11-23T23:49:05.145687+00:00",
+    "free_gib": 102.01763916015625
+  },
+  "monitor_summary": {
+    "independent_pass_delta": 179,
+    "new_failure_delta": 0,
+    "resource_review_requested": false,
+    "original_process_identities_matched": true
+  },
+  "guard_policy": "runs/parallel/memory-guard-policy.json",
+  "guard_policy_relevant_thresholds_gib": {
+    "stop_new_launches": 94,
+    "monitor_review_free_below": 80,
+    "monitor_review_single_source_child_rss_at_or_above": 48
+  },
+  "decision": "No resource intervention. Original guard had stopped new launches; free memory recovered in the following sample, no child approached the single-worker review threshold, and source passes continued. Continue read-only monitoring and preserve active proof jobs.",
+  "next_action": "Review again if free memory falls below 80 GiB, a source child reaches 48 GiB RSS, a verifier exits, or the original process identities change."
+}

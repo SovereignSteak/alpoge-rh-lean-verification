@@ -1,0 +1,30 @@
+{
+  "scope": "Three-minute observation after changing only restart hysteresis from 120 to 112 GiB. No proof acceptance or OOM guarantee.",
+  "raw_sha256": "2d1038a87c5e8d72e496ee849b89ddda3901fadeeac9bd7b524388f447176f1b",
+  "policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 112,
+    "hold": false
+  },
+  "first_time": "2026-11-22T01:51:09.796640+00:00",
+  "last_time": "2026-11-22T01:54:09.796677+00:00",
+  "memory_samples": 181,
+  "progress_samples": 19,
+  "minimum_free_gib": 93.78023529052734,
+  "maximum_sampled_workers": 20,
+  "new_hold_events": 10,
+  "held_seconds_from_events": 33.14661,
+  "count_deltas": {
+    "lean_pass": 213,
+    "lean4lean_pass": 214,
+    "build_pass": 113,
+    "lean4lean_fail": 0
+  },
+  "first_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86903080    130:52.04 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1113:27.96 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23280      0:08.08 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "last_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 86902092    133:51.78 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.0 71339452   1116:27.70 leanchecker\n39566 Sat Nov 21 18:47:41 2026 Ss    0.0    23284      0:08.47 python3.12\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "decision": "Retain restart threshold 112 GiB with cap 20, 12 replay slots, batch four, combined reserve 200 GiB and stop threshold 96 GiB. This window sustained source progress with no new failure counters. Different module mixes preclude a causal speedup claim; these measurements do not guarantee future memory safety or establish a full-proof result."
+}

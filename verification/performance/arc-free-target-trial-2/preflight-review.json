@@ -1,0 +1,83 @@
+{
+  "recorded_at": "2026-11-23T17:48:11.089677+00:00",
+  "decision": "Repeat the unchanged, bounded five-minute ARC reclamation trial with automatic restoration and the original 90 GiB stop threshold.",
+  "reason": "ARC has refilled since the first trial. Current source progress is limited to small recovery tiers despite ready work. Assess present concurrency and resource response without treating a different module mix as a causal speedup.",
+  "source_state": "running",
+  "source_updated": "2026-11-23T17:48:03.328262+00:00",
+  "source_control": {
+    "jobs": 4,
+    "check_jobs": 4,
+    "memory_reserve_gib": 200,
+    "launch_batch": 1
+  },
+  "source_workers": [
+    {
+      "pid": 6164,
+      "stage": "lean4lean",
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.BaseLevelRowSideTransport",
+      "seconds": 1481.0
+    },
+    {
+      "pid": 9290,
+      "stage": "lean",
+      "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.DiscreteValuationRings.SecMoveK",
+      "seconds": 1.0
+    },
+    {
+      "pid": 9292,
+      "stage": "lean4lean",
+      "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.DiscreteValuationRings.SecMoveK",
+      "seconds": 0.5
+    },
+    {
+      "pid": 9295,
+      "stage": "lean",
+      "module": "Development.AbelianVarietyTheory.Proofs.UnramifiedDepth.ExistsFiniteExtensionSplitSpecialFibrePoint",
+      "seconds": -0.0
+    }
+  ],
+  "ready_builds": 729,
+  "guard_state": "guarding",
+  "guard_mode": "paused",
+  "sysctl_observation": {
+    "argv": [
+      "/sbin/sysctl",
+      "vfs.zfs.arc.free_target",
+      "kstat.zfs.misc.arcstats.size",
+      "kstat.zfs.misc.arcstats.c",
+      "vm.stats.vm.v_free_count",
+      "hw.pagesize"
+    ],
+    "stdout": "vfs.zfs.arc.free_target: 2446584\nkstat.zfs.misc.arcstats.size: 30097628288\nkstat.zfs.misc.arcstats.c: 31777031552\nvm.stats.vm.v_free_count: 25638786\nhw.pagesize: 4096\n",
+    "stderr": "",
+    "values": {
+      "vfs.zfs.arc.free_target": 2446584,
+      "kstat.zfs.misc.arcstats.size": 30097628288,
+      "kstat.zfs.misc.arcstats.c": 31777031552,
+      "vm.stats.vm.v_free_count": 25638786,
+      "hw.pagesize": 4096
+    }
+  },
+  "immediately_free_gib": 97.80420684814453,
+  "prior_trial_audit": {
+    "path": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/performance/arc-free-target-trial/evidence-audit.json",
+    "sha256": "5c05a182d1f18fc906cf66997e91908a9b1800177fec93a7dfcc1680eed5b7f5"
+  },
+  "prior_controls": {
+    "path": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/performance/arc-free-target-trial-controls.json",
+    "sha256": "9d5783f7b60bdd0580fd92f3bb41bbc4c10504b26dd8d418ef8f94493018db05"
+  },
+  "unchanged_pins": {
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/controls/trial-arc-free-target.py": "c286de149fef2cbb628c95e5190298c5173dea3741d25655b22941a723b8361f",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory.py": "911378e3f32e5179969c1cd985d8d8ba7b1d543f17fb84ee0899ac18e2d5db2c",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v5.py": "7471dbcec179ed752758e814240d0dc067bdcafd34e57857367053b8aa1e8f75",
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/audit_comparator_result.py": "d74c9373e08c80a755524915c5665e417726f156744778b5be4a12b6a7b0f1b7",
+    "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json": "ed6d7243b3d51277c67b72b8fd3f7bc34ef2ab277c4df30b3e3670a2a2b20caf"
+  },
+  "maximum_seconds": 300,
+  "persistent_configuration_change": false,
+  "proof_engine_change": false,
+  "restoration_required_if_launched": true,
+  "planned_output": "alpoge-rh-lean-verification/verification/performance/arc-free-target-trial-2",
+  "scope": "Resource trial preflight; no proof acceptance or performance prediction."
+}

@@ -1,0 +1,29 @@
+{
+  "reviewed_at": "2026-11-24T00:38:14.232917+00:00",
+  "kind": "temporary_recovery_admission_trial_review",
+  "trial_start": "runs/parallel/guard-trial-20261124T0020-start.json",
+  "trial_monitor": "runs/parallel/monitor-20261124T0020-trial.json",
+  "trial_monitor_sha256": "d3807dfa94a65656fdaa74eb8fea5d4ec7788a8897456a79605e9322e4a6f147",
+  "policy_sha256": "01f7645646d645262a122212097b08fab55ebc40cac1dcf8c8b3922d98b5e70f",
+  "previous_policy_sha256": "ed6d7243b3d51277c67b72b8fd3f7bc34ef2ab277c4df30b3e3670a2a2b20caf",
+  "window": {
+    "elapsed_seconds": 1024.718,
+    "independent_pass_delta": 168,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 84.14102172851562,
+    "maximum_sampled_source_worker_rss_gib": 13.330333709716797,
+    "resource_review_requested": false,
+    "original_process_identities_matched": true
+  },
+  "comparison": {
+    "immediately_preceding_short_monitor": "runs/parallel/monitor-20261124T0015.json",
+    "preceding_short_minimum_free_gib": 78.7284927368164,
+    "preceding_short_independent_pass_delta": 39,
+    "preceding_short_elapsed_seconds": 204.477,
+    "caveat": "Different module mix and unequal windows; differences do not establish a causal throughput or memory effect."
+  },
+  "decision": "Continue the six-worker/two-at-a-time recovery trial provisionally through another bounded monitor. No worker or verifier was signaled. The original policy backup remains available for exact restoration if headroom worsens or the trial proves unhelpful.",
+  "current_source_state": "running",
+  "full_export_checkers": "both waiting and original identities matched",
+  "final_verification": false
+}

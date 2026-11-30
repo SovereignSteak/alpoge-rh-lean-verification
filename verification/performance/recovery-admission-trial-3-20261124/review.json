@@ -1,0 +1,51 @@
+{
+  "reviewed_at": "2026-11-24T05:54:10.863397+00:00",
+  "kind": "three_worker_recovery_admission_review",
+  "trigger": {
+    "file": "monitor-20261124T0518.json",
+    "sha256": "f79ed1b8282e17436e4fdd3bc5dc1e29ce0b9c66cb6f8fa0a99e9a469c5a1ad3",
+    "minimum_sampled_free_gib": 83.39810180664062,
+    "review_floor_gib": 80,
+    "new_failure_delta": 0
+  },
+  "policy": {
+    "previous_four_worker_file": "memory-guard-policy-pretrial3-20261124T0535.json",
+    "previous_sha256": "dd95d2a31fc91b6a606dc64b9df563e72a81305416b0c4dbcaff4155d5c04954",
+    "trial_file": "memory-guard-policy.json",
+    "trial_sha256": "79147cbe05b58cd35196f87b0b196fa2b22b1d1fd18736a6f8db9fe2a5945d44",
+    "changes": {
+      "recovery_jobs": "4 to 3",
+      "middle_recovery_jobs": "4 to 3"
+    },
+    "other_limits_and_thresholds_unchanged": true
+  },
+  "trial": {
+    "start_file": "guard-trial3-20261124T0535-start.json",
+    "start_sha256": "2f2349faf0077ba468ad9906775cbb62845c835299abfd3e628f6e6162d4fc38",
+    "monitor_file": "monitor-20261124T0537-trial3.json",
+    "monitor_sha256": "efd5f1f42b2825714cfe5cbca60aa99425dada85061234821e650b2f50cc6075",
+    "seconds": 862.997,
+    "independent_pass_delta": 109,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 91.16200637817383,
+    "resource_review_requested": false,
+    "all_original_identities_matched_before_last_sample": true,
+    "last_sample_original_identity_mismatch_explained_by_comparator_exit": true
+  },
+  "comparator_transition": {
+    "session": 37668,
+    "terminal_exit_code": 0,
+    "accepted_receipt": "../../comparator-result/result.json",
+    "accepted_receipt_sha256": "a74ae2fc36c63fe861c6dd314e471d4bd441a817827eb49d70fb5ed43ab4c45f",
+    "accepted": true,
+    "effect": "The Comparator exited during the trial and released substantial memory; the source guard returned to the full 20-worker tier. This prevents a like-for-like throughput comparison with the earlier four-worker windows."
+  },
+  "decision": "Retain the three-worker recovery cap provisionally as a fallback if immediate free memory again falls below the full-resume threshold. The full tier remains 20 workers. Re-evaluate from fresh observations after Comparator exit; restore the exact four-worker backup if the stricter cap materially limits progress without improving headroom.",
+  "limitations": [
+    "Different module mixes and sampled observations cannot establish a causal throughput or memory improvement.",
+    "The Comparator's exit changed available memory during this trial.",
+    "The guard controls new launches, not memory growth of existing workers.",
+    "No full-source or paranoid full-export acceptance is implied."
+  ],
+  "process_actions": "No proof process was signaled and no proof source or verifier input was changed."
+}

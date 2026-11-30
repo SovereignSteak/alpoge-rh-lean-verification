@@ -1,0 +1,71 @@
+{
+  "reviewed_at": "2026-11-24T18:24:23.325286+00:00",
+  "kind": "free_page_guard_heavy_module_admission_trial",
+  "context": "The original 20-worker policy sampled 70 GiB free, below the 80 GiB review floor, while existing heavy source workers were active. Guard controls were changed only via its policy file; proof processes and inputs were not signaled or edited.",
+  "raw_samples": [
+    {
+      "file": "runs/parallel/guard-trial120-20261124T1817-samples.jsonl",
+      "sha256": "30e810db052585bc5b7a44896c1f7d083ba0a53210452199304db573b81a086e"
+    },
+    {
+      "file": "runs/parallel/guard-trial8-20261124T1821-samples.jsonl",
+      "sha256": "10449c4b6d5714adb4fafbdfee7f9842b032fb2085f8345c50ba87efa361fa09"
+    }
+  ],
+  "policy_changes": [
+    "runs/parallel/memory-guard-trial120-20261124T1816-start.json",
+    "runs/parallel/memory-guard-trial12-20261124T1818-start.json",
+    "runs/parallel/memory-guard-trial8-20261124T1820-start.json"
+  ],
+  "summary": [
+    {
+      "name": "20_worker_threshold_trial",
+      "samples": 9,
+      "first": "2026-11-24T18:17:26.550496+00:00",
+      "last": "2026-11-24T18:18:46.607013+00:00",
+      "source_independent_delta": 9,
+      "minimum_sampled_free_gib": 71.58917617797852,
+      "maximum_active_workers": 20,
+      "modes": [
+        "full",
+        "paused",
+        "recovery"
+      ]
+    },
+    {
+      "name": "12_worker_trial",
+      "samples": 9,
+      "first": "2026-11-24T18:18:56.613879+00:00",
+      "last": "2026-11-24T18:20:16.670099+00:00",
+      "source_independent_delta": 9,
+      "minimum_sampled_free_gib": 108.27059555053711,
+      "maximum_active_workers": 12,
+      "modes": [
+        "full",
+        "paused",
+        "recovery",
+        "small_recovery"
+      ]
+    },
+    {
+      "name": "8_worker_trial",
+      "samples": 18,
+      "first": "2026-11-24T18:20:56.836440+00:00",
+      "last": "2026-11-24T18:23:46.956474+00:00",
+      "source_independent_delta": 17,
+      "minimum_sampled_free_gib": 138.48091888427734,
+      "maximum_active_workers": 8,
+      "modes": [
+        "full",
+        "middle_recovery",
+        "recovery"
+      ]
+    }
+  ],
+  "decision": "Retain eight-worker, four-check, one-launch policy with 120/160 GiB stop/resume thresholds provisionally. A 17-minute follow-up is required before considering a higher cap.",
+  "limitations": [
+    "Short samples do not bound between-sample dips or future heavy modules.",
+    "Module mix changed during the trials; pass rates do not establish a causal throughput ranking.",
+    "The guard controls new admissions but does not stop already-running workers."
+  ]
+}

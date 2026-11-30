@@ -1,0 +1,350 @@
+{
+  "scope": "Read-only observations of live original processes and progress counters; not proof verdicts. Status snapshots may lag. Periodic samples do not bound intervening memory use.",
+  "summary": {
+    "started": "2026-11-22T22:52:01.980932+00:00",
+    "finished": "2026-11-22T22:54:33.010893+00:00",
+    "elapsed_seconds": 151.03,
+    "samples": 4,
+    "count_deltas": {
+      "lean_pass": 24,
+      "lean4lean_pass": 24,
+      "build_pass": 27,
+      "lean4lean_fail": 0,
+      "lean4lean-high_pass": 0
+    },
+    "minimum_sampled_free_gib": 96.83359909057617,
+    "original_process_identities_matched": true,
+    "state_changed": false,
+    "next_action": "Continue original live verification jobs. Full source coverage, headline/axiom audits, native and paranoid verdicts with posthashes, final file audit, fresh-source export comparison, final archive validation, and identity-checked xmrig resume remain required."
+  },
+  "samples": [
+    {
+      "time": "2026-11-22T22:52:01.980932+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-22T22:51:59.799256+00:00",
+      "counts": {
+        "lean_pass": 96740,
+        "lean4lean_pass": 96693,
+        "build_pass": 85555,
+        "lean4lean_fail": 47,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 4,
+      "running_workers": [
+        {
+          "pid": 58721,
+          "stage": "build",
+          "module": "ReciprocityTheory.ReductiveGroups.ArithmeticGeometry.BirationalGeometry.ToroidalCompactification.SabMapCubical",
+          "seconds": 6.1
+        },
+        {
+          "pid": 58722,
+          "stage": "build",
+          "module": "Development.AbelianVarietyTheory.Definitions.Divisors.SubRedMem",
+          "seconds": 6.1
+        },
+        {
+          "pid": 58726,
+          "stage": "build",
+          "module": "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.ExistsUniqueSecEqMulGen",
+          "seconds": 5.6
+        },
+        {
+          "pid": 58727,
+          "stage": "build",
+          "module": "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.InverseBundleGeneratorPointOfChartUnitsSections",
+          "seconds": 5.5
+        }
+      ],
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_state": "guarding",
+      "guard_mode": "paused",
+      "guard_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "ready_builds": 2580,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 100.37480163574219,
+        "inactive_gib": 146.8979835510254,
+        "laundry_gib": 74.02537155151367
+      },
+      "original_identities_match": true,
+      "comparator": {
+        "state": "waiting",
+        "updated": "2026-11-22T22:51:58.741580+00:00",
+        "live_original_pids": [
+          "9672",
+          "9673",
+          "20061"
+        ],
+        "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+        "accepted": false
+      },
+      "paranoid": {
+        "state": "waiting",
+        "updated": "2026-11-22T22:51:37.784764+00:00",
+        "live_original_pids": [
+          "12259",
+          "12099"
+        ],
+        "accepted": false
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    99.1   1390:08.34 leanchecker-paranoi\n17368 Ss    0.9     31:22.89 python3.12\n20061 I    99.0   2372:44.19 leanchecker\n20601 Is    0.0      0:07.59 python3.12\n41512 Ss    0.0      0:14.03 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T22:52:52.320289+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-22T22:52:50.520959+00:00",
+      "counts": {
+        "lean_pass": 96749,
+        "lean4lean_pass": 96702,
+        "build_pass": 85566,
+        "lean4lean_fail": 47,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 4,
+      "running_workers": [
+        {
+          "pid": 58864,
+          "stage": "lean",
+          "module": "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.ExistsSecValueIsUnit",
+          "seconds": 4
+        },
+        {
+          "pid": 58869,
+          "stage": "lean4lean",
+          "module": "Development.AbelianVarietyTheory.Proofs.AbelianSchemeLawProofs.ExistsSecValueIsUnit",
+          "seconds": 3.5
+        },
+        {
+          "pid": 58870,
+          "stage": "lean",
+          "module": "Development.AbelianVarietyTheory.Proofs.HeightProofs.PowClassNumberIntegral",
+          "seconds": 3.5
+        },
+        {
+          "pid": 58871,
+          "stage": "lean4lean",
+          "module": "Development.AbelianVarietyTheory.Proofs.HeightProofs.PowClassNumberIntegral",
+          "seconds": 3.5
+        }
+      ],
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_state": "guarding",
+      "guard_mode": "recovery",
+      "guard_control": {
+        "jobs": 8,
+        "check_jobs": 8,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "ready_builds": 2591,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 100.35934066772461,
+        "inactive_gib": 146.9561424255371,
+        "laundry_gib": 74.02537155151367
+      },
+      "original_identities_match": true,
+      "comparator": {
+        "state": "waiting",
+        "updated": "2026-11-22T22:52:28.750596+00:00",
+        "live_original_pids": [
+          "9672",
+          "9673",
+          "20061"
+        ],
+        "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+        "accepted": false
+      },
+      "paranoid": {
+        "state": "waiting",
+        "updated": "2026-11-22T22:52:37.799591+00:00",
+        "live_original_pids": [
+          "12259",
+          "12099"
+        ],
+        "accepted": false
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    99.1   1390:58.63 leanchecker-paranoi\n17368 Ss    1.0     31:23.47 python3.12\n20061 I    99.1   2373:34.47 leanchecker\n20601 Ss    0.0      0:07.59 python3.12\n41512 Ss    0.0      0:14.12 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T22:53:42.672165+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-22T22:53:41.205126+00:00",
+      "counts": {
+        "lean_pass": 96758,
+        "lean4lean_pass": 96711,
+        "build_pass": 85574,
+        "lean4lean_fail": 47,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 6,
+      "running_workers": [
+        {
+          "pid": 58992,
+          "stage": "lean",
+          "module": "Development.WeilBound.CoreStatements.PadicHodgeComparison.EtaleCohomologyComparison.ZariskiEtaleLifting.MapAcrFromBase",
+          "seconds": 5.5
+        },
+        {
+          "pid": 58993,
+          "stage": "lean4lean",
+          "module": "Development.WeilBound.CoreStatements.PadicHodgeComparison.EtaleCohomologyComparison.ZariskiEtaleLifting.MapAcrFromBase",
+          "seconds": 5.5
+        },
+        {
+          "pid": 58994,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.PadicHodgeComparison.EtaleCohomologyComparison.ZariskiEtaleLifting.MapUSharp",
+          "seconds": 5.5
+        },
+        {
+          "pid": 58998,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.PadicHodgeComparison.EtaleCohomologyComparison.ZariskiEtaleLifting.IsFirstChernClassOfLineBundle",
+          "seconds": 5
+        },
+        {
+          "pid": 58999,
+          "stage": "build",
+          "module": "Development.WeilBound.CoreStatements.PadicHodgeComparison.EtaleCohomologyComparison.BocksteinBaseChange.ResCoeff",
+          "seconds": 5
+        },
+        {
+          "pid": 59000,
+          "stage": "build",
+          "module": "Development.AbelianVarietyTheory.Proofs.RingsOfIntegers.PGAppEqZeroIff",
+          "seconds": 5
+        }
+      ],
+      "control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "guard_state": "guarding",
+      "guard_mode": "small_recovery",
+      "guard_control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "ready_builds": 2588,
+      "pending_checks": 0,
+      "memory": {
+        "free_gib": 96.83359909057617,
+        "inactive_gib": 146.99431228637695,
+        "laundry_gib": 74.02537155151367
+      },
+      "original_identities_match": true,
+      "comparator": {
+        "state": "waiting",
+        "updated": "2026-11-22T22:53:28.767224+00:00",
+        "live_original_pids": [
+          "9672",
+          "9673",
+          "20061"
+        ],
+        "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+        "accepted": false
+      },
+      "paranoid": {
+        "state": "waiting",
+        "updated": "2026-11-22T22:53:37.814820+00:00",
+        "live_original_pids": [
+          "12259",
+          "12099"
+        ],
+        "accepted": false
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    99.1   1391:48.65 leanchecker-paranoi\n17368 Ss    0.8     31:24.05 python3.12\n20061 I    99.1   2374:24.50 leanchecker\n20601 Ss    0.0      0:07.60 python3.12\n41512 Ss    0.0      0:14.22 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n"
+    },
+    {
+      "time": "2026-11-22T22:54:33.010893+00:00",
+      "source_state": "running",
+      "source_updated": "2026-11-22T22:54:31.848842+00:00",
+      "counts": {
+        "lean_pass": 96764,
+        "lean4lean_pass": 96717,
+        "build_pass": 85582,
+        "lean4lean_fail": 47,
+        "lean4lean-high_pass": 5
+      },
+      "active_workers": 2,
+      "running_workers": [
+        {
+          "pid": 59106,
+          "stage": "build",
+          "module": "Development.AbelianVarietyTheory.Proofs.CuspFormEvaluations.HyperbolicFlagDataBasePoint",
+          "seconds": 9.5
+        },
+        {
+          "pid": 59123,
+          "stage": "lean",
+          "module": "Development.WeilBound.CoreStatements.PadicHodgeComparison.EtaleCohomologyComparison.BocksteinBaseChange.StmtPhi",
+          "seconds": 1
+        }
+      ],
+      "control": {
+        "jobs": 2,
+        "check_jobs": 2,
+        "memory_reserve_gib": 200,
+        "launch_batch": 1
+      },
+      "guard_state": "guarding",
+      "guard_mode": "paused",
+      "guard_control": {
+        "jobs": 0,
+        "check_jobs": 12,
+        "memory_reserve_gib": 200,
+        "launch_batch": 4
+      },
+      "ready_builds": 2605,
+      "pending_checks": 5,
+      "memory": {
+        "free_gib": 100.66077041625977,
+        "inactive_gib": 146.85945510864258,
+        "laundry_gib": 74.02537155151367
+      },
+      "original_identities_match": true,
+      "comparator": {
+        "state": "waiting",
+        "updated": "2026-11-22T22:54:28.784411+00:00",
+        "live_original_pids": [
+          "9672",
+          "9673",
+          "20061"
+        ],
+        "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+        "accepted": false
+      },
+      "paranoid": {
+        "state": "waiting",
+        "updated": "2026-11-22T22:54:07.822181+00:00",
+        "live_original_pids": [
+          "12259",
+          "12099"
+        ],
+        "accepted": false
+      },
+      "processes": "  PID STAT %CPU         TIME COMMAND\n12259 I    99.0   1392:38.94 leanchecker-paranoi\n17368 Ss    1.1     31:24.62 python3.12\n20061 I    99.0   2375:14.79 leanchecker\n20601 Is    0.0      0:07.60 python3.12\n41512 Ss    0.0      0:14.31 python3.12\n 9304 TN    0.0 100680:46.94 xmrig\n"
+    }
+  ]
+}

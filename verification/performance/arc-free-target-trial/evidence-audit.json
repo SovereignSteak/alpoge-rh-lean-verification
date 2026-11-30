@@ -1,0 +1,40 @@
+{
+  "finished": "2026-11-23T01:30:05.758767+00:00",
+  "accepted": true,
+  "scope": "Completed resource experiment and restoration only; no proof verdict.",
+  "duration_seconds": 300.023967,
+  "samples": 61,
+  "count_deltas": {
+    "lean_pass": 229,
+    "lean4lean_pass": 229,
+    "build_pass": 232,
+    "lean4lean_fail": 0,
+    "lean4lean-high_pass": 0
+  },
+  "baseline_arc_gib": 45.066255144774914,
+  "last_sample_arc_gib": 13.952861338853836,
+  "minimum_sampled_free_gib": 98.59942245483398,
+  "maximum_sampled_workers": 20,
+  "live_original_setting_verified": 2446584,
+  "inputs_sha256": {
+    "alpoge-rh-lean-verification/verification/performance/arc-free-target-trial/identity.json": "9edc6658990e4595db8c615099f54fbc52a5c98790548861713721dd2b49735d",
+    "alpoge-rh-lean-verification/verification/performance/arc-free-target-trial/baseline.json": "a482cfc19f84721fd1912419156951c9bb7cfdf3de5922de19c185ae59d5510b",
+    "alpoge-rh-lean-verification/verification/performance/arc-free-target-trial/result.json": "2dc6d1985dc1300daddc07a459e915964758a8c70185dbdc7791528a5851f37d",
+    "alpoge-rh-lean-verification/verification/performance/arc-free-target-trial/events.jsonl": "e1bcba926985476f3e1bea68192a2b93158a1c423dfd3fa2eca37423990ffdc6",
+    "alpoge-rh-lean-verification/verification/performance/arc-free-target-trial/observations.jsonl": "b59d3c6f251938f6b15dc64cc8e841c675bbe5f0272b9e912267ae77d961b6f7",
+    "alpoge-rh-lean-verification/verification/performance/arc-free-target-trial-controls.json": "9d5783f7b60bdd0580fd92f3bb41bbc4c10504b26dd8d418ef8f94493018db05",
+    "alpoge-rh-lean-verification/verification/controls/trial-arc-free-target.py": "c286de149fef2cbb628c95e5190298c5173dea3741d25655b22941a723b8361f",
+    "alpoge-rh-lean-verification/verification/controls/audit-arc-free-target-trial.py": "1948524c6bfcaab0663744e5e37ea17277304627ed2900a09d7ad4e3b0a335d5",
+    "alpoge-rh-lean-verification/verification/controls/test-arc-free-target-trial.py": "e34e7755af505a8c8890f5a7580f637d106a661aec1c8e8096d11352a580b12f"
+  },
+  "qualifications": [
+    "Five-second snapshots do not bound intervening memory use.",
+    "Different module mixes prevent a causal throughput or completion-time claim.",
+    "Runtime ZFS setting restored; the cache refills gradually afterward.",
+    "Full source verification and both pending full-export verdicts remain separate."
+  ],
+  "references": [
+    "https://openzfs.github.io/openzfs-docs/Performance%20and%20Tuning/Module%20Parameters.html#zfs-arc-free-target",
+    "https://docs.freebsd.org/en/books/handbook/zfs/"
+  ]
+}

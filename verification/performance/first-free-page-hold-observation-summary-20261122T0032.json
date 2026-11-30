@@ -1,0 +1,22 @@
+{
+  "scope": "Read-only samples after first automatic free-page hold; no verifier or scheduling changes.",
+  "raw_observation": "runs/parallel/first-free-page-hold-observation-20261122T0028.json",
+  "sha256": "349833102fe91dd7ae43855fc784a07dd613bb822da73e4bf5a2adb05e6c4198",
+  "samples": 31,
+  "first_time": "2026-11-22T00:27:20.175731+00:00",
+  "last_time": "2026-11-22T00:32:20.484430+00:00",
+  "minimum_free_gib": 117.6695327758789,
+  "maximum_free_gib": 125.28453826904297,
+  "count_deltas": {
+    "lean_pass": 0,
+    "lean4lean_pass": 0,
+    "build_pass": 0,
+    "lean4lean_fail": 0
+  },
+  "source_workers_zero_throughout": true,
+  "guard_held_throughout": true,
+  "first_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.1 88905056     47:10.83 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.1 71338680   1029:46.78 leanchecker\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "last_processes": "  PID STARTED                  STAT %CPU      RSS         TIME COMMAND\n12259 Sat Nov 21 17:39:59 2026 I    99.0 97001580     52:10.92 leanchecker-paranoi\n20061 Sat Nov 21 00:52:08 2026 I    99.1 71338680   1034:46.87 leanchecker\n 9304 Fri Nov 20 17:25:15 2026 TN    0.0  2631260 100680:46.94 xmrig\n",
+  "last_reader_fds": "  PID COMM                FD T V FLAGS    REF  OFFSET PRO NAME        \n12259 leanchecker-paranoi  text v r r-------   -       - -   /tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid\n12259 leanchecker-paranoi   cwd v d r-------   -       - -   /home/jake/codex/grh\n12259 leanchecker-paranoi  root v d r-------   -       - -   /                 \n12259 leanchecker-paranoi     0 v c r-------   2       0 -   /dev/null         \n12259 leanchecker-paranoi     1 v r -w------   3       0 -   /home/jake/codex/grh/runs/parallel/paranoid-full.log\n12259 leanchecker-paranoi     2 v r -w------   3       0 -   /home/jake/codex/grh/runs/parallel/paranoid-full.log\n12259 leanchecker-paranoi     3 k - rw------   2       0 -   -                 \n12259 leanchecker-paranoi     4 p - rw------   1       0 -   -                 \n12259 leanchecker-paranoi     5 p - rw------   1       0 -   -                 \n12259 leanchecker-paranoi     6 v d r-------   1       0 -   /                 \n12259 leanchecker-paranoi     7 v r r-------   1 56572116992 -   /tmp/grh-verify/solution.ndjson\n",
+  "decision": "Keep current policy while paranoid input reader is still active; reassess idle memory and resume hysteresis after loading. No proof verdict inferred from CPU time or file position."
+}

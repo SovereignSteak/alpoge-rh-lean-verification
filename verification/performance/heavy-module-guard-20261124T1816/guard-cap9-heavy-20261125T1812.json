@@ -1,0 +1,18 @@
+{
+  "time": "2026-11-25T18:12:39.274038+00:00",
+  "kind": "heavy_module_admission_cap_reduction",
+  "reason": "During the ten-worker heavy mix, a periodic monitor sampled immediately free memory at 186.25 GiB and a source worker near 25 GiB RSS. Reduce new admissions to nine workers while letting active proof workers finish normally. The following sample recovered above 214 GiB, so this is a precaution pending a longer followup, not evidence of a guard stop.",
+  "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+  "guard_identity": "Sun Nov 22 17:49:13 2026 python3.12",
+  "source_counts": {
+    "lean_pass": 183962,
+    "lean4lean_pass": 183914,
+    "build_pass": 172780,
+    "lean4lean_fail": 48,
+    "lean4lean-high_pass": 5
+  },
+  "before_policy_sha256": "2a041012b54fe8bcaa88d677c071f926681910052ec4b7bf2f60fbd59779c5f4",
+  "policy_sha256": "47bfeda1b8f0ba712f53560adf5bd543b2dfe04c26f21f828f6bff5b196f694b",
+  "backup": "runs/parallel/memory-guard-policy-precap9-heavy-20261125T1812.json",
+  "effective_jobs": 9
+}

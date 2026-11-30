@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-11-24T06:29:49.498214+00:00",
+  "kind": "temporary_twenty_four_worker_full_mode_trial",
+  "trigger": {
+    "preceding_monitor": "runs/parallel/monitor-20261124T0610-postcomparator.json",
+    "preceding_monitor_sha256": "91f22d3ec154dbf409d34b8e32de1d590ee94c3535df426c2c76914cd5b23fad",
+    "preceding_seconds": 1030.302,
+    "preceding_independent_pass_delta": 630,
+    "preceding_minimum_sampled_free_gib": 163.49328994750977,
+    "preceding_new_failure_delta": 0,
+    "cpu_observation": "128 logical CPUs; two one-second vmstat samples reported 82-84% idle while a source build queue remained.",
+    "ready_builds_at_trial_start": 85
+  },
+  "source_scheduler_pid": 17368,
+  "guard_pid": 65893,
+  "paranoid_checker_pid": 12259,
+  "accepted_comparator_result": "alpoge-rh-lean-verification/verification/comparator-result/result.json",
+  "old_policy_backup": "runs/parallel/memory-guard-policy-pretrial24-20261124T0629.json",
+  "old_policy_sha256": "79147cbe05b58cd35196f87b0b196fa2b22b1d1fd18736a6f8db9fe2a5945d44",
+  "trial_policy": "runs/parallel/memory-guard-policy.json",
+  "trial_policy_sha256": "5550ec4c3f0a20a249ae8b1ed5044a724ff77586967360e684a012ebf8545866",
+  "changed_settings": {
+    "jobs": {"from": 20, "to": 24}
+  },
+  "unchanged_settings": [
+    "check_jobs", "launch_batch", "memory_reserve_gib", "stop_free_gib",
+    "resume_free_gib", "hold", "recovery_jobs", "recovery_free_gib",
+    "small_recovery_jobs", "small_recovery_free_gib",
+    "middle_recovery_jobs", "middle_recovery_free_gib"
+  ],
+  "control_validation": {
+    "at_98_jobs": 2,
+    "at_100_jobs": 3,
+    "at_102_jobs": 3,
+    "at_112_jobs": 24
+  },
+  "guard_loaded_trial_policy": true,
+  "remaining_original_process_identities_match": true,
+  "decision_rule": "Run bounded read-only monitoring. Retain 24 full-mode workers only if memory headroom and progress remain useful with no new failures. Restore the exact 20-worker backup on resource concern, verifier state change, or sustained holds without a useful throughput gain.",
+  "scope": "Only scheduler admission control changes. No proof process is signaled and no proof or verifier input changes."
+}

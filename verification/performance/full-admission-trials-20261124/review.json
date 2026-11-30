@@ -1,0 +1,404 @@
+{
+  "reviewed_at": "2026-11-24T18:06:36.452671+00:00",
+  "kind": "post_comparator_full_admission_review",
+  "context": "The accepted native Comparator exited at 05:51 UTC and released substantial memory. The source scheduler resumed full-mode admission while the paranoid checker remained live.",
+  "baseline": {
+    "monitor_file": "monitor-20261124T0610-postcomparator.json",
+    "monitor_sha256": "91f22d3ec154dbf409d34b8e32de1d590ee94c3535df426c2c76914cd5b23fad",
+    "policy_file": "memory-guard-policy-pretrial24-20261124T0629.json",
+    "policy_sha256": "79147cbe05b58cd35196f87b0b196fa2b22b1d1fd18736a6f8db9fe2a5945d44",
+    "full_jobs": 20,
+    "launch_batch": 1,
+    "seconds": 1030.302,
+    "independent_pass_delta": 630,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 163.49328994750977
+  },
+  "trial_24": {
+    "start_file": "guard-trial24-20261124T0629-start.json",
+    "start_sha256": "801026e84054d39ef661920d3000810c81c7a4eb8439bf22797974a1945c0188",
+    "monitor_file": "monitor-20261124T0630-trial24.json",
+    "monitor_sha256": "749d154ffd186b8a07cade5891ecacae49df29ef54e7ba2d4b88f96f1e037469",
+    "policy_file": "memory-guard-policy-pretrial20batch2-20261124T0649.json",
+    "policy_sha256": "5550ec4c3f0a20a249ae8b1ed5044a724ff77586967360e684a012ebf8545866",
+    "full_jobs": 24,
+    "launch_batch": 1,
+    "seconds": 1032.017,
+    "independent_pass_delta": 668,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 178.60455703735352,
+    "observation": "The scheduler rarely filled 20 slots despite a large ready-build queue. One launch per 0.5-second loop was a plausible dispatch limit for short jobs; this window did not establish a benefit from the 24-worker ceiling."
+  },
+  "trial_20_batch_2": {
+    "start_file": "guard-trial20batch2-20261124T0649-start.json",
+    "start_sha256": "0e6a260bf085e142e2e8adce873617f5f2de2dd57d44201886879b127a858ca5",
+    "monitor_file": "monitor-20261124T0650-trial20batch2.json",
+    "monitor_sha256": "2f591c7e14b6a5ae1147493ecb7a6898d324bf3f563fbbd43db82dcf49be1904",
+    "policy_file": "memory-guard-policy.json",
+    "policy_sha256": "27d36e51556772d8a2e35a1fc97cf6cdbc5a3a372c6dd7769cd8c9ebcb49b03a",
+    "full_jobs": 20,
+    "launch_batch": 2,
+    "seconds": 1031.467,
+    "independent_pass_delta": 880,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 180.5399169921875,
+    "maximum_sampled_source_worker_rss_gib": 12.435649871826172,
+    "observation": "The scheduler repeatedly filled 20 slots without a sampled resource concern."
+  },
+  "followup_20_batch_2": {
+    "monitor_file": "monitor-20261124T0718-batch2-followup.json",
+    "monitor_sha256": "dbf349ac2dfc8d27a64f6d79f1e7ea77789fb95167615b3aeb733a048767b0be",
+    "policy_file": "memory-guard-policy.json",
+    "policy_sha256": "27d36e51556772d8a2e35a1fc97cf6cdbc5a3a372c6dd7769cd8c9ebcb49b03a",
+    "full_jobs": 20,
+    "launch_batch": 2,
+    "seconds": 1032.03,
+    "independent_pass_delta": 912,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 182.10925674438477,
+    "maximum_sampled_source_worker_rss_gib": 14.332420349121094,
+    "observation": "The scheduler again repeatedly filled 20 slots without a sampled resource concern."
+  },
+  "third_window_20_batch_2": {
+    "monitor_file": "monitor-20261124T0745-batch2.json",
+    "monitor_sha256": "cd3cdf8f77d189b5f42db1c39fac084718eeb162d84e5b46b6728059162de439",
+    "policy_file": "memory-guard-policy.json",
+    "policy_sha256": "27d36e51556772d8a2e35a1fc97cf6cdbc5a3a372c6dd7769cd8c9ebcb49b03a",
+    "full_jobs": 20,
+    "launch_batch": 2,
+    "seconds": 1032.704,
+    "independent_pass_delta": 928,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 177.01530075073242,
+    "maximum_sampled_source_worker_rss_gib": 14.352996826171875
+  },
+  "fourth_window_20_batch_2": {
+    "monitor_file": "monitor-20261124T0803-batch2.json",
+    "monitor_sha256": "e54133fbe787225f005c4c46797e27e4ba26782e85c11fae72d5177f049639b7",
+    "policy_file": "memory-guard-policy.json",
+    "policy_sha256": "27d36e51556772d8a2e35a1fc97cf6cdbc5a3a372c6dd7769cd8c9ebcb49b03a",
+    "full_jobs": 20,
+    "launch_batch": 2,
+    "seconds": 1032.203,
+    "independent_pass_delta": 856,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 172.34959411621094,
+    "maximum_sampled_source_worker_rss_gib": 15.393985748291016
+  },
+  "four_window_retained_policy_observation": {
+    "independent_pass_delta": 3576,
+    "new_failure_delta": 0,
+    "minimum_sampled_free_gib": 172.34959411621094,
+    "original_process_identities_matched": true
+  },
+  "later_short_windows": [
+    {
+      "monitor_file": "monitor-20261124T0831.json",
+      "monitor_sha256": "1d00d6ca610eb82dd9f3918af9f99f00bdda568a8cc9b1a406bec6057dc81445",
+      "seconds": 154.638,
+      "independent_pass_delta": 88,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 165.0654067993164,
+      "maximum_sampled_source_worker_rss_gib": 11.23971176147461
+    },
+    {
+      "monitor_file": "monitor-20261124T0834.json",
+      "monitor_sha256": "b212d53fcbfdfa0709794a78a4976f2794cfd60b1aefea567a03e6ca64370c72",
+      "seconds": 516.272,
+      "independent_pass_delta": 358,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 160.9588623046875,
+      "maximum_sampled_source_worker_rss_gib": 11.757133483886719
+    },
+    {
+      "monitor_file": "monitor-20261124T0845.json",
+      "monitor_sha256": "dfce3376fd6b0429fb63fdc452d2fd633f3ce5e6b7165813f8639cfe5a5132bf",
+      "seconds": 309.296,
+      "independent_pass_delta": 225,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 168.17647171020508,
+      "maximum_sampled_source_worker_rss_gib": 11.272052764892578
+    }
+  ],
+  "later_short_windows_observation": "Three additional non-contiguous, read-only windows added 671 independent passes in 980.206 sampled seconds. No new failures or resource review flags were recorded; minimum sampled free memory was 160.959 GiB. The original process identities remained matched, and the paranoid checker session remained live. These windows do not change the provisional policy decision or imply full source coverage.",
+  "paranoid_checker_liveness": {
+    "file": "paranoid-liveness-20261124T0850.json",
+    "sha256": "6aced97788121375a6d1cfa2cc05553defdbd6f975d3f66559eb9a469cfd882b",
+    "cpu_seconds_added": 336.8,
+    "scope": "Process activity only; no export acceptance verdict."
+  },
+  "later_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T0901.json",
+      "monitor_sha256": "f9f99042841f72bdf45ab2d8308d725c1ef45684df9e1a312434acbfe2c36689",
+      "seconds": 1033.347,
+      "independent_pass_delta": 771,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 160.78115463256836,
+      "maximum_sampled_source_worker_rss_gib": 11.532630920410156
+    },
+    {
+      "monitor_file": "monitor-20261124T0920.json",
+      "monitor_sha256": "0cd203435f01cccfeb102ef28763ebb5dbb11b05c6fe5e7d41ef2234cbb6834f",
+      "seconds": 1032.6,
+      "independent_pass_delta": 756,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 162.36862182617188,
+      "maximum_sampled_source_worker_rss_gib": 15.72757339477539
+    },
+    {
+      "monitor_file": "monitor-20261124T0939.json",
+      "monitor_sha256": "bfc27b5184c273fb5309b3300e8d6ac6d807096c109abd60995211b10ab99f94",
+      "seconds": 1033.071,
+      "independent_pass_delta": 750,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 142.17099380493164,
+      "maximum_sampled_source_worker_rss_gib": 33.71160125732422
+    }
+  ],
+  "later_full_windows_observation": "Three further 17-minute windows added 2,277 independent passes with no new failures or resource review flags. The third sampled a 33.712 GiB independent worker; that module subsequently passed all three stages in a separate targeted receipt audit. Minimum sampled free memory across the windows was 142.171 GiB. Different module mixes and periodic sampling still limit performance and memory conclusions.",
+  "subsequent_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1006.json",
+      "monitor_sha256": "bc61124921319f9a1d905ca393527c1682f2cf5b26a7aa2854b9ce3ecce0d9a1",
+      "seconds": 1033.552,
+      "independent_pass_delta": 794,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 161.43037033081055,
+      "maximum_sampled_source_worker_rss_gib": 12.38193130493164
+    },
+    {
+      "monitor_file": "monitor-20261124T1025.json",
+      "monitor_sha256": "a8bfdfaa57b413fa479d469ebd6cce91f26b8c0382e364f0f915837c7ef6a015",
+      "seconds": 1033.202,
+      "independent_pass_delta": 740,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 154.46883010864258,
+      "maximum_sampled_source_worker_rss_gib": 12.890266418457031
+    },
+    {
+      "monitor_file": "monitor-20261124T1044.json",
+      "monitor_sha256": "3642e0bdc7a9d07fe2f830eee5b6bb95f25480bccc1a744045fbb4fdb4a305da",
+      "seconds": 1034.286,
+      "independent_pass_delta": 779,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 155.0328598022461,
+      "maximum_sampled_source_worker_rss_gib": 12.744518280029297
+    }
+  ],
+  "subsequent_full_windows_observation": "Three additional 17-minute windows added 2,313 independent passes with no new failures or resource review flags. Minimum sampled free memory was 154.469 GiB and maximum sampled source-worker RSS was 12.890 GiB. The original process identities matched and the paranoid checker session remained live in all samples. This is progress evidence, not full source or export acceptance.",
+  "midday_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1111.json",
+      "monitor_sha256": "414f2d595b46c0e17b78de9e47d3b2598c00e9226696caf0457554971497c633",
+      "seconds": 1033.823,
+      "independent_pass_delta": 714,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 148.12206649780273,
+      "maximum_sampled_source_worker_rss_gib": 14.761981964111328
+    },
+    {
+      "monitor_file": "monitor-20261124T1130.json",
+      "monitor_sha256": "ebab12cdad4185559a26ad6394c62c96d912ed4fef09c876e4b5497126564063",
+      "seconds": 1034.851,
+      "independent_pass_delta": 789,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 140.65675735473633,
+      "maximum_sampled_source_worker_rss_gib": 17.237651824951172
+    },
+    {
+      "monitor_file": "monitor-20261124T1149.json",
+      "monitor_sha256": "30fdd02e7fc5c38711da8343fc2a40b67a5e28e799f6cc17f8ebbb5fac68b96f",
+      "seconds": 1033.952,
+      "independent_pass_delta": 822,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 161.87013626098633,
+      "maximum_sampled_source_worker_rss_gib": 12.073692321777344
+    }
+  ],
+  "midday_full_windows_observation": "Three further 17-minute windows added 2,325 independent passes with no new failures or resource review flags. Minimum sampled free memory was 140.657 GiB and maximum sampled source-worker RSS was 17.238 GiB. The original process identities matched and the paranoid checker session remained live in all samples. Full source and export acceptance remain pending.",
+  "afternoon_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1216.json",
+      "monitor_sha256": "ba0c87a864e56fdf7d07718bdd096f72d737facd3c59402baa793c8b48ef2971",
+      "seconds": 1035.389,
+      "independent_pass_delta": 678,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 145.92025756835938,
+      "maximum_sampled_source_worker_rss_gib": 13.842842102050781
+    },
+    {
+      "monitor_file": "monitor-20261124T1235.json",
+      "monitor_sha256": "f9167f8016a4fb602a6249e0ba852ee261ebb1a81181e06955f8693e932352a4",
+      "seconds": 1035.089,
+      "independent_pass_delta": 731,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 152.5208625793457,
+      "maximum_sampled_source_worker_rss_gib": 14.981212615966797
+    },
+    {
+      "monitor_file": "monitor-20261124T1254.json",
+      "monitor_sha256": "a447b322579838f4df6a2e557be881873822806c8f7d8182117aa9556a57f310",
+      "seconds": 1036.37,
+      "independent_pass_delta": 732,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 147.57349395751953,
+      "maximum_sampled_source_worker_rss_gib": 13.16253662109375
+    }
+  ],
+  "afternoon_full_windows_observation": "Three additional 17-minute windows added 2,141 independent passes with no new failures or resource review flags. Minimum sampled free memory was 145.920 GiB and maximum sampled source-worker RSS was 14.981 GiB. The original process identities matched and the paranoid checker session remained live throughout. Full source and export acceptance remain pending.",
+  "review_floor_gib": 80,
+  "all_remaining_original_process_identities_matched": true,
+  "decision": "Retain the 20-worker, two-launch policy provisionally while the full-mode source run progresses. The three-worker recovery cap and all free-memory thresholds remain active. Reassess if free-memory headroom or verifier state changes; restore an exact preserved predecessor if needed.",
+  "limitations": [
+    "Different module mixes prevent attributing the higher pass count solely to launch_batch.",
+    "Periodic memory samples do not bound intervening dips or future heavy modules.",
+    "At 102 GiB in held recovery, the three-worker cap inherits launch_batch 2; the 98–102 GiB recovery tiers still start one at a time.",
+    "No full-source or paranoid full-export acceptance is implied."
+  ],
+  "process_actions": "No proof process was signaled and no proof source or verifier input was changed.",
+  "late_afternoon_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1321.json",
+      "monitor_sha256": "d0099139d596621a5815149e24b28d5bf244f75dfbc617a2c3bea01f284845e1",
+      "seconds": 1035.735,
+      "independent_pass_delta": 647,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 145.6842041015625,
+      "maximum_sampled_source_worker_rss_gib": 14.283050537109375
+    },
+    {
+      "monitor_file": "monitor-20261124T1340.json",
+      "monitor_sha256": "4e49aee92a535f842d7e5d8a0d2a4769d2d86257cc02146f349e65786ee86b76",
+      "seconds": 1036.277,
+      "independent_pass_delta": 593,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 127.67913055419922,
+      "maximum_sampled_source_worker_rss_gib": 15.882625579833984
+    },
+    {
+      "monitor_file": "monitor-20261124T1359.json",
+      "monitor_sha256": "3caf4fe88b0ae368319f7b0a780099d8d6a41166eea5f15ee1bece8a59becd80",
+      "seconds": 1099.948,
+      "independent_pass_delta": 551,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 131.6813507080078,
+      "maximum_sampled_source_worker_rss_gib": 18.545757293701172
+    }
+  ],
+  "late_afternoon_full_windows_observation": "Three additional bounded windows added 1,791 independent passes with no new failures or resource review flags. The minimum sampled free memory was 127.679 GiB, and the maximum sampled source-worker RSS was 18.546 GiB. The original process identities matched and the paranoid checker session remained live throughout. At 14:17:40 UTC, 143,711 of 175,187 source modules had passed independent replay. The unchanged guard remains provisional; full source and terminal export audits remain pending.",
+  "later_afternoon_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1428.json",
+      "monitor_sha256": "fcf52797679ed25f031798daa34f09d9e379d1fd2cd2fd4f8b76eec57dbd700d",
+      "seconds": 1036.796,
+      "independent_pass_delta": 712,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 133.22522735595703,
+      "maximum_sampled_source_worker_rss_gib": 16.20374298095703
+    },
+    {
+      "monitor_file": "monitor-20261124T1446.json",
+      "monitor_sha256": "ad202ba8de79fa6a99bd6806a82d2a95c4ee76aa550b67fab342357056eb308b",
+      "seconds": 517.774,
+      "independent_pass_delta": 348,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 139.33364868164062,
+      "maximum_sampled_source_worker_rss_gib": 13.527107238769531
+    },
+    {
+      "monitor_file": "monitor-20261124T1455.json",
+      "monitor_sha256": "360fefbbb80eee13360bf01c89d53872ac08e0365cbe539b16e828a4a8aafe58",
+      "seconds": 1036.398,
+      "independent_pass_delta": 786,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 124.23137664794922,
+      "maximum_sampled_source_worker_rss_gib": 18.806995391845703
+    }
+  ],
+  "later_afternoon_full_windows_observation": "Three subsequent bounded windows added 1,846 independent passes with no new failures or resource review flags. Minimum sampled free memory was 124.231 GiB and maximum sampled source-worker RSS was 18.807 GiB. The original process identities matched and the paranoid checker session remained live in all samples. At 15:12:42 UTC, 145,996 of 175,187 source modules had passed independent replay, leaving 29,191. Full source and terminal export audits remain pending.",
+  "late_day_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1520.json",
+      "monitor_sha256": "0b0984743751a9ee69f25116344f9493d894d6484b306853056e9bcb24a62c55",
+      "seconds": 1037.592,
+      "independent_pass_delta": 769,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 134.0246124267578,
+      "maximum_sampled_source_worker_rss_gib": 15.811534881591797
+    },
+    {
+      "monitor_file": "monitor-20261124T1538.json",
+      "monitor_sha256": "996c681344d483802bb5543fd171e7c6b1030169003956d7b771ad7394e809a5",
+      "seconds": 1039.383,
+      "independent_pass_delta": 746,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 130.27737426757812,
+      "maximum_sampled_source_worker_rss_gib": 16.291255950927734
+    }
+  ],
+  "late_day_full_windows_observation": "Two further 17-minute windows added 1,515 independent passes with no new failures or resource review flags. Minimum sampled free memory was 130.277 GiB and maximum sampled source-worker RSS was 16.291 GiB. The original process identities matched and the paranoid checker session remained live in all samples. At 15:55:57 UTC, 147,890 of 175,187 source modules had passed independent replay, leaving 27,297. Full source and terminal export audits remain pending.",
+  "early_evening_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1603.json",
+      "monitor_sha256": "874e85a62b0c382dd7875a1fba7509b2a606cf46279b4bb50db15f5d942a114a",
+      "seconds": 1037.387,
+      "independent_pass_delta": 799,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 136.26645278930664,
+      "maximum_sampled_source_worker_rss_gib": 15.777862548828125
+    },
+    {
+      "monitor_file": "monitor-20261124T1621.json",
+      "monitor_sha256": "e37c7d22e8c5c2385f924fc97cf3f1688ba02e1db4f9c4d589a31d3463aa5ed0",
+      "seconds": 1038.166,
+      "independent_pass_delta": 835,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 143.16414260864258,
+      "maximum_sampled_source_worker_rss_gib": 15.079601287841797
+    }
+  ],
+  "early_evening_full_windows_observation": "Two further 17-minute windows added 1,634 independent passes with no new failures or resource review flags. Minimum sampled free memory was 136.266 GiB and maximum sampled source-worker RSS was 15.778 GiB. The original process identities matched and the paranoid checker session remained live in all samples. At 16:39:02 UTC, 149,905 of 175,187 source modules had passed independent replay, leaving 25,282. Full source and terminal export audits remain pending.",
+  "later_evening_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1647.json",
+      "monitor_sha256": "769c851b0a57e3401592cbdcb0c62dd3bb77e4a5e7f99fa5f41718ce45f76e2b",
+      "seconds": 1037.92,
+      "independent_pass_delta": 783,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 125.93050003051758,
+      "maximum_sampled_source_worker_rss_gib": 16.088069915771484
+    },
+    {
+      "monitor_file": "monitor-20261124T1705.json",
+      "monitor_sha256": "19b82cbd54df79d4ff5efe1c6f6ea560b3b9f18c32e0e253b593420f429214c4",
+      "seconds": 1038.011,
+      "independent_pass_delta": 795,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 139.42961883544922,
+      "maximum_sampled_source_worker_rss_gib": 16.14019012451172
+    }
+  ],
+  "later_evening_full_windows_observation": "Two further 17-minute windows added 1,578 independent passes with no new failures or resource review flags. Minimum sampled free memory was 125.931 GiB and maximum sampled source-worker RSS was 16.140 GiB. The original process identities matched and the paranoid checker session remained live in all samples. At 17:22:21 UTC, 151,886 of 175,187 source modules had passed independent replay, leaving 23,301. Full source and terminal export audits remain pending.",
+  "night_full_windows": [
+    {
+      "monitor_file": "monitor-20261124T1730.json",
+      "monitor_sha256": "603aad9379fc6c3dd75c5430ba35766386d82794c5b540acee5168573fa7a4c8",
+      "seconds": 1038.748,
+      "independent_pass_delta": 704,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 121.71467590332031,
+      "maximum_sampled_source_worker_rss_gib": 17.15130615234375
+    },
+    {
+      "monitor_file": "monitor-20261124T1748.json",
+      "monitor_sha256": "e3f5445706f974a17ca62fb2fefba82c9592fb51466823307e3de9bf55efd781",
+      "seconds": 1039.02,
+      "independent_pass_delta": 798,
+      "new_failure_delta": 0,
+      "minimum_sampled_free_gib": 139.7937774658203,
+      "maximum_sampled_source_worker_rss_gib": 12.809040069580078
+    }
+  ],
+  "night_full_windows_observation": "Two further 17-minute windows added 1,502 independent passes with no new failures or resource review flags. Minimum sampled free memory was 121.715 GiB and maximum sampled source-worker RSS was 17.151 GiB. The original process identities matched and the paranoid checker session remained live in all samples. At 18:05:50 UTC, 153,769 of 175,187 source modules had passed independent replay, leaving 21,418. Full source and terminal export audits remain pending."
+}

@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-11-21T23:38:29.774131+00:00",
+  "accepted": true,
+  "scope": "Small fixture controls only.",
+  "checker_sha256": "e467b4f90bc757d8f1cfeea3cd0a6ca588ca6924fa33e936df4c5c9138b2c726",
+  "controls": [
+    {
+      "name": "valid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+        "--from-export",
+        "/tmp/grh-verify/comparator-smoke/Solution.export"
+      ],
+      "rc": 0,
+      "expected_rc": 0,
+      "input_sha256": "99ebf8677aaf58654faf4853ba07e0d7eb420f76a9fd769a6102314331b31e06",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "name": "invalid",
+      "command": [
+        "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid",
+        "--from-export",
+        "/tmp/grh-verify/paranoid-controls/AddFalse.ndjson"
+      ],
+      "rc": 1,
+      "expected_rc": 1,
+      "input_sha256": "65532c33b792637e58681cd9481081135a834387eb2ca3e504098ef4d42ff06c",
+      "log_sha256": "718e9e17b635c2d71154758c9c1373fdbbfc8ca061625bea3adeb5ef761c8830"
+    }
+  ]
+}

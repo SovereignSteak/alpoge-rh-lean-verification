@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-11-22T23:46:26.235596+00:00",
+  "accepted": true,
+  "scope": "Scheduling controls only; no live performance or proof-acceptance claim, and no OOM guarantee.",
+  "previous_guard_sha256": "f53c89686417df11125bd7965a37515b8d1e29260f871ef499bebfb4d7ddaa5b",
+  "guard_sha256": "7471dbcec179ed752758e814240d0dc067bdcafd34e57857367053b8aa1e8f75",
+  "test_sha256": "ee3fcd7acee31f5111cb94bebd9ea758102d62b75cb981ba1002fe6df10580ce",
+  "source_scheduler_sha256": "46d6b96e77c2dc0ff7a37dbe108e44a5266cae65559ef3bc1e661b3b735986e1",
+  "memory_and_ownership_loop_unchanged": true,
+  "original_policy_validation_retained": true,
+  "original_hysteresis_retained": true,
+  "candidate_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 94,
+    "resume_free_gib": 112,
+    "hold": false,
+    "recovery_jobs": 8,
+    "recovery_free_gib": 102,
+    "small_recovery_jobs": 2,
+    "small_recovery_free_gib": 98,
+    "middle_recovery_jobs": 4,
+    "middle_recovery_free_gib": 100
+  },
+  "manual_hold_cases": 20,
+  "equivalence_cases": {
+    "omitted_middle_tier": 216,
+    "disabled_middle_tier": 216,
+    "all_recovery_disabled": 48
+  },
+  "invalid_policies_rejected": 18,
+  "invalid_observations_rejected": 3,
+  "actual_memory_counters": {
+    "free_gib": 98.2769775390625,
+    "inactive_gib": 148.31650161743164,
+    "laundry_gib": 74.0190658569336
+  }
+}

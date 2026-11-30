@@ -1,0 +1,158 @@
+{
+  "started": "2026-11-22T00:19:01.424268+00:00",
+  "state": "finished",
+  "scope": "One cache-advice observation on an already-consumed proof-file prefix.\n\nUses a separate read-only descriptor. Does not attach to, signal, restart, or\nchange a verifier. A successful advisory call is not a proof verdict or evidence\nof any particular amount of memory recovery. Post-exit full input hashing remains\nrequired by the existing result observer.\n",
+  "script_sha256": "88a9a658449b54ec6414517adda4444bb3644ec9083469210fe0314ef7bcc927",
+  "control_sha256": "5f6e18f64c37b7b9902c228222c49621261a9efb6744de60444c8b3f789f438f",
+  "advice": "POSIX_FADV_DONTNEED",
+  "advised_offset": 0,
+  "advised_bytes": 34359738368,
+  "reader_pid": 12259,
+  "reader_identity": "Sat Nov 21 17:39:59 2026 leanchecker-paranoi",
+  "reader_offset_before": 42244374528,
+  "reader_descriptors_before": "  PID COMM                FD T V FLAGS    REF  OFFSET PRO NAME        \n12259 leanchecker-paranoi  text v r r-------   -       - -   /tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker-paranoid\n12259 leanchecker-paranoi   cwd v d r-------   -       - -   /home/jake/codex/grh\n12259 leanchecker-paranoi  root v d r-------   -       - -   /                 \n12259 leanchecker-paranoi     0 v c r-------   2       0 -   /dev/null         \n12259 leanchecker-paranoi     1 v r -w------   3       0 -   /home/jake/codex/grh/runs/parallel/paranoid-full.log\n12259 leanchecker-paranoi     2 v r -w------   3       0 -   /home/jake/codex/grh/runs/parallel/paranoid-full.log\n12259 leanchecker-paranoi     3 k - rw------   2       0 -   -                 \n12259 leanchecker-paranoi     4 p - rw------   1       0 -   -                 \n12259 leanchecker-paranoi     5 p - rw------   1       0 -   -                 \n12259 leanchecker-paranoi     6 v d r-------   1       0 -   /                 \n12259 leanchecker-paranoi     7 v r r-------   1 42244374528 -   /tmp/grh-verify/solution.ndjson\n",
+  "input_before": {
+    "dev": 1457274974103049296,
+    "inode": 2002640,
+    "bytes": 61570595788,
+    "mtime_ns": 1795212937233384000
+  },
+  "last_full_input_hash": {
+    "file": "solution.ndjson",
+    "bytes": 61570595788,
+    "sha256": "5ea74b912147c5c93cc2b6d70cc727cf908df2f62ac6a20480a3fa02f6be244e",
+    "mtime_ns": 1795212937233384000,
+    "verified_at": "2026-11-21T23:39:38.950898+00:00"
+  },
+  "memory_before": {
+    "free_gib": 118.79034805297852,
+    "inactive_gib": 102.21586227416992,
+    "laundry_gib": 72.49969482421875,
+    "arc_bytes": 34940859336,
+    "arc_data_bytes": 28483793408,
+    "arc_metadata_bytes": 2341537280
+  },
+  "inspected_local_filesystem_sources": {
+    "/usr/src/sys/kern/vfs_syscalls.c": "ab23c5d73d81ee8bbe4ff215e05d3051fc629c01c60df8ec82c0eb83e97b36d6",
+    "/usr/src/sys/contrib/openzfs/module/os/freebsd/zfs/zfs_vnops_os.c": "d1b8d8cbbb3058a0b45cf81d163827ba180f09cc1b16f9aabb8b115ac3d7e98a",
+    "/usr/src/sys/contrib/openzfs/module/zfs/dmu.c": "1c529be6f8189afc77179b64ac4bb72ee1ce06ab719a7cd492bd9b3e5bd0e56c",
+    "/usr/src/sys/contrib/openzfs/module/zfs/dbuf.c": "3ad136b852f76807c2b8cd1d118eb269ac5e726e8445a5905aaac8858989b9e2"
+  },
+  "manual": "https://man.freebsd.org/cgi/man.cgi?query=posix_fadvise&sektion=2&format=html",
+  "post_exit_full_rehash_still_required": true,
+  "advice_returned_success": true,
+  "advice_seconds": 1.3680197298526764e-05,
+  "caller_fd_read_only": true,
+  "caller_fd_offset_unchanged": true,
+  "input_metadata_unchanged": true,
+  "memory_immediately_after": {
+    "free_gib": 118.77667617797852,
+    "inactive_gib": 102.21594619750977,
+    "laundry_gib": 72.49969482421875,
+    "arc_bytes": 34940996208,
+    "arc_data_bytes": 28483928064,
+    "arc_metadata_bytes": 2341537280
+  },
+  "samples": [
+    {
+      "time": "2026-11-22T00:19:01.434861+00:00",
+      "memory": {
+        "free_gib": 118.74335098266602,
+        "inactive_gib": 102.27811431884766,
+        "laundry_gib": 72.49969482421875,
+        "arc_bytes": 34941129464,
+        "arc_data_bytes": 28484059648,
+        "arc_metadata_bytes": 2341537280
+      },
+      "original_reader_live": true,
+      "reader_offset": 42244636672
+    },
+    {
+      "time": "2026-11-22T00:19:06.443445+00:00",
+      "memory": {
+        "free_gib": 113.52600860595703,
+        "inactive_gib": 104.40286254882812,
+        "laundry_gib": 72.49969100952148,
+        "arc_bytes": 34907356984,
+        "arc_data_bytes": 28450078720,
+        "arc_metadata_bytes": 2341792256
+      },
+      "original_reader_live": true,
+      "reader_offset": 42341761024
+    },
+    {
+      "time": "2026-11-22T00:19:11.450539+00:00",
+      "memory": {
+        "free_gib": 114.88286209106445,
+        "inactive_gib": 102.44889068603516,
+        "laundry_gib": 72.49968338012695,
+        "arc_bytes": 34932314864,
+        "arc_data_bytes": 28476574208,
+        "arc_metadata_bytes": 2340151296
+      },
+      "original_reader_live": true,
+      "reader_offset": 42438492160
+    },
+    {
+      "time": "2026-11-22T00:19:16.459264+00:00",
+      "memory": {
+        "free_gib": 116.27750396728516,
+        "inactive_gib": 102.51648330688477,
+        "laundry_gib": 72.49966430664062,
+        "arc_bytes": 34925163816,
+        "arc_data_bytes": 28467505152,
+        "arc_metadata_bytes": 2342043648
+      },
+      "original_reader_live": true,
+      "reader_offset": 42535354368
+    },
+    {
+      "time": "2026-11-22T00:19:21.468460+00:00",
+      "memory": {
+        "free_gib": 117.0415153503418,
+        "inactive_gib": 102.54399108886719,
+        "laundry_gib": 72.49966430664062,
+        "arc_bytes": 34972810368,
+        "arc_data_bytes": 28517127168,
+        "arc_metadata_bytes": 2339921408
+      },
+      "original_reader_live": true,
+      "reader_offset": 42628939776
+    },
+    {
+      "time": "2026-11-22T00:19:26.475271+00:00",
+      "memory": {
+        "free_gib": 114.87613677978516,
+        "inactive_gib": 105.82242584228516,
+        "laundry_gib": 72.49966430664062,
+        "arc_bytes": 34916490472,
+        "arc_data_bytes": 28458824192,
+        "arc_metadata_bytes": 2342002176
+      },
+      "original_reader_live": true,
+      "reader_offset": 42725801984
+    },
+    {
+      "time": "2026-11-22T00:19:31.484425+00:00",
+      "memory": {
+        "free_gib": 115.24837493896484,
+        "inactive_gib": 109.21491241455078,
+        "laundry_gib": 72.49966430664062,
+        "arc_bytes": 34935285672,
+        "arc_data_bytes": 28479237632,
+        "arc_metadata_bytes": 2340291584
+      },
+      "original_reader_live": true,
+      "reader_offset": 42822139904
+    }
+  ],
+  "finished": "2026-11-22T00:19:31.486859+00:00",
+  "input_after": {
+    "dev": 1457274974103049296,
+    "inode": 2002640,
+    "bytes": 61570595788,
+    "mtime_ns": 1795212937233384000
+  },
+  "input_contents_rehashed_after_advice": false,
+  "interpretation": "Advisory cache operation completed. Concurrent work prevents attributing all memory changes to it; full proof and post-exit integrity verdicts remain pending."
+}

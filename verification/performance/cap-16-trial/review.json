@@ -1,0 +1,51 @@
+{
+  "reviewed_at": "2026-11-23T08:02:35.756234+00:00",
+  "decision": "retain_original_20_worker_peak_cap",
+  "policy_changed_after_trial": false,
+  "restored_policy_sha256": "ed6d7243b3d51277c67b72b8fd3f7bc34ef2ab277c4df30b3e3670a2a2b20caf",
+  "reason": "The bounded 16-worker trial continued verification without new failures but did not establish sustained higher concurrency or a causal throughput benefit. Full mode still consisted of two approximately three-second intervals. Retain the original reviewed policy.",
+  "trial_count_deltas": {
+    "lean_pass": 106,
+    "lean4lean_pass": 106,
+    "build_pass": 105,
+    "lean4lean_fail": 0,
+    "lean4lean-high_pass": 0
+  },
+  "minimum_sampled_free_gib": 85.59098052978516,
+  "trial_guard_full_seconds": 6.027158737182617,
+  "guard_snapshots_with_16_cap": 4,
+  "source_snapshots_with_16_cap": 0,
+  "maximum_reported_source_workers": 8,
+  "os_supplement": {
+    "finished_at": "2026-11-23T07:55:02.158150+00:00",
+    "reason": "trial_policy_restored_or_changed",
+    "samples": 12,
+    "first_observed_at": "2026-11-23T07:54:50.173626+00:00",
+    "last_observed_at": "2026-11-23T07:55:01.172604+00:00",
+    "maximum_observed_non_zombie_source_children": 8,
+    "samples_above_eight_children": 0,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "scope": "Read-only OS child-process samples during only the recorded portion of the 16-worker trial. pgrep and ps are separate reads and may miss transient processes. RSS may include shared mappings; no peak bound or exact control admission is claimed."
+  },
+  "qualifications": [
+    "Module mix and observation duration differ from the baseline, so rates and memory minima do not establish a causal benefit.",
+    "Guard and scheduler snapshots lag; absence of a 16-worker source snapshot does not prove that no short burst occurred.",
+    "The OS supplement covers only the last twelve recorded one-second samples and does not bound the entire trial.",
+    "Scheduling evidence is not a proof verdict or a future memory-safety guarantee."
+  ],
+  "files": {
+    "identity.json": "4fb8944e985ad5b84b151b9ab8a1fc84bebdd894c1b9053f72c0a42c92cb023c",
+    "result.json": "306246fa0e943bb04e79297e0be745554dbcd5b1c67803a5bce31afd1f420c63",
+    "restoration.json": "dd85b03485dd082f25114f05525b257b452a546347d0469ffca1ad855d3a5f46",
+    "observations.jsonl": "c59d183d0ca7dbd051ed0aea874a592feab741c89cc1fc74d2bdac13019dfd1b",
+    "source-events.jsonl": "4015b957f7edb68af52bbf54de08c85d2e22563bd385bcf496e3c42c3cd0137b",
+    "guard-events-prefix.jsonl": "2afb55d8d7103564bb170b4ee4e6f761bd550eeac5619f20e080b2075c048a81",
+    "evidence-audit.json": "a25551d59725ef7de9913a2960da80f8c6fb6c45e8e855712d9822b86b000245",
+    "driver.log": "9cf273ba67fc0edb406b5fa01d51d06650a4ced2537752caa5ebf8df64bb794f",
+    "baseline.json": "3e18356e1ad0b64e55b73d41a7576c4ba38e5f727b5daa654de5b1064479dec5",
+    "baseline-guard-review.json": "8a63daeaba5ef13fd912b5d72889f9da97ad21b74e1bcb20643d84bc1fc871b0",
+    "os-workers.jsonl": "82af9781a0fbb52142724119658393a4f11d84f1883a606a9558daa2415bfd6e",
+    "os-workers-result.json": "8700e9b54e6724d6a6a9a87d885e0b7fd918420293d23723b190ceb10d12b0dd",
+    "post-alert-recovery.json": "a76dc194487188b99daa8b53cf76b0a26ff273cdc98afe60e03fa539d051dae5"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "reviewed_at": "2026-11-23 05:26:06 UTC",
+  "scope": "Review of a read-only upper recovery headroom measurement; not a proof acceptance or a throughput experiment.",
+  "decision": "Retain the existing V5 guard and policy. Do not start a 12-worker upper recovery trial on the basis of this window.",
+  "basis": {
+    "samples": 301,
+    "qualifying_samples": 5,
+    "qualifying_runs": 5,
+    "maximum_consecutive_qualifying_samples": 1,
+    "source_builds_added": 266,
+    "native_replays_added": 258,
+    "independent_replays_added": 256,
+    "new_failures": 0,
+    "minimum_sampled_free_gib": 88.87686157226562,
+    "maximum_sampled_free_gib": 118.00192260742188
+  },
+  "checks": {
+    "observer_exit_code": 0,
+    "identity_and_observation_hashes_match": true,
+    "policy_and_helper_pins_match": true,
+    "original_process_identities_match": true
+  },
+  "artifacts": {
+    "observer_sha256": "979db88d3e5dacf9c3a53be203f1acd056b1bd82f50b79fe4f389e30cf5d3b3a",
+    "identity_sha256": "a12df47fb88ff230d8f590313e1906283e89635dd01e53acece4acee9864d734",
+    "observations_sha256": "312c0bc64251baa717919fcf4beb0634ed64485b1c4c001dba6d39f6d3b65e84",
+    "result_sha256": "31e502705d67717866cb8d8cb25c23194b7c8f9a6c256bda95001e707f498392"
+  },
+  "qualification": "Snapshots can lag and bracketed control reads do not exclude intervening changes. Five isolated qualifying samples do not establish sustained extra admission capacity, a speed benefit, or the safety of additional workers. This window does not rule out different conditions later.",
+  "policy_changes": [],
+  "host_or_proof_process_changes": [],
+  "controlled_trial_started": false,
+  "guard_upgrade_performed": false
+}

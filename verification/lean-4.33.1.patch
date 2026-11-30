@@ -1,0 +1,170 @@
+--- upstream/src/CMakeLists.txt
++++ local/src/CMakeLists.txt
+@@ -593,7 +593,7 @@
+   string(APPEND LEAN_EXTRA_LINKER_FLAGS " -lm")
+ endif()
+ 
+-if(CMAKE_SYSTEM_NAME MATCHES "Linux")
++if(CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
+   if(BSYMBOLIC)
+     string(APPEND LEANC_SHARED_LINKER_FLAGS " -Wl,-Bsymbolic")
+     string(APPEND TOOLCHAIN_SHARED_LINKER_FLAGS " -Wl,-Bsymbolic")
+--- upstream/src/runtime/io.cpp
++++ local/src/runtime/io.cpp
+@@ -22,6 +22,9 @@
+ #include <unistd.h> // NOLINT
+ #include <sys/mman.h>
+ #include <sys/file.h>
++#ifdef __FreeBSD__
++#include <sys/sysctl.h>
++#endif
+ #ifndef LEAN_EMSCRIPTEN
+ #include <sys/random.h>
+ #endif
+@@ -1394,6 +1397,13 @@
+     object * appPathLean = mk_string(appPath);
+     free(appPath);
+     return io_result_mk_ok(appPathLean);
++#elif defined(__FreeBSD__)
++    char path[PATH_MAX];
++    size_t size = sizeof(path);
++    int mib[4] = { CTL_KERN, KERN_PROC, KERN_PROC_PATHNAME, -1 };
++    if (sysctl(mib, 4, path, &size, nullptr, 0) != 0)
++        return io_result_mk_error("failed to locate application");
++    return io_result_mk_ok(mk_string(path));
+ #else
+     // Linux version
+     char path[PATH_MAX];
+--- upstream/src/runtime/process.cpp
++++ local/src/runtime/process.cpp
+@@ -29,6 +29,9 @@
+ 
+ #ifdef __linux
+ #include <sys/syscall.h>
++#endif
++#ifdef __FreeBSD__
++#include <pthread_np.h>
+ #endif
+ 
+ #include "runtime/object.h"
+@@ -343,6 +346,8 @@
+     lean_always_assert(pthread_threadid_np(NULL, &tid) == 0);
+ #elif defined(LEAN_EMSCRIPTEN)
+     tid = 0;
++#elif defined(__FreeBSD__)
++    tid = static_cast<uint64_t>(pthread_getthreadid_np());
+ #else
+     // since Linux 2.4.11, our glibc 2.27 requires at least 3.2
+     // glibc 2.30 would provide a wrapper
+--- upstream/src/runtime/stack_overflow.cpp
++++ local/src/runtime/stack_overflow.cpp
+@@ -12,6 +12,9 @@
+ #else
+ #include <csignal>
+ #include <pthread.h>
++#ifdef __FreeBSD__
++#include <pthread_np.h>
++#endif
+ #include <unistd.h>
+ #endif
+ #include <cstdio>
+@@ -57,7 +60,14 @@
+ #else
+     pthread_attr_t attr;
+     if (pthread_attr_init(&attr) != 0) return false;
++#ifdef __FreeBSD__
++    if (pthread_attr_get_np(pthread_self(), &attr) != 0) {
++        pthread_attr_destroy(&attr);
++        return false;
++    }
++#else
+     pthread_getattr_np(pthread_self(), &attr);
++#endif
+     size_t stacksize;
+     pthread_attr_getstack(&attr, reinterpret_cast<void **>(&stackaddr), &stacksize);
+     pthread_attr_destroy(&attr);
+--- upstream/stage0/src/CMakeLists.txt
++++ local/stage0/src/CMakeLists.txt
+@@ -551,7 +551,7 @@
+   string(APPEND LEAN_EXTRA_LINKER_FLAGS " -lm")
+ endif()
+ 
+-if(CMAKE_SYSTEM_NAME MATCHES "Linux")
++if(CMAKE_SYSTEM_NAME MATCHES "Linux|FreeBSD")
+   if(BSYMBOLIC)
+     string(APPEND LEANC_SHARED_LINKER_FLAGS " -Wl,-Bsymbolic")
+     string(APPEND TOOLCHAIN_SHARED_LINKER_FLAGS " -Wl,-Bsymbolic")
+--- upstream/stage0/src/runtime/io.cpp
++++ local/stage0/src/runtime/io.cpp
+@@ -22,6 +22,9 @@
+ #include <unistd.h> // NOLINT
+ #include <sys/mman.h>
+ #include <sys/file.h>
++#ifdef __FreeBSD__
++#include <sys/sysctl.h>
++#endif
+ #ifndef LEAN_EMSCRIPTEN
+ #include <sys/random.h>
+ #endif
+@@ -1394,6 +1397,13 @@
+     object * appPathLean = mk_string(appPath);
+     free(appPath);
+     return io_result_mk_ok(appPathLean);
++#elif defined(__FreeBSD__)
++    char path[PATH_MAX];
++    size_t size = sizeof(path);
++    int mib[4] = { CTL_KERN, KERN_PROC, KERN_PROC_PATHNAME, -1 };
++    if (sysctl(mib, 4, path, &size, nullptr, 0) != 0)
++        return io_result_mk_error("failed to locate application");
++    return io_result_mk_ok(mk_string(path));
+ #else
+     // Linux version
+     char path[PATH_MAX];
+--- upstream/stage0/src/runtime/process.cpp
++++ local/stage0/src/runtime/process.cpp
+@@ -29,6 +29,9 @@
+ 
+ #ifdef __linux
+ #include <sys/syscall.h>
++#endif
++#ifdef __FreeBSD__
++#include <pthread_np.h>
+ #endif
+ 
+ #include "runtime/object.h"
+@@ -343,6 +346,8 @@
+     lean_always_assert(pthread_threadid_np(NULL, &tid) == 0);
+ #elif defined(LEAN_EMSCRIPTEN)
+     tid = 0;
++#elif defined(__FreeBSD__)
++    tid = static_cast<uint64_t>(pthread_getthreadid_np());
+ #else
+     // since Linux 2.4.11, our glibc 2.27 requires at least 3.2
+     // glibc 2.30 would provide a wrapper
+--- upstream/stage0/src/runtime/stack_overflow.cpp
++++ local/stage0/src/runtime/stack_overflow.cpp
+@@ -12,6 +12,9 @@
+ #else
+ #include <csignal>
+ #include <pthread.h>
++#ifdef __FreeBSD__
++#include <pthread_np.h>
++#endif
+ #include <unistd.h>
+ #endif
+ #include <cstdio>
+@@ -57,7 +60,14 @@
+ #else
+     pthread_attr_t attr;
+     if (pthread_attr_init(&attr) != 0) return false;
++#ifdef __FreeBSD__
++    if (pthread_attr_get_np(pthread_self(), &attr) != 0) {
++        pthread_attr_destroy(&attr);
++        return false;
++    }
++#else
+     pthread_getattr_np(pthread_self(), &attr);
++#endif
+     size_t stacksize;
+     pthread_attr_getstack(&attr, reinterpret_cast<void **>(&stackaddr), &stacksize);
+     pthread_attr_destroy(&attr);

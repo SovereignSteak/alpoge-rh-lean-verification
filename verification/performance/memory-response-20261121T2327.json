@@ -1,0 +1,26 @@
+{
+  "time": "2026-11-21T23:25:52.956674+00:00",
+  "old": {
+    "jobs": 112,
+    "check_jobs": 64,
+    "memory_reserve_gib": 160,
+    "launch_batch": 8
+  },
+  "new": {
+    "jobs": 64,
+    "check_jobs": 32,
+    "memory_reserve_gib": 240,
+    "launch_batch": 8
+  },
+  "observed_available_gib": 171.0,
+  "observed_active_workers": 112,
+  "reason": "FreeBSD killed the paranoid export checker after a page-allocation wait. Reduce worker concurrency and raise the existing launch reserve while diagnosing clean/free memory; existing workers finish normally.",
+  "kernel_log": "Nov 21 17:20:27 beast kernel: pid 17670 (leanchecker-paranoi), jid 0, uid 1000, was killed: a thread waited too long to allocate a page",
+  "source_counts": {
+    "lean_pass": 49255,
+    "lean4lean_pass": 49212,
+    "build_pass": 59252,
+    "lean4lean_fail": 47
+  },
+  "cpu_affinity_changes_applied": false
+}

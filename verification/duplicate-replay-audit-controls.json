@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-11-25T23:26:20.480794+00:00",
+  "passed": true,
+  "audit_sha256": "567ebca1b2b395e155bde16d3b6ef527bf2421259e2140e5f429b5de46f39c49",
+  "controls": [
+    {
+      "name": "valid-complete-evidence",
+      "accepted_count": 42,
+      "errors": []
+    },
+    {
+      "name": "missing-original-journal-receipt",
+      "accepted_count": 0,
+      "errors": [
+        "supplemental replay audit: original failure receipt differs: Init.Data.Array.Int"
+      ]
+    },
+    {
+      "name": "altered-artifact",
+      "accepted_count": 0,
+      "errors": [
+        "supplemental replay audit: supplemental artifact differs from primary artifact: Init.Data.Array.Int"
+      ]
+    },
+    {
+      "name": "altered-log",
+      "accepted_count": 0,
+      "errors": [
+        "supplemental replay audit: supplemental log hash mismatch: Init.Data.Array.Int"
+      ]
+    },
+    {
+      "name": "altered-preserved-original-log",
+      "accepted_count": 41,
+      "errors": [
+        "supplemental replay audit: original duplicate failure log differs: Std.Data.DTreeMap.Internal.Balancing"
+      ]
+    },
+    {
+      "name": "changed-checker",
+      "accepted_count": 0,
+      "errors": [
+        "supplemental replay audit: supplemental checking engine differs: Init.Data.Array.Int"
+      ]
+    },
+    {
+      "name": "missing-receipt",
+      "accepted_count": 41,
+      "errors": [
+        "supplemental terminal counts disagree with receipts",
+        "supplemental success claim is not supported"
+      ]
+    },
+    {
+      "name": "failed-retry-under-success-status",
+      "accepted_count": 41,
+      "errors": [
+        "supplemental success claim is not supported"
+      ]
+    },
+    {
+      "name": "changed-primary-identity",
+      "accepted_count": 42,
+      "errors": [
+        "supplemental replay refers to a different primary run identity"
+      ]
+    }
+  ],
+  "scope": "Evidence-integrity controls on copies of actual supplemental receipts; proof controls are recorded separately."
+}

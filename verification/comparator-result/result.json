@@ -1,0 +1,91 @@
+{
+  "observer_started": "2026-11-21T18:10:47.636362+00:00",
+  "scope": "Lean 4.36.0 Comparator on the published exports: native kernel replay, five statement bindings, and permitted-axiom guards. Unsandboxed; fresh source compilation and module replay are separate.",
+  "sandboxed": false,
+  "process_identities_at_observer_start": {
+    "9672": "Fri Nov 20 17:43:03 2026 sh",
+    "9673": "Fri Nov 20 17:43:03 2026 lake",
+    "20061": "Sat Nov 21 00:52:08 2026 leanchecker"
+  },
+  "frozen_inputs": {
+    "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/audit_comparator_result.py": "d74c9373e08c80a755524915c5665e417726f156744778b5be4a12b6a7b0f1b7",
+    "/tmp/grh-verify/comparator-local.json": "033f6e8c6307a157847b7de02023f92abd351c0fadcf658fcf3a4d661b35205c",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/lake": "4aa4379a533eb7d5ea0e07332daed8625bb475d1baacadcd645b566b2c53b1c9",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker": "266f6244561c7ab5a5b309f358cb636b08918012ad6ccb307abdfe2e36f22c0a",
+    "/lib/libc++.so.1": "6a7313890db59d32abba032a37d42cc66b93c76d789081c7c2d6322eddbaa0d2",
+    "/lib/libc.so.7": "95b6597787b89cec982f44bee5e9af2cf0cd5e5258c1a20ae9cadf8f0421ea5b",
+    "/lib/libcrypto.so.35": "3657f50b377e37b3c2f382e0491d7c6f2baf0e99d059406ab43c53d76bfa7266",
+    "/lib/libcxxrt.so.1": "a0ff512599a163ba61cddf9a841992e189ef577904a7ae7900c4afdad67df5ed",
+    "/lib/libgcc_s.so.1": "85bc49d2239e51377b66109bbf8fa7485592f96744fb25a5aad7500a989d8526",
+    "/lib/libm.so.5": "e2e305ba93b76670df4373a7665a0a56daa9e1913715694cdf4d0b5e7becbcfb",
+    "/lib/libsys.so.7": "9f8b058e0acf4136efb54817ffc4403535c50d026d385c3209390b0ec9ceb239",
+    "/lib/libthr.so.3": "0dec1f746d9415c86dff7d719e6b55208e5e007bc1543ddd17e1e8e810c05537",
+    "/libexec/ld-elf.so.1": "305a0b7947a890c653e32a1ed9fc50c100416658dc422f2ca8de9ebcda9ddb6f",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libInit_shared.so": "4b89f414ab622759a4dd25d3d95b815c79751ce581f14696cc886e20fb7490a5",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libLake_shared.so": "d74ed8d0d07d10d51182d30e1e8f126d81c5155e8ee8869f70f44351dc32c2ed",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libleanshared.so": "df2761eccfb468e5b6f4a51b6434b285a782c229858122707b63bb0ba25d5372",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libleanshared_1.so": "76612d6eb27aec6ffd9dd496f46687d7aec5728a18e61f4be66e24ac0b9ef9ae",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libleanshared_2.so": "eebc2d8d213b23d8a74dfe0bac9c70b4811c92ca480c586cd4647aec9988d9ea",
+    "/tmp/grh-tools/local/lib/libuv.so.1.0.0": "2c5cfaa5da35af48c0b4bfe36234cdf2999d781135dafd4e7c072cc42ea8120e",
+    "/usr/lib/libssl.so.35": "cd473b955543d43759b8c09218d4d0b9b9c9c78024bf93d1a8e049db18dca1d2",
+    "/usr/local/lib/libgmp.so.10.5.0": "b9b7d294de081070def56a55be2d89b5f9c06d78ef0587b01d1f17c7a72457c4"
+  },
+  "commands_at_observer_start": {
+    "9672": "/bin/sh -c env PATH=/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin:/tmp/grh-tools/local/bin:/usr/local/bin:/usr/bin:/bin LD_LIBRARY_PATH=/tmp/grh-tools/local/lib:/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean LEAN_ABORT_ON_PANIC=1 lake comparator --config /tmp/grh-verify/comparator-local.json --challenge-from-export /tmp/grh-verify/challenge.ndjson --solution-from-export /tmp/grh-verify/solution.ndjson --inadvisably-no-sandbox > /tmp/grh-verify/comparator-lean436-rerun.log 2>&1; result=$?; printf 'exit_code=%s\\\\n' \"$result\" >> /tmp/grh-verify/comparator-lean436-rerun.log; exit \"$result\"",
+    "9673": "lake comparator --config /tmp/grh-verify/comparator-local.json --challenge-from-export /tmp/grh-verify/challenge.ndjson --solution-from-export /tmp/grh-verify/solution.ndjson --inadvisably-no-sandbox",
+    "20061": "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/bin/leanchecker --silent --from-export /tmp/grh-verify/solution.ndjson"
+  },
+  "shared_libraries_observed": [
+    "/lib/libc++.so.1",
+    "/lib/libc.so.7",
+    "/lib/libcrypto.so.35",
+    "/lib/libcxxrt.so.1",
+    "/lib/libgcc_s.so.1",
+    "/lib/libm.so.5",
+    "/lib/libsys.so.7",
+    "/lib/libthr.so.3",
+    "/libexec/ld-elf.so.1",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libInit_shared.so",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libLake_shared.so",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libleanshared.so",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libleanshared_1.so",
+    "/tmp/grh-lean-source/lean4-4.36.0/build/release/stage1/lib/lean/libleanshared_2.so",
+    "/tmp/grh-tools/local/lib/libuv.so.1.0.0",
+    "/usr/lib/libssl.so.35",
+    "/usr/local/lib/libgmp.so.10.5.0"
+  ],
+  "kernel_hash_matches_pre_run_controls": true,
+  "runtime_hash_observation_scope": "Lake and mapped-library hashes captured during the active run, not at its original launch.",
+  "targets": [
+    "riemannHypothesis",
+    "riemannZeta_eq_zero_re",
+    "LFunction_ne_zero_of_half_lt_re",
+    "LFunction_eq_zero_re",
+    "LFunction_eq_zero_re_of_isPrimitive"
+  ],
+  "log_source": "/tmp/grh-verify/comparator-lean436-rerun.log",
+  "rc": 0,
+  "native_kernel_accepted": true,
+  "overall_success_message": true,
+  "state": "finished",
+  "accepted": true,
+  "finished": "2026-11-24T05:54:10.863041+00:00",
+  "exports_rehashed_after_exit": [
+    {
+      "file": "challenge.ndjson",
+      "bytes": 350862311,
+      "sha256": "bd484ac9886a96f26b1d9a7a59ebd45b7a70d102c015d4f31f9302bbdd6ab2b9",
+      "mtime_ns": 1795206665605566000,
+      "verified_at": "2026-11-24T05:52:03.271662+00:00"
+    },
+    {
+      "file": "solution.ndjson",
+      "bytes": 61570595788,
+      "sha256": "5ea74b912147c5c93cc2b6d70cc727cf908df2f62ac6a20480a3fa02f6be244e",
+      "mtime_ns": 1795212937233384000,
+      "verified_at": "2026-11-24T05:54:10.637734+00:00"
+    }
+  ],
+  "frozen_inputs_unchanged": true,
+  "log_sha256": "a84e4d4a9193f67713cf49e0b41a585cb2c051e1886199476b4b7a86d6088a77"
+}

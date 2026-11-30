@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-11-21T16:51:50.228269+00:00",
+  "passed": true,
+  "audit_sha256": "6c553c61216ece3e489a7495c21f5959f864d2d1d5822e67f38a967b2422ba5c",
+  "controls": [
+    {
+      "name": "valid-complete-evidence",
+      "accepted_count": 42,
+      "errors": []
+    },
+    {
+      "name": "altered-artifact",
+      "accepted_count": 0,
+      "errors": [
+        "supplemental replay audit: supplemental artifact differs from primary artifact: Init.Data.Array.Int"
+      ]
+    },
+    {
+      "name": "altered-log",
+      "accepted_count": 0,
+      "errors": [
+        "supplemental replay audit: supplemental log hash mismatch: Init.Data.Array.Int"
+      ]
+    },
+    {
+      "name": "changed-checker",
+      "accepted_count": 0,
+      "errors": [
+        "supplemental replay audit: supplemental checking engine differs: Init.Data.Array.Int"
+      ]
+    },
+    {
+      "name": "missing-receipt",
+      "accepted_count": 41,
+      "errors": [
+        "supplemental terminal counts disagree with receipts",
+        "supplemental success claim is not supported"
+      ]
+    },
+    {
+      "name": "failed-retry-under-success-status",
+      "accepted_count": 41,
+      "errors": [
+        "supplemental success claim is not supported"
+      ]
+    },
+    {
+      "name": "changed-primary-identity",
+      "accepted_count": 42,
+      "errors": [
+        "supplemental replay refers to a different primary run identity"
+      ]
+    }
+  ],
+  "scope": "Evidence-integrity controls on copies of actual supplemental receipts; proof controls are recorded separately."
+}

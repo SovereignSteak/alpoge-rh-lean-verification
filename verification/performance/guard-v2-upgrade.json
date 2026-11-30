@@ -1,0 +1,144 @@
+{
+  "started": "2026-11-22T00:47:33.937866+00:00",
+  "state": "guard_running_trials_completed",
+  "reason": "The frozen scheduler sleeps 0.5 seconds between iterations and starts at most two workers per iteration, capping starts below four per second. The recent observation completed approximately four stages per second with spare worker slots and more than 105 GiB free. Test batch four while preserving the 32-worker cap and all memory thresholds.",
+  "inference_limit": "Changing module mix prevents a causal throughput claim from before/after counts alone.",
+  "baseline_completed_stages_per_second": 3.996485357560383,
+  "baseline_observation_sha256": "6e68836547c0067058b65f2f5f3035b8a7a74826832d62dece72c80d97fe3074",
+  "old_guard_identity": {
+    "started": "2026-11-21T23:36:23.506636+00:00",
+    "pid": 11897,
+    "process_identity": "Sat Nov 21 17:36:23 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 64,
+      "check_jobs": 32,
+      "memory_reserve_gib": 240,
+      "launch_batch": 8
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "911378e3f32e5179969c1cd985d8d8ba7b1d543f17fb84ee0899ac18e2d5db2c",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "old_guard_command": "/usr/local/bin/python3.12 alpoge-rh-lean-verification/tools/guard_source_memory.py --run-dir runs/parallel/full --policy runs/parallel/memory-guard-policy.json --output-dir alpoge-rh-lean-verification/verification/performance/free-page-guard",
+  "old_policy": {
+    "jobs": 32,
+    "check_jobs": 16,
+    "launch_batch": 2,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 120,
+    "hold": false
+  },
+  "memory_before": {
+    "free_gib": 100.82188034057617,
+    "inactive_gib": 107.6455078125,
+    "laundry_gib": 72.84704971313477
+  },
+  "source_counts_before": {
+    "lean_pass": 54801,
+    "lean4lean_pass": 54755,
+    "build_pass": 62976,
+    "lean4lean_fail": 47
+  },
+  "new_guard_source": "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v2.py",
+  "new_guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+  "controls_sha256": "e983213706ca53cbb093c0e862580d2879de9594b9f043ff124c2b08e85a7cda",
+  "scope": "Only replace the scheduling guard. Preserve the old guard source used by live audit watchers and preserve all compiler and checker processes.",
+  "termination": {
+    "state": "superseded",
+    "time": "2026-11-22T00:47:34.246118+00:00",
+    "signal": "SIGTERM",
+    "reason": "Intentional handover while new source launches are held; no source or proof verifier was signaled.",
+    "replacement_source": "/home/jake/codex/grh/alpoge-rh-lean-verification/tools/guard_source_memory_v2.py",
+    "replacement_output": "/home/jake/codex/grh/alpoge-rh-lean-verification/verification/performance/free-page-guard-v2",
+    "source_control_after": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 2
+    }
+  },
+  "new_guard_identity": {
+    "started": "2026-11-22T00:47:41.610432+00:00",
+    "pid": 39566,
+    "process_identity": "Sat Nov 21 18:47:41 2026 python3.12",
+    "source_pid": 17368,
+    "source_identity": "Sat Nov 21 11:42:50 2026 python3.12",
+    "initial_control": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 2
+    },
+    "policy_path": "/home/jake/codex/grh/runs/parallel/memory-guard-policy.json",
+    "guard_sha256": "fd94858ef077bd33a8a74d4a4a66302550eee180d186bd21a335bd617082d064",
+    "scope": "Scheduling only; free-page hysteresis does not guarantee OOM prevention."
+  },
+  "new_policy": {
+    "jobs": 32,
+    "check_jobs": 16,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 120,
+    "hold": false
+  },
+  "memory_before_release": {
+    "free_gib": 120.67363739013672,
+    "inactive_gib": 106.69583892822266,
+    "laundry_gib": 72.84733200073242
+  },
+  "source_status_before_release": {
+    "pid": 17368,
+    "state": "running",
+    "updated": "2026-11-22T00:48:17.804392+00:00",
+    "elapsed_seconds": 25442.790384216234,
+    "source_modules": 175187,
+    "dependency_modules": 11185,
+    "counts": {
+      "lean_pass": 54819,
+      "lean4lean_pass": 54773,
+      "build_pass": 62986,
+      "lean4lean_fail": 47
+    },
+    "ready_builds": 1103,
+    "pending_checks": 38707,
+    "available_gib": 227.4,
+    "control": {
+      "jobs": 0,
+      "check_jobs": 16,
+      "memory_reserve_gib": 200,
+      "launch_batch": 2
+    },
+    "running": [
+      {
+        "pid": 38191,
+        "stage": "lean",
+        "module": "GroundTheory.PAdicHodge.BCrisNewton",
+        "seconds": 210.9
+      }
+    ]
+  },
+  "applied_at": "2026-11-22T00:48:22.876492+00:00",
+  "effective_control": {
+    "jobs": 32,
+    "check_jobs": 16,
+    "memory_reserve_gib": 200,
+    "launch_batch": 4
+  },
+  "initial_trial_summary_sha256": "e60071ccb49f638c6d8b2b4638f3522fefb8e5b33e3decc0b37aa148878cd29d",
+  "initial_trial_decision": "Do not retain batch four at cap 32 under the present memory load. Frequent guard holds coincided with a lower overall stage completion rate. Test cap 24 with 12 replay slots at the same batch and memory thresholds. Different module mixes preclude a controlled causal performance claim.",
+  "retained_policy": {
+    "jobs": 20,
+    "check_jobs": 12,
+    "launch_batch": 4,
+    "memory_reserve_gib": 200,
+    "stop_free_gib": 96,
+    "resume_free_gib": 120,
+    "hold": false
+  },
+  "retained_policy_record_sha256": "7a56474e495faadb7c16196b113fa13f63a0181b5032bbd9fc5d52fc3f5d14c6",
+  "latest_observation_summary_sha256": "af79e7a017212b4c7cc37a693348a5fdae93c95dad87d48db01091b93da3f8eb"
+}
